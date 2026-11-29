@@ -12,7 +12,7 @@ Entra al [Tablero del seminario](https://dash-seminario-iie.netlify.app/) con tu
 
 Las primeras cuatro propuestas proceden del coordinador del seminario. Se registraron el 9 de octubre de 2026; las fichas son reformulaciones concisas, con asistencia de IA, de su aportación.
 
-::: {#temporal-semillero .callout-warning .marca-temporal title="Por acordar" icon="true"}
+::: {#temporal-semillero .callout-warning .marca-temporal title="I004 por acordar" icon="true"}
 La valoración de I004 sigue pendiente de decisión docente.
 :::
 

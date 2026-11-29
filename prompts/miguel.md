@@ -1848,3 +1848,11 @@ Fecha de registro: 2026-11-28. Hora de emisión no disponible.
 ```text
 Actualiza también el Semillero público: marca I001–I003 como cerradas y atendidas e indica que ya se incorporaron al curso y las presentaciones. Conserva las fichas accesibles como parte del historial.
 ```
+
+## P-ME-203 — Retirar los avisos de pendiente de I001–I003
+
+Fecha de registro: 2026-11-28. Hora de emisión no disponible.
+
+```text
+En el blog quedan recuadros de comentario sobre el estado pendiente de las semillas que acabamos de cerrar. Revisa y elimínalas.
+```
