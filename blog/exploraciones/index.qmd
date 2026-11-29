@@ -4,8 +4,8 @@ title: "Exploraciones en desarrollo"
 
 Aquí reuniremos el desarrollo que ya no cabe en una ficha del [semillero](../semillero/index.qmd): argumentos, fuentes, discrepancias, actividades y resultados.
 
-::: {#temporal-exploraciones .callout-warning .marca-temporal title="Por acordar" icon="true"}
-E001 reúne dos aportaciones iniciales de participantes y propuestas didácticas candidatas. La selección de actividades y cualquier cambio académico siguen pendientes; las cuatro fichas iniciales también conservan su valoración provisional.
+::: {#temporal-exploraciones .callout-warning .marca-temporal title="E001 por acordar" icon="true"}
+E001 reúne dos aportaciones iniciales de participantes y propuestas didácticas candidatas. Queda pendiente seleccionar las actividades de E001 que se incorporarán al programa.
 :::
 
 ## Registro de exploraciones

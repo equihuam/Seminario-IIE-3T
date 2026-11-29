@@ -12,27 +12,44 @@ Entra al [Tablero del seminario](https://dash-seminario-iie.netlify.app/) con tu
 
 Las primeras cuatro propuestas proceden del coordinador del seminario. Se registraron el 9 de octubre de 2026; las fichas son reformulaciones concisas, con asistencia de IA, de su aportación.
 
-::: {#temporal-semillero .callout-warning .marca-temporal title="Por acordar" icon="true"}
-Las valoraciones de las cuatro fichas iniciales son provisionales y están pendientes de decisión docente. No equivalen a validación científica o aprobación del programa.
+::: {#temporal-semillero .callout-warning .marca-temporal title="I004 por acordar" icon="true"}
+La valoración de I004 sigue pendiente de decisión docente.
 :::
+
+::: {.tabla-desplazable-contenedor .tabla-desplazable role="region" aria-label="Propuestas del coordinador en discusión" tabindex="0"}
 
 | ID y ficha | Estado | Siguiente paso propuesto | Desarrollo |
 | --- | --- | --- | --- |
-| [I001 · Del diagnóstico al bienestar](I001-socioecosistema.qmd) | Valorada | Dibujar una extensión mínima después del núcleo IIE-3T. | Aún sin abrir |
-| [I002 · Preguntas para gestionar](I002-gestion.qmd) | Valorada | Probar la clasificación de preguntas con un caso común. | Aún sin abrir |
-| [I003 · Salud como analogía](I003-salud.qmd) | Valorada | Probar una apertura de diez minutos. | Aún sin abrir |
 | [I004 · Independencias que orientan preguntas](I004-independencia.qmd) | Valorada | Explorar una cadena antes de abordar selección y colisionadores. | Aún sin abrir |
+
+:::
+
+[Desliza la tabla horizontalmente para ver todas las columnas.]{.ayuda-tabla-movil}
 
 ## Nuevas aportaciones de participantes
 
 Documentos recibidos para uso colectivo, con conservación íntegra de los originales y atribución tomada de sus metadatos. Son aportaciones iniciales que pueden evolucionar; «valorada» indica revisión documental, no aprobación de un proyecto o actividad.
+
+::: {.tabla-desplazable-contenedor .tabla-desplazable role="region" aria-label="Aportaciones de participantes" tabindex="0"}
 
 | ID y ficha | Estado | Siguiente paso propuesto | Desarrollo |
 | --- | --- | --- | --- |
 | [I005 · Integridad, observación y hongos en pino-encino](I005-pino-encino-hongos.qmd) | Valorada | Devolver la síntesis y priorizar una pregunta con Nohemy Cardona. | [E001](../exploraciones/E001-intereses-participantes.qmd) |
 | [I006 · Integridad, servicios, dinámica e IA](I006-integridad-servicios-dinamica-ia.qmd) | Valorada | Devolver la síntesis y priorizar una pregunta con Daniel Germán Hernández Torres. | [E001](../exploraciones/E001-intereses-participantes.qmd) |
 
+:::
+
+[Desliza la tabla horizontalmente para ver todas las columnas.]{.ayuda-tabla-movil}
+
 Las oportunidades de aprendizaje reunidas en E001 son propuestas candidatas; no modifican el programa. La correspondencia con las 13 cuestiones de diseño permanece abierta a discusión docente.
+
+## Historial de semillas atendidas
+
+La coordinación dio por atendidas estas tres semillas el 28 de noviembre de 2026 porque ya se incorporaron al curso y las presentaciones. Sus fichas quedan disponibles para consulta.
+
+- [I001 · Del diagnóstico al bienestar](I001-socioecosistema.qmd) · Cerrada y atendida
+- [I002 · Preguntas para gestionar](I002-gestion.qmd) · Cerrada y atendida
+- [I003 · Salud como analogía](I003-salud.qmd) · Cerrada y atendida
 
 ## De una pregunta a una exploración
 
@@ -49,8 +66,8 @@ La ficha tiene seis componentes y un máximo orientativo de 300 palabras para fa
 
 El [espacio de exploraciones](../exploraciones/index.qmd) recibe lo que ya necesita desarrollo: una hipótesis contrastable, un desacuerdo importante, una actividad que probar o aportaciones que amplían la pregunta. Cada exploración enlaza sus fichas de origen y estas enlazan el desarrollo, sin borrar la idea inicial.
 
-## Cómo empezaremos
+## Cómo recogeremos nuevas propuestas
 
-Proponemos usar I003 como entrada, I002 como hilo conductor, I004 después de comprender diagnóstico y probabilidades condicionales, e I001 como ampliación. Es una secuencia adaptativa, no un compromiso de cobertura. Al cierre de cada sesión: cinco minutos para cosechar preguntas; antes de la siguiente: valorar las nuevas y seleccionar una o dos para conversar.
+Al cierre de cada sesión se proponen cinco minutos para recoger preguntas. Antes de la siguiente, la coordinación puede valorar las nuevas propuestas y seleccionar una o dos para conversar.
 
 La coordinación confirmará con cada participante la autoría y el contenido que puede compartirse antes de incorporarlo al blog. Las aportaciones privadas se conservan fuera de este sitio.
