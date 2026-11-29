@@ -1840,3 +1840,11 @@ Fecha de registro: 2026-11-27. Hora de emisión no disponible.
 ```text
 Activa la función en Supabase con una clave de solo lectura de Zotero, haz commit y push de la rama y abre el PR hacia main sin fusionarlo. Verifica que el botón funcione en la vista previa.
 ```
+
+## P-ME-202 — Actualizar el historial público de I001–I003
+
+Fecha de registro: 2026-11-28. Hora de emisión no disponible.
+
+```text
+Actualiza también el Semillero público: marca I001–I003 como cerradas y atendidas e indica que ya se incorporaron al curso y las presentaciones. Conserva las fichas accesibles como parte del historial.
+```
