@@ -8,6 +8,7 @@ Para evitar conflictos de fusión (*merge conflicts*) en Git al trabajar en rama
 
 - [`miguel.md`](miguel.md): Prompts de Miguel Equihua (`P-ME-###` o histórico `P001`–`P038`).
 - [`octavio.md`](octavio.md): Prompts de Octavio (`P-OE-###`).
+- [`previstos.md`](previstos.md): Prompts reproducibles que el equipo puede invocar por su identificador.
 - Si se incorporan nuevos participantes o subagentes con prompts específicos, se crea su respectivo archivo `prompts/<nombre>.md`.
 
 ## Directivas de registro
