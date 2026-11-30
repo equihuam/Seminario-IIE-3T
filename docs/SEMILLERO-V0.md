@@ -69,6 +69,32 @@ Después, `scripts/site.py check` regenera la configuración y los recursos en l
 
 Las valoraciones se añaden a `seed_reviews`, con versión, responsable y rol. No modificar `seed_versions.original` para redactar una ficha. La coordinación confirma contenido y atribución antes de incorporar una ficha pública mediante el flujo editorial existente. La opción de preparar una versión pública no sustituye esa confirmación.
 
+### Chequeo diario y ejecución manual
+
+El [prompt previsto PP-SEM-001](../prompts/previstos.md#pp-sem-001--revisar-nuevas-semillas-y-avisar-al-equipo) permite a Miguel u Octavio iniciar el seguimiento con su acceso de coordinación. En el editor SQL, usar un intervalo cerrado al inicio y abierto al final. Sustituir `null::timestamptz` por el corte UTC del último correo compartido si lo hay. En la primera revisión sin un corte previo, la consulta cubre 24 horas.
+
+```sql
+begin read only;
+with intervalo as (
+  select statement_timestamp() - interval '5 minutes' as hasta,
+         null::timestamptz as corte_anterior
+)
+select i.hasta, (
+  select count(*) from public.seed_versions v
+  where v.version = 1
+    and v.received_at >= coalesce(i.corte_anterior, i.hasta - interval '24 hours')
+    and v.received_at < i.hasta
+) as nuevas
+from intervalo i;
+commit;
+```
+
+Con recuento positivo, enviar a Miguel y Octavio un solo correo con el asunto «[Semillero IIE-3T] Nuevas semillas». Incluir el recuento y `Hasta (UTC)` en formato ISO 8601. Ese correo es el punto de referencia compartido entre ambos. Si la consulta falla, conservar el corte anterior y reintentar. La tarea cuenta envíos iniciales y deja fuera las versiones posteriores. El margen de cinco minutos reduce la posibilidad de omitir una recepción que aún se está confirmando.
+
+El chequeo automático se preparó a las 9:00 h de Xalapa y queda en pausa y sin acceso remoto habilitado por decisión de Miguel. Para una activación posterior, el SQL `supabase/install-daily-seed-count.sql` requiere una credencial exclusiva antes de ejecutarse. El servicio recibe una huella SHA-256 y el cliente conserva la credencial cifrada con DPAPI, bajo `private/`. La función devuelve el recuento y el corte. El script `scripts/chequeo-semillero.ps1` conserva un aviso positivo hasta confirmar el envío. Su parámetro `-KnownThrough` acepta el corte de un aviso compartido para evitar repetirlo y `-Acknowledge` registra un envío confirmado.
+
+La recepción de una semilla activa el seguimiento, mientras que publicar su ficha requiere confirmar contenido y autoría y revisar el PR hacia `main`.
+
 Para reintentar tras perder conexión, conservar el mismo ID, versión y contenido: el servidor devuelve el acuse original. Si se cambió contenido de una versión ya recibida, consultar **Mis envíos → Abrir esta versión** y editar desde ella. Eso crea la siguiente versión. La lista muestra las 100 versiones más recientes de la cuenta; no constituye una exportación completa.
 
 Los documentos se cargan antes de registrar la versión. Si falla la recepción pueden quedar objetos sin referencia. Conservarlos para reintentos; cualquier limpieza se revisa y acuerda, no se ejecuta automáticamente. No hay política de actualización o eliminación desde el cliente; sustituir un documento implica una nueva versión. La coordinación accede a documentos privados desde Studio o herramientas administrativas autorizadas.
