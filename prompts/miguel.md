@@ -2004,3 +2004,19 @@ Fecha de registro: 2026-11-28. Hora de emisión no disponible.
 ```text
 Haz commit y push al pr abierto. Pon la nuevas pptx en GDrive en la carpeta acordada
 ```
+
+## P-ME-206 — Actualizar el ejercicio desde GitHub
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+actualiza con base en lo registrado en github.
+```
+
+## P-ME-207 — Entregar los ajustes de Bayes al PR #25
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Haz commit y push de los ajustes de la actividad de Bayes al PR #25. Deja fuera los cambios ajenos y mantén el PR en borrador, sin fusionarlo.
+```

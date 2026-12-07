@@ -1,6 +1,6 @@
 # Construir, alterar e inferir una bolsa
 
-Versión de trabajo 0.2 · 19 de noviembre de 2026 · Dinámica bicolor del seminario IIE-3T
+Versión de trabajo 0.3 · 27 de noviembre de 2026 · Dinámica bicolor del seminario IIE-3T
 
 Idea de Miguel y Octavio; construcción contextual bicolor propuesta por Miguel en P-ME-184. Guía y código preparados con asistencia de IA por encargo P-ME-185. Las reglas numéricas siguientes son una implementación didáctica explícita, revisable por el equipo; no son una fórmula científica del IIE.
 
@@ -13,8 +13,6 @@ Al terminar, cada participante podrá distinguir contexto, presión, estado real
 **Antecedente usado en clase:** Miguel informa en P-ME-185 que el PPTX del ejercicio ya se utilizó exitosamente para sugerir la efectividad de las redes bayesianas como máquinas inductivas. Se conserva `originales/Bolsas.pptx` sin modificar. Ese uso previo no tenía como propósito evocar el modelo de tres capas y no acredita que esta nueva variante haya sido probada con participantes. El reporte de éxito procede de Miguel, no de una evaluación nueva realizada por la IA.
 
 Esta práctica usa un modelo generativo pequeño fijado por reglas y hace inferencia bayesiana exacta por enumeración. No aprende una estructura de red, no entrena TAN ni reconstruye el IIE escalar operativo anclado en juicio experto. Una extensión posterior podría aprender probabilidades con bolsas de entrenamiento y evaluarlas en bolsas nuevas; aquí las probabilidades vienen de la mecánica conocida.
-
-Como puente para introducir la regla de Bayes, usar la [actividad candidata de té, galletas y canicas](INTRODUCCION-BAYES.md) antes de la primera estimación. Puede ocupar 15 minutos del tramo de análisis o retomarse después de la experiencia física, según el grupo.
 
 ## Materiales y preparación
 
@@ -34,6 +32,14 @@ Cada bolsa física representa un sistema. **Las tres bolsas no son las tres capa
 | Detección | Secuencia de colores extraídos | Evidencia parcial de la composición |
 
 Los otros cuatro colores están ausentes por construcción contextual, no por degradación. El proceso de alteración modifica la condición; no se identifica presión con condición. Si una intervención posterior restableciera 5:5, la condición composicional se recuperaría según esta regla: el índice no mide daño histórico acumulado.
+
+## Introducción a Bayes antes del muestreo
+
+Como puente para introducir la regla de Bayes, usar la [actividad candidata de té, galletas y canicas](INTRODUCCION-BAYES.md) antes de la primera estimación. Puede ocupar 15 minutos del tramo de análisis o retomarse después de la experiencia física, según el grupo.
+
+La [propuesta de Octavio](introduccion-bayes/README.md) ofrece una apertura de 30 minutos para revisión docente, con guion, presentación y [simulador autónomo](introduccion-bayes/simulador.html). Ambas duraciones corresponden a opciones de planificación para el grupo.
+
+**Transición al modelo en R.** La presentación pregunta por la probabilidad de integridad tras observar una canica azul. Entre dos bolsas equiprobables, una 5:5 y otra 9:1 (rojas:azules), la probabilidad sube de $1/2$ a $5/6$. En la práctica en R se consideran las once composiciones de diez canicas. La previa principal da igual peso a cada composición alterada y a su inversa (por ejemplo, 9:1 y 1:9). Por esa simetría, observar azul en la primera extracción tiene probabilidad $1/2$ tanto en la hipótesis de integridad como en su complemento, y la probabilidad de integridad sigue siendo $1/6$. Pedir al grupo que explique el contraste indicando qué bolsas se consideran y cómo se ponderan antes de observar.
 
 ## Recorrido de la dinámica
 
@@ -206,6 +212,7 @@ Al cierre registrar respuestas agregadas y elegir entre profundizar en incertidu
 
 - P-ME-181–185 en `prompts/miguel.md`: recuperación, variantes, autorización y reporte del uso previo. El [README del antecedente](README.md) y su manifiesto identifican los originales.
 - P-ME-189–190: valoración y adopción de la probabilidad como resultado principal, conservando el grado. `iie-teoria.qmd`, §§21.9–21.10, misma fuente y huella indicadas abajo: probabilidad de un evento o región de integridad como consulta sobre la condición; no equivale al valor esperado ni a porcentaje poseído. No se modifica aquí la implementación ecológica del equipo.
+- P-OE-003–006 y P-ME-196: [propuesta de Octavio](introduccion-bayes/PROPUESTA-PEDAGOGICA.md) y presentación de Drive, diapositivas 5–13. Procedencia y huella en el [registro de aportaciones](../../docs/aportaciones/README.md#introducción-a-bayes).
 - `iie-teoria.qmd`, §§5.1–5.2 y 21.2: separación contexto–presión–condición, referencia contextual e identificabilidad. Fuente leída en `C:/Users/equih/0 Versiones/iie-teoria`, SHA256 `6CEE34177FB38EB66B20610FA606D84DB9FB36E0426E6CBE8D3582932790B502`; misma huella del registro del proyecto, asociado históricamente a `2e3d377`. No se verificó un nuevo HEAD. §5.2 no reduce la condición ecológica mecánicamente a distancia; aquí la relación se estipula y se comprueba solo en el mundo del juego.
 - [Fuentes y decisiones](../../docs/FUENTES-Y-DECISIONES.md), [reproducibilidad](../../docs/REPRODUCIBILIDAD.md) y [criterios de calidad](../../docs/CRITERIOS-DE-CALIDAD.md): límites de la analogía y requisitos de verificación.
 

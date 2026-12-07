@@ -432,3 +432,5 @@ Actualizada la guía, el script R y el PPTX v0.2 (14 diapositivas): P(K=N/2 | mu
 ## Introducción a Bayes — Aportación de Octavio (P-ME-196, 2026-11-28)
 
 Resguardado `Introduccion_Bayes.pptx` fuera del blog. Incorporada a la guía de la dinámica bicolor una [actividad candidata de 15 minutos](ejercicios/tres-bolsas/INTRODUCCION-BAYES.md) que pasa de los conteos de té y galletas al diagnóstico con dos bolsas. El ejercicio breve fija dos composiciones y explicita la previa; el modelo de la dinámica completa conserva su propia previa y el grado de condición Z. Pendiente que Miguel y Octavio acuerden cuándo usar la actividad y comprueben con el grupo si se distingue la verosimilitud de la posterior.
+
+Actualización P-ME-206 (2026-12-07). La rama local avanzó hasta `26e0ca8`, cabecera del PR #25 en GitHub. La actividad de 15 minutos enlaza la presentación v3. El bloque de 30 minutos del PR #29 sigue disponible como opción docente. El PR #25 continúa en borrador.

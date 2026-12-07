@@ -1186,3 +1186,7 @@ Preparado output/Introduccion_Bayes-v3.pptx. La diapositiva 12 pasa de la compar
 ## Entrega de Introducción a Bayes — P-ME-200 (2026-11-28)
 
 Google Drive confirmó las versiones [v2](https://drive.google.com/file/d/1Gou7wkxCidcCkd0yfscMMAR9wE8fnnCI/view) y [v3](https://drive.google.com/file/d/1KAmz133-F4iLJoarh5hEkEY9ryadWE8A/view) en «Seminario IIE-3T — Materiales de clase», con 35 336 y 35 448 bytes respectivamente. La entrega documental parte de d5309f3 e incorpora el material de Octavio ya integrado mediante PR #29. Se mantiene el PR #25 en borrador. La comprobación editorial intentada con scripts/site.py check se detuvo por ausencia de Quarto. Esta entrega no modifica el blog.
+
+## B130 — Entrega de los ajustes de Bayes al PR #25
+
+Registro del 7 de diciembre de 2026, P-ME-206–207. La entrega documenta el paso de dos bolsas a once composiciones y enlaza la actividad de 15 minutos con el guion docente, el simulador y la presentación v3. Se seleccionan únicamente la documentación de Bayes y su trazabilidad. Los registros ajenos y las ilustraciones locales quedan fuera del commit. En Windows, `Rscript --vanilla ejercicios/tres-bolsas/tests/test-modelo.R` pasó las 15 comprobaciones en R 4.6.0. El PR continúa en borrador para revisión conjunta.

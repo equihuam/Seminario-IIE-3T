@@ -6,6 +6,8 @@ Checklist de cierre: [revisión con Octavio en HTML autocontenido](REVISION-OCTA
 
 ## Variante bicolor de tres capas
 
+**Introducción a Bayes.** La [actividad candidata de 15 minutos](INTRODUCCION-BAYES.md) lleva del ejemplo de té y galletas al diagnóstico con una canica azul. La [propuesta de Octavio](introduccion-bayes/README.md) reúne el guion docente y el simulador autónomo. La [guía de la dinámica](GUIA.md#introducción-a-bayes-antes-del-muestreo) explica el paso de dos bolsas a las once composiciones del modelo en R.
+
 Para continuar en otro equipo: [trabajo compartido en la rama del ejercicio](TRABAJO-COMPARTIDO.md). El PR permanecerá abierto hasta resolver la dinámica con Octavio; el PPTX de trabajo se comparte por separado.
 
 Preparada por encargo P-ME-185: [guía de la dinámica](GUIA.md), [script de ejecución en R](simular.R), [funciones del modelo](R/modelo.R), [datos sintéticos](datos/contextos.csv) y [verificación](VERIFICACION.md). Cruza tres contextos y tres condiciones, simula extracción individual con reposición y estima una posterior discreta de condición. Desde v0.2 (P-ME-190), el resultado principal es P(íntegra | muestra, contexto y modelo), con evento íntegra definido como K=N/2; el grado Z conserva su posterior e intervalo como complemento. La guía incluye el uso con datos físicos y los límites de la analogía.

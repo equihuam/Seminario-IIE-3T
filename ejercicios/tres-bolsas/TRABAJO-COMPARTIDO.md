@@ -39,7 +39,7 @@ cd Seminario-IIE-3T
 
 ## Revisar y ejecutar
 
-1. Abrir `Seminario-IIE-3T.Rproj` en RStudio y leer [GUIA.md](GUIA.md).
+1. Consultar la [actividad breve de Bayes](INTRODUCCION-BAYES.md) y ver la [transición entre dos y once composiciones](GUIA.md#introducción-a-bayes-antes-del-muestreo). Abrir `Seminario-IIE-3T.Rproj` en RStudio para la ejecución.
 2. Examinar `datos/contextos.csv` y `datos/recetas.csv`: son datos sintéticos incluidos, suficientes para ejecutar la práctica.
 3. Desde Terminal, en la raíz, ejecutar:
 
@@ -57,7 +57,7 @@ La versión comprobada es R 4.6.0. Si Rscript no está en PATH, usar la ruta de 
 
 Git incluye guía, código, recetas sintéticas, pruebas, manifiesto y generador de diapositivas. Los resultados se regeneran localmente. Los originales de Dropbox tampoco viajan con Git: no son necesarios para ejecutar la nueva variante; ubicación y huellas en el [README](README.md).
 
-El PPTX de trabajo permanece excluido de Git según la política del proyecto. Miguel conserva `output/bolsas-bicolores/Dinamica-bolsas-bicolores-v2.pptx` para compartirlo por separado si se acuerda. No aparecerá al clonar. El generador `presentaciones/crear-bolsas-bicolores.mjs` requiere el runtime de presentaciones de Codex; R por sí solo no genera ese PPTX.
+El PPTX de trabajo permanece excluido de Git según la política del proyecto. Miguel conserva `output/bolsas-bicolores/Dinamica-bolsas-bicolores-v2.pptx` para compartirlo por separado si se acuerda. No aparecerá al clonar. El generador `presentaciones/crear-bolsas-bicolores.mjs` requiere el runtime de presentaciones de Codex; R por sí solo no genera ese PPTX. El [registro de aportaciones](../../docs/aportaciones/README.md#introducción-a-bayes) identifica la copia de Drive del PPTX de introducción y su huella.
 
 ## Continuar sin integrar todavía
 
