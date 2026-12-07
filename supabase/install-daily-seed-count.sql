@@ -15,19 +15,14 @@ begin
     raise insufficient_privilege using message = 'Acceso no autorizado';
   end if;
 
-  if p_since is null then
-    return query select cutoff, 0::bigint;
-    return;
-  end if;
-
-  if not isfinite(p_since) or p_since > cutoff then
+  if p_since is not null and (not isfinite(p_since) or p_since > cutoff) then
     raise invalid_parameter_value using message = 'Marca temporal no válida';
   end if;
 
   return query
   select cutoff, count(*)
   from public.seed_versions v
-  where v.version = 1 and v.received_at >= p_since and v.received_at < cutoff;
+  where v.version = 1 and v.received_at >= coalesce(p_since, cutoff - interval '24 hours') and v.received_at < cutoff;
 end;
 $function$;
 

@@ -39,7 +39,9 @@ test('daily seed count returns only first submissions and rejects unauthorized a
     await assert.rejects(countSince('b'.repeat(64)), /Acceso no autorizado/);
     await assert.rejects(db.exec('select * from public.seed_versions'), /permission denied/);
     const baseline = (await countSince(token)).rows[0];
-    assert.equal(baseline.nuevas, 0);
+    assert.equal(baseline.nuevas, 2);
+    assert.equal((await countSince(token)).rows[0].nuevas, 2);
+    assert.equal((await countSince(token, new Date(baseline.hasta.valueOf() - 24 * 60 * 60 * 1000))).rows[0].nuevas, 2);
     assert.equal((await countSince(token, baseline.hasta)).rows[0].nuevas, 0);
     const hourAgo = new Date(baseline.hasta.valueOf() - 55 * 60 * 1000);
     const result = (await countSince(token, hourAgo)).rows[0];

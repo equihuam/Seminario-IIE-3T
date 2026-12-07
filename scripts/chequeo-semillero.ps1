@@ -9,8 +9,8 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $hasKnownThrough = $PSBoundParameters.ContainsKey('KnownThrough')
-if ($Initialize -and ($Acknowledge -or $hasKnownThrough)) {
-    throw 'La inicialización se ejecuta sin cortes ni confirmaciones previas.'
+if ($Initialize -and $Acknowledge) {
+    throw 'La inicialización no admite confirmaciones previas.'
 }
 $statePath = Join-Path $StateDirectory 'marca.json'
 $tokenPath = Join-Path $StateDirectory 'token.dpapi'
@@ -30,7 +30,10 @@ try {
         if ($state.pendiente.hasta -ne $Acknowledge) { throw 'El corte no coincide con el correo pendiente.' }
         $state = @{ hasta = $Acknowledge }
         $result = @{ nuevas = 0; hasta = $Acknowledge }
-    } elseif ($state.pendiente -and (-not $hasKnownThrough -or $KnownThrough -lt [DateTimeOffset]$state.pendiente.hasta)) {
+    } elseif ($state.pendiente) {
+        if ($hasKnownThrough -and $KnownThrough -ge [DateTimeOffset]$state.pendiente.hasta) {
+            throw 'Existe un aviso pendiente. Concilie su cobertura con el correo compartido y confirme el corte pendiente antes de continuar.'
+        }
         $state.pendiente | ConvertTo-Json -Compress
         return
     } else {
