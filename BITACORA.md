@@ -1296,3 +1296,9 @@ Propuesta: `output/Introduccion_Bayes-v6-diapositiva-02-propuesta.pptx`. Se comp
 Registro del 8 de diciembre de 2026, P-ME-224. Miguel actualizó el PPTX de 18 diapositivas e incorporó los retratos de Chabelo y Monty Hall en el desafío, así como las viñetas del contexto histórico. Se verificaron la integridad del paquete, los folios 01–18 y la presencia del enlace al video de Monty Hall en la diapositiva 12.
 
 Se actualizó la [v6 en Drive](https://docs.google.com/presentation/d/100pMUVb60nabr6tP9tfg6Y-_c06AZMGB/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) dentro de «Seminario IIE-3T — Materiales de clase», con el mismo identificador. La lectura posterior confirmó 4 419 533 bytes y SHA256 `6bd0fd16e4a426574b6226bcb17e515e49f12473ec29a5d70e91d30e4b3875bc`, iguales a los de la copia local. El registro acompaña la actualización del PR #25 en borrador.
+
+## B145 — Preparación de la sesión «Entender Bayes despacito»
+
+Registro del 8 de diciembre de 2026, P-ME-225. Con el PR #25 integrado en `main`, se preparó el [guion docente](docs/SESION-BAYES-2026-12-11.md) y se registró la cita del viernes 11 de diciembre, 14:00–15:00, con 45 minutos para Bayes y 15 para dar seguimiento a la evolución de la semilla sobre IA. La ficha de la app describe ese seguimiento de forma general. Queda pendiente comprobar la publicación tras integrar el PR de agenda.
+
+Se ejecutó `scripts/site.py check` (26 páginas verificadas) y pasaron las dos pruebas del calendario. Se cotejaron la ficha y el iCalendar de la salida del blog y se comprobó que el paquete de la PWA contiene una sola cita para el 11 de diciembre, con los bloques de 45 y 15 minutos.

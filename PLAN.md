@@ -460,3 +460,7 @@ Actualización P-ME-217 (2026-12-07). La [v6 definitiva](https://docs.google.com
 Actualización P-ME-219 (2026-12-07). Se conciliaron los registros de la rama del ejercicio con la base de main que incorpora el PR #31. El PR #25 sigue en borrador.
 
 Actualización P-ME-224 (2026-12-08). La [v6 revisada](https://docs.google.com/presentation/d/100pMUVb60nabr6tP9tfg6Y-_c06AZMGB/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) está disponible en Drive con el enlace existente. Incluye las viñetas de las diapositivas 2 y 3. Se cotejó la huella de la copia de Drive con la local. Evidencia en B144 y seguimiento en el PR #25 en borrador.
+
+## Sesión del 11 de diciembre de 2026 — P-ME-225
+
+Viernes, 14:00–15:00, hora de la Ciudad de México. Sesión confirmada: 45 minutos para «Entender Bayes despacito» y 15 para dar seguimiento a la semilla sobre IA. [Guion de coordinación](docs/SESION-BAYES-2026-12-11.md). La ficha alimenta la Agenda y la suscripción del seminario. Publicación pendiente de integrar la entrega y comprobar ambos destinos.

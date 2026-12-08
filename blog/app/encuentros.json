@@ -13,5 +13,24 @@
       {"minutes": 5, "text": "Atender dudas operativas, incluido el uso de la PWA."}
     ],
     "presentation": "../presentaciones/Introduccion-iie3t-redes-bayesianas-v5.pptx"
+  },
+  {
+    "id": "2026-12-11-entender-bayes-despacito",
+    "title": "Entender Bayes despacito",
+    "starts_at": "2026-12-11T14:00:00-06:00",
+    "sequence": 0,
+    "updated_at": "2026-12-08T06:29:37Z",
+    "status": "confirmada",
+    "topics": "Actualizar probabilidades con evidencia y dar seguimiento a una semilla sobre IA en preparación.",
+    "activities": [
+      {
+        "minutes": 45,
+        "text": "Entender Bayes despacito. Del desafío de las tres puertas al ejemplo de té y galletas y al diagnóstico de una bolsa de canicas."
+      },
+      {
+        "minutes": 15,
+        "text": "Dar seguimiento a la evolución de la semilla sobre IA. Revisar avances, dudas y el siguiente paso."
+      }
+    ]
   }
 ]

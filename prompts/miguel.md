@@ -2187,3 +2187,11 @@ Fecha de registro: 2026-12-08.
 ```text
 hice nuevos ajustes a la v6. commit, actualiza GDrive y links, actualiza pr
 ```
+
+## P-ME-225 — Preparar la sesión de Bayes y seguimiento del Semillero
+
+Fecha de registro: 2026-12-08.
+
+```text
+ya hice el merge de este pr. hay que preparar todo para la sesión de este viernes 2pm. Hay que anotarla en el calendario del seminario. La actividad será "Entender Bayes despacito", 45 minutos y 15 minutos para darle seguimiento a la evolución de la semilla sobre IA que está preparando [REDACTADO]. Asegurate de que todo quede actualizado en la app del seminario.
+```
