@@ -1,7 +1,7 @@
 import {editShortcut} from './editing.mjs';
 import './install.mjs';
 import {initReadings} from './readings.mjs';
-import {sessionCard} from './session-card.mjs';
+import {sessionCard,visibleAgenda} from './session-card.mjs';
 import {splitAgenda} from './agenda-notes.mjs';
 import {calendarText} from './calendar.mjs';
 import {newRecord,validate,content,sameContent,markdown,sha256} from './model.mjs';
@@ -123,6 +123,7 @@ $('copy-feed').onclick=async()=>{
   }
 };
 
+let agendaTimer;
 async function agenda(){
   const [sessions,bulletins]=await Promise.allSettled([
     fetch('./encuentros.json',{cache:'no-store'}).then(response=>{
@@ -131,14 +132,20 @@ async function agenda(){
     }).then(rows=>rows.map(sessionCard)),
     api?api.events():Promise.reject(Error('Servicio sin configurar'))
   ]);
-  const rows=[...(sessions.value||[]),...(bulletins.value||[])];
-  rows.sort((a,b)=>(Date.parse(a.starts_at)||Infinity)-(Date.parse(b.starts_at)||Infinity));
-  $('events').replaceChildren(...rows.map(renderEvent));
-  const notes=[];
-  if(sessions.status==='rejected')notes.push('No se pudieron consultar las fichas de coordinación.');
-  if(bulletins.status==='rejected')notes.push('Los avisos de Supabase no están disponibles.');
-  if(!notes.length && !rows.length)notes.push('Todavía no hay encuentros ni tareas publicados.');
-  message('agenda-status',notes.join(' '));
+  const events=[...(sessions.value||[]),...(bulletins.value||[])];
+  clearTimeout(agendaTimer);
+  const show=()=>{
+    const now=Date.now();
+    const {rows,expiresAt}=visibleAgenda(events,now);
+    $('events').replaceChildren(...rows.map(renderEvent));
+    const notes=[];
+    if(sessions.status==='rejected')notes.push('No se pudieron consultar las fichas de coordinación.');
+    if(bulletins.status==='rejected')notes.push('Los avisos de Supabase no están disponibles.');
+    if(!notes.length && expiresAt===null)notes.push('No hay una sesión en curso ni una próxima sesión confirmada.');
+    message('agenda-status',notes.join(' '));
+    if(expiresAt!==null)agendaTimer=setTimeout(show,Math.min(expiresAt-now,2**31-1));
+  };
+  show();
 }
 try{const response=await fetch('config.json',{cache:'no-store'});if(!response.ok)throw Error();const config=await response.json();if(config.supabaseUrl&&config.publishableKey){api=new Api(config);
     try {api.restore(window.localStorage);} catch {}
