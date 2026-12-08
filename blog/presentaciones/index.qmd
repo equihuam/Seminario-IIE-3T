@@ -7,6 +7,12 @@ En este espacio se reúnen las versiones seleccionadas y consolidadas de las pre
 
 La exploración, diseño visual y generación técnica de los materiales se realiza en el directorio de trabajo `presentaciones/` fuera del blog; aquí se publican únicamente las entregas aprobadas para descarga y consulta de los participantes.
 
+## Introducción a Bayes v6
+
+Material de apoyo para «Entender Bayes despacito», la actividad del 11 de diciembre de 2026. Las 18 diapositivas recorren el desafío de Monty Hall, la probabilidad condicional con té y galletas y el diagnóstico con canicas.
+
+[Descargar Introducción a Bayes v6 (PPTX, 4.2 MiB)](Introduccion_Bayes-v6.pptx){.btn .btn-primary download="Introduccion_Bayes-v6.pptx"}
+
 ## Presentación introductoria v5: Tres capas y redes bayesianas
 
 Material visual de apoyo para la sesión de apertura y la comprensión inicial del modelo **iie-3t**.

@@ -1296,3 +1296,21 @@ Propuesta: `output/Introduccion_Bayes-v6-diapositiva-02-propuesta.pptx`. Se comp
 Registro del 8 de diciembre de 2026, P-ME-224. Miguel actualizó el PPTX de 18 diapositivas e incorporó los retratos de Chabelo y Monty Hall en el desafío, así como las viñetas del contexto histórico. Se verificaron la integridad del paquete, los folios 01–18 y la presencia del enlace al video de Monty Hall en la diapositiva 12.
 
 Se actualizó la [v6 en Drive](https://docs.google.com/presentation/d/100pMUVb60nabr6tP9tfg6Y-_c06AZMGB/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) dentro de «Seminario IIE-3T — Materiales de clase», con el mismo identificador. La lectura posterior confirmó 4 419 533 bytes y SHA256 `6bd0fd16e4a426574b6226bcb17e515e49f12473ec29a5d70e91d30e4b3875bc`, iguales a los de la copia local. El registro acompaña la actualización del PR #25 en borrador.
+
+## B145 — Preparación de la sesión «Entender Bayes despacito»
+
+Registro del 8 de diciembre de 2026, P-ME-225. Con el PR #25 integrado en `main`, se preparó el [guion docente](docs/SESION-BAYES-2026-12-11.md) y se registró la cita del viernes 11 de diciembre, 14:00–15:00, con 45 minutos para Bayes y 15 para dar seguimiento a la evolución de la semilla sobre IA. La ficha de la app describe ese seguimiento de forma general. Queda pendiente comprobar la publicación tras integrar el PR de agenda.
+
+Se ejecutó `scripts/site.py check` (26 páginas verificadas) y pasaron las dos pruebas del calendario. Se cotejaron la ficha y el iCalendar de la salida del blog y se comprobó que el paquete de la PWA contiene una sola cita para el 11 de diciembre, con los bloques de 45 y 15 minutos.
+
+### Enlace a la presentación y directiva de agenda
+
+Actualización P-ME-226, registrada el 8 de diciembre de 2026. La ficha del 11 de diciembre enlaza la copia pública de Introducción a Bayes v6 en `blog/presentaciones/`, con el mismo mecanismo que el encuentro anterior. El PPTX tiene 4 419 533 bytes y SHA256 `6bd0fd16e4a426574b6226bcb17e515e49f12473ec29a5d70e91d30e4b3875bc`. Se añadió a `AGENTS.md` el procedimiento para registrar, verificar y publicar citas del seminario. La comprobación de producción queda pendiente del PR #32.
+
+Pasaron `scripts/site.py check` y las dos pruebas de calendario. La salida de Quarto conserva la huella del PPTX; el paquete de la PWA emitió el enlace canónico y la misma cita iCalendar en un ensayo con la copia generada de la v6.
+
+### Corrección del Deploy Preview del Tablero
+
+Actualización P-ME-227. El [preview del blog](https://deploy-preview-32--seminario-iie.netlify.app/) sirvió la presentación v6 con HTTP 200. El empaquetador anterior falló al buscar el mismo archivo en el blog de producción, que devolvió HTTP 404. En el contexto `deploy-preview`, el Tablero ahora incluye las presentaciones enlazadas en la salida del PR y apunta a ellas desde su propia vista previa. El enlace canónico del despliegue de producción conserva su cotejo de huella.
+
+La prueba de empaquetado local con el contexto de Deploy Preview generó el enlace y un PPTX con la misma huella que la salida de Quarto. Pasaron la suite Python, incluida la regresión de vistas previas, y las dos pruebas del calendario.

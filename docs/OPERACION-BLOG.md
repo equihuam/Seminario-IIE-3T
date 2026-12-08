@@ -45,6 +45,8 @@ Referencias: [configuración de Netlify](https://docs.netlify.com/build/configur
 El sitio `dash-seminario-iie` usa Package directory `apps/pwa`, base `/` y
 la configuración de `apps/pwa/netlify.toml`. Cada build prepara exclusivamente
 el paquete público desde `blog/_site/app/` en `.netlify/pwa-public`.
+En un Deploy Preview, incorpora también las presentaciones públicas enlazadas
+por el PR desde `blog/_site/presentaciones/`.
 No reutilizar el archivo raíz del blog ni la copia histórica de Drop.
 Véase [operación de la PWA](../apps/pwa/README.md). El blog mantiene su
 configuración raíz y publica `blog/_site`. Integrar ambos mediante PR a main;
