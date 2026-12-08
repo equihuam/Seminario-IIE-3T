@@ -2044,3 +2044,55 @@ Fecha de registro: 2026-12-07. Hora de emisión no disponible.
 ```text
 Haz el commit y actualiza el pr
 ```
+
+## P-ME-211 — Rehacer la explicación intuitiva de Bayes
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Quedó muy bien. Hice unos pequeños ajustes y eliminé diapos repetidas. Actualicé los números de las diapos. Agregué el link a un video que nos gustó sobre monty hall en la diapo 12.  Agregué la 13 como explicación intuitiva de la ecuación de Bayes, pero me gustaría la rehicieras para corresponder en estilo y nomenclatura con el resto de la presentación.
+```
+
+## P-ME-212 — Conservar la ecuación como figura central
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Prefiero el formato de la ecuación como objeto central con indicadores explicativo, sólo ajusta las literales y el estilo
+```
+
+## P-ME-213 — Revisar la v6 definitiva antes de entregar
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Eliminé la v7 y atualicé la v6. Será la definitiva ahora. Revisa que no tenga faltas de ortografía o errores. Si todo está en orden, haz el commit y actualiza el pr.
+```
+
+## P-ME-214 — Corregir las notas y el idioma de la v6
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Prefiero no usar punto final en títulos. Solo lo haremos en párrafos y bloques de balas. Corrige tú las referencias en las notas. Asegúrate que todos los textos tengan el atributo de idioma puesto en español mexicano. Sigo trabajando con la v6
+```
+
+```text
+La [**Real Academia Española**](https://www.rae.es/libro-estilo-justicia/signos-de-puntuaci%C3%B3n/el-punto/casos-en-los-que-no-se-escribe-punto) indica que **no se escribe punto final** tras títulos ni subtítulos cuando aparecen aislados y son el único texto del renglón
+```
+
+## P-ME-215 — Revisar los ajustes finales de la v6
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Ya terminé los ajustes de la v6. Revísala de nuevo y, si todo está en orden, haz el commit y actualiza el PR #25. Déjalo en borrador, sin fusionarlo.
+```
+
+## P-ME-216 — Verificar y entregar el cierre de la v6
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Corregí esos cuatro detalles en la v6. Verifica que quede en orden, haz el commit y actualiza el PR #25. Déjalo en borrador, sin fusionarlo.
+```

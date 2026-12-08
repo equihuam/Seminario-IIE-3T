@@ -438,3 +438,15 @@ Actualización P-ME-206 (2026-12-07). La rama local avanzó hasta `26e0ca8`, cab
 Actualización P-ME-208 (2026-12-07). Recibida la v4 de Miguel y Octavio, con una mención a Monty Hall en la diapositiva 14 y un espacio para el desafío en la diapositiva 2. La propuesta de apertura queda registrada en B131 para discusión docente. La v4 se conserva junto al [registro de aportaciones](docs/aportaciones/README.md#introducción-a-bayes-v4).
 
 Actualización P-ME-209 (2026-12-07). Preparada la v5 local en `output/Introduccion_Bayes-v5.pptx` con el desafío de Monty Hall en la diapositiva 2, su recuperación en la 14 y los folios del 01 al 19. Evidencia de revisión en B132.
+
+Actualización P-ME-211 (2026-12-07). La v5 ajustada por Miguel tiene 18 diapositivas y el video de Monty Hall en la 12. La copia local `output/Introduccion_Bayes-v6.pptx` incorpora la nueva lectura de la ecuación de Bayes en la 13, con la notación T y G. Verificación en B134.
+
+Actualización P-ME-212 (2026-12-07). La v7 local devuelve la ecuación al centro de la diapositiva 13 como una fracción editable, con cuatro indicadores, notación T y G y el estilo del resto de la presentación. Evidencia en B135.
+
+Actualización P-ME-213 (2026-12-07). Miguel indicó que la v6 actualizada es la versión definitiva y retiró la v7. La revisión de la v6 encontró correcciones pendientes en el enunciado de Monty Hall, las etiquetas de probabilidad del billar, el texto y las referencias internas de las notas. El commit y la actualización del PR quedan pendientes de subsanar los hallazgos de B136.
+
+Actualización P-ME-214 (2026-12-07). Ajustados en el mismo PPTX v6 los números de diapositiva en las notas, el idioma de corrección de los textos editables a `es-MX` y el punto final en dos frases del cuerpo. Los títulos y subtítulos aislados conservan la pauta del [Libro de estilo de la Justicia](https://www.rae.es/libro-estilo-justicia/signos-de-puntuaci%C3%B3n/el-punto/casos-en-los-que-no-se-escribe-punto). Miguel continúa trabajando en la v6.
+
+Actualización P-ME-215 (2026-12-07). La nueva revisión de la v6 confirmó los folios, las remisiones corregidas de las notas, el enlace de la 12 y los resultados de los ejemplos. Quedan correcciones ortográficas en el texto visible, registradas en B138. Se mantiene el PR #25 en borrador, pendiente de la entrega condicionada por Miguel.
+
+Actualización P-ME-216 (2026-12-07). Verificadas las cuatro correcciones de Miguel y cerrada la revisión de la v6. El registro documental se entrega al PR #25 en borrador. La presentación definitiva se conserva localmente en `output/Introduccion_Bayes-v6.pptx`. Evidencia en B139.

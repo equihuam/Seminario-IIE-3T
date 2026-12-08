@@ -1206,3 +1206,39 @@ Preparada `output/Introduccion_Bayes-v5.pptx` a partir de la v4 íntegra. Valida
 ## B133 — Entrega documental de Monty Hall al PR #25
 
 Registro del 7 de diciembre de 2026, P-ME-210. La entrega comprende la procedencia de la v4 y el registro de la v5 descrito en B132. El PPTX de trabajo está excluido de Git. Se conserva el PR #25 en borrador y se mantienen fuera del commit las ilustraciones y los registros locales de otros encargos. Los cambios son documentales y se aplican fuera del blog.
+
+## B134 — La explicación de Bayes usa la notación de té y galletas
+
+Registro del 7 de diciembre de 2026, P-ME-211. La v5 ajustada por Miguel se identificó por sus 18 diapositivas, el enlace a Monty Hall en la 12 y las dos imágenes de la 13. Se usó `output/Introduccion_Bayes-v5.pptx` (SHA256 `bc04bb1ff55977c0daa879ff556cc4f9ebb2ad9685703ab80b1e2a06bd0eaeed`). El archivo enlazado en el encargo corresponde a otra presentación del seminario.
+
+Se construyó la diapositiva 13 con texto editable y la tipografía, paleta y pie de la presentación. Los términos de Bayes conservan T para pedir té y G para pedir galletas, con sus valores derivados del ejemplo ficticio. El cotejo de fracciones exactas confirmó 4/5. La v6 pasó las comprobaciones de paquete, geometría e importación. Se renderizaron 18 diapositivas y se verificaron 17 imágenes idénticas a la v5 fuera de la diapositiva editada. Solo difieren dos partes internas del paquete, ambas de la 13. Se comprobó la conservación del enlace de la 12. La v6 tiene SHA256 `2d3cb7384bcab1444bfe6e6511f45c9611354a9f5d7f21e8353ee3a987a99d37`. Evidencia local en `.local/bayes-v6/`. La validación visual se realizó con Artifact Tool.
+
+## B135 — Fracción central con indicadores en la diapositiva 13
+
+Registro del 7 de diciembre de 2026, P-ME-212. En la v7 se recupera la composición de la v5 con una fracción central como grupo editable. Cuatro indicadores vinculan cada término con su explicación y se usan T y G, la tipografía y la paleta del material. Se tomó como base la v6 local vigente, SHA256 `62c462134a74b662901ed5bb8ad03460b76935211674483770ba05b907a1addd`, que ya incluía ajustes posteriores a B134.
+
+Verificadas la estructura, geometría, edición de los elementos de la ecuación e importación. Se renderizaron las 18 diapositivas de ambas versiones con Artifact Tool. La comparación confirmó identidad visual de las otras 17 e identidad de todas las partes del paquete salvo la diapositiva 13. Archivo local `output/Introduccion_Bayes-v7.pptx`, SHA256 `d1e51e2b22221596b20f111b394af5df9ea306742059e3825aa6a59d08096fa8`. Evidencia local en `.local/bayes-v7/`.
+
+## B136 — Revisión de la v6 definitiva de Introducción a Bayes
+
+Registro del 7 de diciembre de 2026, P-ME-213. La versión designada por Miguel es `output/Introduccion_Bayes-v6.pptx`, SHA256 `d4b1719dd4ce9c43212ba9ccb1bfd063a5ae3b9e25dec59127feff4c1a92a9d3`. Se revisaron el texto visible, las notas y los folios en OOXML. Se renderizaron las 18 diapositivas con Artifact Tool y se inspeccionaron en detalle las láminas 2, 5, 12, 13 y 16. La comprobación del paquete pasó. Se cotejaron la presencia del enlace en la diapositiva 12, los 18 folios y los resultados de los ejemplos, (4/5) y (5/6).
+
+Hallazgos pendientes. Lámina 2: la acción de abrir la puerta aparece sin el protocolo del presentador. Puede mantenerse como reto abierto y explicitar la regla al retomarlo en la 12, según la discusión matemática de [Gill](https://pub.math.leidenuniv.nl/~gillrd/essential_MHP.html). Lámina 5: usar «Longitud conocida: 12 pies» y «Longitud desconocida», pues a priori y a posteriori se refieren al momento de incorporar evidencia. Láminas 9, 12 y 16: «Coocurrencia: el mismo acontecimiento», «Aprender es actualizar» y «De una canica a una muestra de canicas». Lámina 16: puntuar la instrucción sobre las bolsas. En las notas de las láminas 2, 7, 10 y 12, revisar las remisiones según la secuencia física actual: retorno en la 12, actividad de los doce clientes en la 6 y derivación de Bayes en la 11. Se conserva íntegro el PPTX. La condición para el commit no se cumple y el PR #25 permanece en borrador.
+
+## B137 — Referencias de notas e idioma de la v6
+
+Registro del 7 de diciembre de 2026, P-ME-214. En la v6 vigente de Miguel se corrigieron cinco remisiones internas en las notas de las láminas 2, 7, 10 y 12. Las citas que remiten a versiones anteriores se conservaron. Se verificó el atributo `es-MX` en los 363 fragmentos de texto editables del contenido y de las notas, así como en las propiedades de párrafo y estilos predeterminados. Se cerraron dos frases de cuerpo en las láminas 16 y 17. Los títulos y subtítulos aislados se mantuvieron sin punto final, de acuerdo con el [Libro de estilo de la Justicia](https://www.rae.es/libro-estilo-justicia/signos-de-puntuaci%C3%B3n/el-punto/casos-en-los-que-no-se-escribe-punto).
+
+Se comprobó la integridad ZIP, la preservación de las relaciones del paquete y el render de las 18 láminas antes y después. La comparación mostró los dos puntos añadidos y una diferencia de dos píxeles en la lámina 6 sin cambio textual. Actualización en `output/Introduccion_Bayes-v6.pptx`, SHA256 `0d72a3c7f3e28089291a7e4f5f632efc6ff40de51ea65093edbc7186a53c00a8`. Copia íntegra previa en `.local/bayes-v6-idioma/Introduccion_Bayes-v6-antes.pptx`. Trabajo local pendiente de cierre docente.
+
+## B138 — Nueva revisión de la v6 y condición de entrega
+
+Registro del 7 de diciembre de 2026, P-ME-215. V6 revisada en OOXML con SHA256 `2b8d330b596edfffeedc6d465e21d4fea143796a902a0faa645c24bfc09d7643`. La comparación con B137 detectó un cambio de texto en la lámina 4: «aun desconocida» requiere «aún desconocida», con sentido de «todavía». Siguen pendientes «Coocurrencia: el mismo acontecimiento» en la 9, «sabe dónde está el auto» en la 12 y «De una canica a una muestra de canicas» en la 16. La 12 indica que el presentador conoce la ubicación del auto y evita mostrarlo. Una eventual resolución con probabilidades requiere declarar la regla de apertura y de oferta de cambio.
+
+Se verificaron la integridad ZIP, los 18 folios, las remisiones de las notas corregidas en B137, la presencia del vínculo de Monty Hall en la 12, la marca `es-MX` de los tramos de texto y los cálculos exactos de 4/5 y 5/6. Las etiquetas problemáticas de la 5 y la coma de «Aprender es» ya fueron corregidas. La condición para el commit sigue pendiente. El PR #25 permanece en borrador en `c0753f5`.
+
+## B139 — Revisión final de la v6 y entrega documental
+
+Registro del 7 de diciembre de 2026, P-ME-216. Verificadas las cuatro correcciones de Miguel en las láminas 4, 9, 12 y 16. Monty Hall se conserva como pregunta de reflexión. La v6 conserva la ecuación de Bayes en la lámina 13, los 18 folios, el enlace en la 12 y las remisiones internas corregidas. Se comprobaron la marca `es-MX` en los tramos de texto y los resultados de 4/5 y 5/6. Pasó la comprobación de integridad del paquete. Se renderizaron las 18 láminas y se inspeccionaron las cuatro corregidas.
+
+Versión definitiva local: `output/Introduccion_Bayes-v6.pptx`, SHA256 `4c3629f8d6ed6856d73263427981f57f8fdc77a785999708e3f5d63bbb0da3fb`. Se entrega el registro a GitHub en el PR #25, en borrador. El binario, los cambios ajenos y las ilustraciones locales quedan fuera del índice.
