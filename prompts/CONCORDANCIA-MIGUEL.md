@@ -37,3 +37,22 @@ Registro del 7 de diciembre de 2026 por P-ME-219. Se conservan P-ME-198 y P-ME-1
 | --- | --- | --- |
 | P-ME-198 | P-ME-220 | Versionar el PPTX con el cálculo explicado |
 | P-ME-199 | P-ME-221 | Generalizar el ejemplo de la canica azul |
+
+## Conciliación de la copia local del 3–7 de diciembre de 2026
+
+Registro: 2026-12-08. Al recuperar main f4ecd9c, sus P-ME-204–213 ya designaban otras instrucciones. Las diez entradas de la copia local, aún sin commit, conservan íntegros sus mensajes y su orden al incorporarse como P-ME-230–239. Se conservan sus fechas de registro originales. Las referencias de sus notas y fuentes se actualizan en el mismo alcance, sin cambiar los registros previamente publicados.
+
+| ID de trabajo local anterior | ID único | Asunto |
+| --- | --- | --- |
+| P-ME-204 | P-ME-230 | Verificar sincronización publicada y materiales de Drive |
+| P-ME-205 | P-ME-231 | Incorporar a Pita como participante |
+| P-ME-206 | P-ME-232 | Correo de acceso de Pita |
+| P-ME-207 | P-ME-233 | Autorizar invitación de Pita |
+| P-ME-208 | P-ME-234 | Actualizar GitHub y comprobar diapositiva de v3 |
+| P-ME-209 | P-ME-235 | Propuesta gráfica de té y galletas |
+| P-ME-210 | P-ME-236 | Viñeta de clientes en diapositiva 6 |
+| P-ME-211 | P-ME-237 | Puente de coocurrencia a condicional y guía docente |
+| P-ME-212 | P-ME-238 | Explicitar el cociente de probabilidades |
+| P-ME-213 | P-ME-239 | Reflexión sobre Bayes como aprendizaje |
+
+El diagnóstico y las propuestas se produjeron antes de revisar la v6 y los cierres añadidos en main. Se conservan como evidencia fechada, sin presentarlas como diagnóstico actual de producción ni como sustituciones de la v6.

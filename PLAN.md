@@ -470,3 +470,13 @@ Actualización P-ME-226 (2026-12-08). La ficha de la sesión enlaza a Introducci
 ## Vista breve de la Agenda — P-ME-229
 
 El Tablero muestra la sesión en curso o la más próxima con fecha confirmada. El historial se consulta en la suscripción iCalendar y las tareas siguen visibles en la Agenda. Publicación pendiente de verificar tras integrar el PR.
+
+## Comprobación de publicación y materiales — P-ME-230 (2026-12-03)
+
+Prueba real en la PWA: Actualizar lecturas falla y conserva catálogo anterior. POST a sync-reading-catalog del proyecto indicado por config.json publicado devuelve HTTP 404 NOT_FOUND; función no disponible. Pendiente desplegarla, verificar secreto/migración y repetir el flujo. Cuatro PPTX de la carpeta de Drive descargados y verificados en .local/drive-materiales/2026-12-03; tres variantes Bayes recuperadas, IIE v5 idéntica a output. Copias excluidas de Git, sin acreditar sincronización automática entre equipos. Diagnóstico: docs/VERIFICACION-PWA-DRIVE-20261203.md.
+
+2026-12-04 · P-ME-231–233 · Pita incorporada: invitación enviada por Supabase, cuenta creada y acceso a Lecturas habilitado sin coordinación; permisos e aislamiento SQL comprobados. Pendiente recepción del correo e ingreso personal. No se modifica el blog ni se publican datos de contacto.
+
+## Conciliación y entrega documental — P-ME-240–241 (2026-12-08)
+
+Los registros locales del 3–7 de diciembre se conservan como antecedentes P-ME-230–239 tras actualizar desde main f4ecd9c. La v6 y la agenda vigente incorporadas en main son posteriores a esas propuestas para v3: esta entrega no las sustituye. Las cuatro fuentes de diapositivas y su guía de uso se conservan en presentaciones/PROPUESTAS-BAYES-DICIEMBRE.md; los PPTX de propuesta y las copias privadas siguen locales. Se prepara commit/push y PR sin fusión a main.
