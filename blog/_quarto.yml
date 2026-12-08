@@ -26,6 +26,7 @@ project:
     - recursos/git-ia-ficha.pdf
     - recursos/git-ia-ficha.svg
     - presentaciones/Introduccion-iie3t-redes-bayesianas-v5.pptx
+    - presentaciones/Introduccion_Bayes-v6.pptx
 website:
   title: "iie-3t · Seminario"
   favicon: img/favicon.svg

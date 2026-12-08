@@ -1302,3 +1302,9 @@ Se actualizó la [v6 en Drive](https://docs.google.com/presentation/d/100pMUVb60
 Registro del 8 de diciembre de 2026, P-ME-225. Con el PR #25 integrado en `main`, se preparó el [guion docente](docs/SESION-BAYES-2026-12-11.md) y se registró la cita del viernes 11 de diciembre, 14:00–15:00, con 45 minutos para Bayes y 15 para dar seguimiento a la evolución de la semilla sobre IA. La ficha de la app describe ese seguimiento de forma general. Queda pendiente comprobar la publicación tras integrar el PR de agenda.
 
 Se ejecutó `scripts/site.py check` (26 páginas verificadas) y pasaron las dos pruebas del calendario. Se cotejaron la ficha y el iCalendar de la salida del blog y se comprobó que el paquete de la PWA contiene una sola cita para el 11 de diciembre, con los bloques de 45 y 15 minutos.
+
+### Enlace a la presentación y directiva de agenda
+
+Actualización P-ME-226, registrada el 8 de diciembre de 2026. La ficha del 11 de diciembre enlaza la copia pública de Introducción a Bayes v6 en `blog/presentaciones/`, con el mismo mecanismo que el encuentro anterior. El PPTX tiene 4 419 533 bytes y SHA256 `6bd0fd16e4a426574b6226bcb17e515e49f12473ec29a5d70e91d30e4b3875bc`. Se añadió a `AGENTS.md` el procedimiento para registrar, verificar y publicar citas del seminario. La comprobación de producción queda pendiente del PR #32.
+
+Pasaron `scripts/site.py check` y las dos pruebas de calendario. La salida de Quarto conserva la huella del PPTX; el paquete de la PWA emitió el enlace canónico y la misma cita iCalendar en un ensayo con la copia generada de la v6.

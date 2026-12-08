@@ -2195,3 +2195,13 @@ Fecha de registro: 2026-12-08.
 ```text
 ya hice el merge de este pr. hay que preparar todo para la sesión de este viernes 2pm. Hay que anotarla en el calendario del seminario. La actividad será "Entender Bayes despacito", 45 minutos y 15 minutos para darle seguimiento a la evolución de la semilla sobre IA que está preparando [REDACTADO]. Asegurate de que todo quede actualizado en la app del seminario.
 ```
+
+## P-ME-226 — Enlazar la presentación y documentar el registro de la agenda
+
+Fecha de registro: 2026-12-08.
+
+```text
+Hay que agregar el link a la presentación, de modo semejante a la que ya habíamos hecho para la sesión anterior.
+
+Por cierto. Creo que hay que agregar esta rutina de registro en la agenda del seminario a la directiva del proyecto, de modo que sea más sencillo y reproducible cumplir con peticiones como la que hice esta vez.
+```

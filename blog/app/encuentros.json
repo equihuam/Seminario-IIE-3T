@@ -19,7 +19,8 @@
     "title": "Entender Bayes despacito",
     "starts_at": "2026-12-11T14:00:00-06:00",
     "sequence": 0,
-    "updated_at": "2026-12-08T06:29:37Z",
+    "updated_at": "2026-12-08T06:42:27Z",
+    "presentation": "../presentaciones/Introduccion_Bayes-v6.pptx",
     "status": "confirmada",
     "topics": "Actualizar probabilidades con evidencia y dar seguimiento a una semilla sobre IA en preparación.",
     "activities": [
