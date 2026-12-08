@@ -401,3 +401,62 @@ Entrega P-ME-180 (2026-11-19): se preparan commit, push y PR documental del rein
 ## Sincronización desde la PWA — P-ME-198 (2026-11-27)
 
 Implementada en la rama miguel/sincronizar-zotero-lecturas. El botón Actualizar lecturas solicita una sincronización de Zotero a Supabase y después recarga el selector. Pendiente activar la función y su secreto de lectura, aplicar la migración e integrar la PWA por PR. Cierre en producción: un miembro habilitado pulsa el botón y encuentra una referencia nueva sin ejecutar el sincronizador manual.
+
+## Recuperación del juego de canicas — P-ME-181 (2026-11-19)
+
+Creado ejercicios/ como catálogo de dinámicas y ejercicios/tres-bolsas/ como base de trabajo. Recuperados los 17 originales de Dropbox Curso posgrado/2015/Día 3/Ejercicio canicas; tamaños y content_hash cotejados y SHA256 registrados en manifiesto. Originales locales excluidos de Git; sin publicación. Inspección textual inicial de Bolsas.pptx, canicas.csv y cabecera Netica; ecosistemas2.xlsx contiene CSV pese a su extensión. Pendiente reconstruir composición de bolsas y reglas con el equipo antes de adaptar o implementar. No se ejecutaron redes ni se recalcularon libros.
+
+## Propuesta conceptual de canicas — P-ME-182 (2026-11-19)
+
+Valoración propia como revisor y didacta: equicolorimetría aceptable como referencia convencional del juego, no como definición ecológica general de integridad. Propuesta candidata: primera ronda con contexto común y tres bolsas (referencia y dos alteraciones de distinta dirección); segunda con referencia contextual no uniforme. Separar presión aplicada, composición verdadera, muestra y condición relativa a referencia. Primera implementación propuesta en R: muestreo individual con reposición, modelo multinomial y posterior Dirichlet sobre proporciones; índice didáctico como función explícita de distancia a referencia, con distribución posterior. Este índice derivado no equivale a un factor latente causal aprendido ni al IIE operativo/TAN. Pendientes de acuerdo: referencia, distancia, tolerancia, diseños de alteración y cantidades. Sin código ejecutado ni aprobación docente de estas elecciones.
+
+Actualización candidata P-ME-184 (2026-11-19): variante de bolsas bicolores con referencia 1:1 por contexto, seguida de alteración y estimación. Preferencia didáctica propuesta: mantener número total, sustituir colores, variar condición dentro de cada contexto por rondas y ocultar recetas al grupo que estima. Separar magnitud y dirección; formular verosimilitud binomial para extracciones individuales con reposición. Consulta directa de §§5.1–5.2 y 21.2 precisa que el índice de distancia de P-ME-182 solo es una convención del juego, no una inferencia general de condición del IIE. Pendiente acuerdo docente; sin código ejecutado.
+
+## Dinámica bicolor implementada — P-ME-185 (2026-11-19)
+
+Preparados ejercicios/tres-bolsas/GUIA.md, simular.R, funciones en R/modelo.R, contextos/recetas sintéticos y 12 comprobaciones en tests/test-modelo.R. Tres contextos cruzados con tres condiciones; N=10, referencia 5:5 y alteraciones 7:3/3:7, 9:1/1:9. Inferencia binomial por enumeración de composiciones, previa uniforme en condición y alternativa uniforme en composición; posterior completa, intervalos, errores frente a verdad y gráfico. Corridas finales verificadas en resultados-verificados/; datos y resultados originales separados. PPTX reconocido como antecedente usado exitosamente para mostrar capacidad inductiva, según Miguel; nueva dinámica aún sin prueba con participantes. Verificación y límites en VERIFICACION.md. Pendientes: revisión docente, prueba física y comprobación de inicio del entorno con perfil/RStudio; ejecución Rscript --vanilla y source en sesión limpia correctas. Sin cambios al blog, commit, push ni PR.
+
+## Presentación de la mecánica — P-ME-186 (2026-11-19)
+
+Preparado output/bolsas-bicolores/Dinamica-bolsas-bicolores-v1.pptx: 12 diapositivas editables con construcción contextual, alteración, reposición individual, registro acumulado, ejecución R, incertidumbre, revelación y anexo de recetas para coordinación. Notas y referencias en todas las diapositivas; original histórico intacto. Render y revisión visual individual; validaciones de paquete/geometría e importación correctas según recibo, corroboradas con ZIP y SHA256. Generador e incidencias documentados en presentaciones/bolsas-bicolores.md. Borrador fuera del blog y excluido de Git; pendiente selección docente y prueba en clase. Sin commit ni publicación.
+
+## Entrega para revisión compartida — P-ME-187 (2026-11-19)
+
+Miguel autoriza commit, push y PR abierto hasta resolver el ejercicio con Octavio. Se entrega guía, datos sintéticos, código/pruebas R, procedencia, generador de presentación e instrucciones para recuperar miguel/ejercicio-canicas en otro equipo. PR previsto en borrador hacia main, sin fusión ni auto-merge. PPTX de trabajo, originales, resultados y cambios locales ajenos quedan excluidos. Correo previsto como borrador local, sin envío; compartir PPTX por separado sigue pendiente de acordar. Las pruebas ejecutadas se conservan en VERIFICACION; revisión del índice antes del commit. Sin cambios al blog: no corresponde render Quarto.
+
+## Revisión con Octavio — entrega P-ME-187–188 (2026-11-19)
+
+Ejercicio compartido mediante commit 8e8834e en miguel/ejercicio-canicas y PR #25 abierto en borrador hacia main. Correo enviado y comprobado en Enviados con paquete complementario (PPTX, antecedentes y resultados), instrucciones de rama y R. No hay confirmación de lectura. Pendientes: revisión conceptual conjunta, ejecución en el equipo de Octavio y prueba de la dinámica; mantener PR abierto sin fusionar hasta acuerdo. Los resultados y materiales binarios permanecen fuera de Git; fuente y guía están en la rama. Registros locales ajenos preservados.
+
+## Probabilidad principal de integridad — P-ME-190 (2026-11-19)
+
+Actualizada la guía, el script R y el PPTX v0.2 (14 diapositivas): P(K=N/2 | muestra, contexto y modelo) como resultado principal; grado Z, posterior e intervalo conservados. Quince comprobaciones correctas y ocho CSV reproducidos; resultados antiguos preservados. Presentación revisada visualmente y paquete validado; evidencia e incidencias en VERIFICACION.md y presentaciones/bolsas-bicolores.md. Continuar en miguel/ejercicio-canicas y PR #25 abierto en borrador, sin fusionar. Pendiente revisión con Octavio y prueba con participantes. PPTX local fuera de Git; se versiona su generador.
+
+
+## Introducción a Bayes — Aportación de Octavio (P-ME-196, 2026-11-28)
+
+Resguardado `Introduccion_Bayes.pptx` fuera del blog. Incorporada a la guía de la dinámica bicolor una [actividad candidata de 15 minutos](ejercicios/tres-bolsas/INTRODUCCION-BAYES.md) que pasa de los conteos de té y galletas al diagnóstico con dos bolsas. El ejercicio breve fija dos composiciones y explicita la previa; el modelo de la dinámica completa conserva su propia previa y el grado de condición Z. Pendiente que Miguel y Octavio acuerden cuándo usar la actividad y comprueben con el grupo si se distingue la verosimilitud de la posterior.
+
+Actualización P-ME-206 (2026-12-07). La rama local avanzó hasta `26e0ca8`, cabecera del PR #25 en GitHub. La actividad de 15 minutos enlaza la presentación v3. El bloque de 30 minutos del PR #29 sigue disponible como opción docente. El PR #25 continúa en borrador.
+
+Actualización P-ME-208 (2026-12-07). Recibida la v4 de Miguel y Octavio, con una mención a Monty Hall en la diapositiva 14 y un espacio para el desafío en la diapositiva 2. La propuesta de apertura queda registrada en B131 para discusión docente. La v4 se conserva junto al [registro de aportaciones](docs/aportaciones/README.md#introducción-a-bayes-v4).
+
+Actualización P-ME-209 (2026-12-07). Preparada la v5 local en `output/Introduccion_Bayes-v5.pptx` con el desafío de Monty Hall en la diapositiva 2, su recuperación en la 14 y los folios del 01 al 19. Evidencia de revisión en B132.
+
+Actualización P-ME-211 (2026-12-07). La v5 ajustada por Miguel tiene 18 diapositivas y el video de Monty Hall en la 12. La copia local `output/Introduccion_Bayes-v6.pptx` incorpora la nueva lectura de la ecuación de Bayes en la 13, con la notación T y G. Verificación en B134.
+
+Actualización P-ME-212 (2026-12-07). La v7 local devuelve la ecuación al centro de la diapositiva 13 como una fracción editable, con cuatro indicadores, notación T y G y el estilo del resto de la presentación. Evidencia en B135.
+
+Actualización P-ME-213 (2026-12-07). Miguel indicó que la v6 actualizada es la versión definitiva y retiró la v7. La revisión de la v6 encontró correcciones pendientes en el enunciado de Monty Hall, las etiquetas de probabilidad del billar, el texto y las referencias internas de las notas. El commit y la actualización del PR quedan pendientes de subsanar los hallazgos de B136.
+
+Actualización P-ME-214 (2026-12-07). Ajustados en el mismo PPTX v6 los números de diapositiva en las notas, el idioma de corrección de los textos editables a `es-MX` y el punto final en dos frases del cuerpo. Los títulos y subtítulos aislados conservan la pauta del [Libro de estilo de la Justicia](https://www.rae.es/libro-estilo-justicia/signos-de-puntuaci%C3%B3n/el-punto/casos-en-los-que-no-se-escribe-punto). Miguel continúa trabajando en la v6.
+
+Actualización P-ME-215 (2026-12-07). La nueva revisión de la v6 confirmó los folios, las remisiones corregidas de las notas, el enlace de la 12 y los resultados de los ejemplos. Quedan correcciones ortográficas en el texto visible, registradas en B138. Se mantiene el PR #25 en borrador, pendiente de la entrega condicionada por Miguel.
+
+Actualización P-ME-216 (2026-12-07). Verificadas las cuatro correcciones de Miguel y cerrada la revisión de la v6. El registro documental se entrega al PR #25 en borrador. La presentación definitiva se conserva localmente en `output/Introduccion_Bayes-v6.pptx`. Evidencia en B139.
+
+Actualización P-ME-217 (2026-12-07). La [v6 definitiva](https://docs.google.com/presentation/d/100pMUVb60nabr6tP9tfg6Y-_c06AZMGB/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) está disponible como PPTX en «Seminario IIE-3T — Materiales de clase». El enlace figura en el PR #25, que permanece en borrador. Se cotejó la huella de Drive con la copia local.
+
+Actualización P-ME-219 (2026-12-07). Se conciliaron los registros de la rama del ejercicio con la base de main que incorpora el PR #31. El PR #25 sigue en borrador.
+
+Actualización P-ME-224 (2026-12-08). La [v6 revisada](https://docs.google.com/presentation/d/100pMUVb60nabr6tP9tfg6Y-_c06AZMGB/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) está disponible en Drive con el enlace existente. Incluye las viñetas de las diapositivas 2 y 3. Se cotejó la huella de la copia de Drive con la local. Evidencia en B144 y seguimiento en el PR #25 en borrador.

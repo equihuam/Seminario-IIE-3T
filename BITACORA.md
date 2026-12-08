@@ -1076,3 +1076,223 @@ PGlite comprobó el conteo de primeras versiones, las ventanas y el rechazo de c
 ### Ajuste proporcional del chequeo diario (2026-12-06)
 
 Por indicación de Miguel se unifica la primera ventana manual y automática en 24 horas, se admite un corte compartido confirmado al inicializar y se protege el aviso pendiente ante un corte posterior. Se conserva la coordinación humana y el correo como referencia, sin nuevas tablas ni cambios de permisos. Se amplían las aserciones de inicialización y repetición. La ejecución de PGlite y PowerShell del parche queda pendiente de comprobación en un entorno con sus dependencias. No se activa Supabase ni la tarea, no se envían correos y no se fusiona el PR.
+
+## Recuperación de antecedentes de canicas — P-ME-181 (2026-11-19)
+
+Por encargo de Miguel, localizado Ejercicio canicas en Dropbox y recuperados íntegramente sus 17 archivos en ejercicios/tres-bolsas/originales. Creado catálogo ejercicios/ y guía de procedencia, inventario y límites de lectura. Verificación mediante Python del entorno .venv: 17 tamaños y 17 huellas Dropbox coincidentes; SHA256 individuales en manifiesto. Detectado ecosistemas2.xlsx como CSV conservado sin cambios. Lectura del texto de cinco diapositivas, CSV y cabecera de una red; sin revisión visual, ejecución Netica o recálculo. Originales excluidos de Git; sin cambios al blog, render ni publicación. Rama miguel/ejercicio-canicas desde origin/main actualizado 46ab84a; cambios documentales e ilustraciones anteriores preservados. Pendiente adaptación docente; no se inventaron composiciones ni se eligió red canónica.
+
+Verificación de cierre P-ME-181: git diff --check sin errores; exclusión de originales comprobada; política de scripts/check_repo.py aplicada directamente a los cuatro nuevos archivos documentales sin incidencias. Comprobación del índice existente correcta (324 archivos); los nuevos documentos todavía no están en el índice. Sin commit, push ni PR.
+
+## Valoración de la analogía de canicas — P-ME-182 (2026-11-19)
+
+Revisión conceptual y didáctica propia en la conversación. Consultados README, PLAN, criterios de calidad, FUENTES-Y-DECISIONES y guía del antecedente recuperado. Propuesta: referencia contextual explícita, separar estado verdadero de muestreo y distinguir índice composicional derivado de factor latente generativo. Secuencia candidata de contexto común a referencias distintas; inferencia multinomial–Dirichlet propuesta para R, sin implementar ni probar. Consulta directa del manuscrito no disponible en ../iie-teoria/iie-teoria.qmd; acceso web al render también fallido. El contraste con §§3–5 y 21 se apoya en el mapa de evidencia del proyecto (versión allí registrada 2e3d377), no en una nueva lectura del manuscrito. Se conservan originales, SVG y blog. La propuesta no se registra como acuerdo científico docente.
+
+## Ubicación confirmada del manuscrito — P-ME-183 (2026-11-19)
+
+Miguel indica C:/Users/equih/0 Versiones/iie-teoria y autoriza lectura de su contenido asociado. Comprobados HTML _manuscript/iie-teoria-preview.html (título Modelo de tres capas para la integridad ecosistémica) y fuente iie-teoria.qmd. SHA256 de la fuente: 6CEE34177FB38EB66B20610FA606D84DB9FB36E0426E6CBE8D3582932790B502, idéntico al registro de FUENTES-Y-DECISIONES. Localizadas §5.2 y §21; sin nueva lectura integral ni comprobación de equivalencia completa HTML/fuente. Consulta de HEAD denegada por el entorno; no se atribuye un commit actual. Resuelta la ubicación faltante en P-ME-182. Sin modificaciones ni ejecución en el repositorio fuente.
+
+## Variante bicolor propuesta — P-ME-184 (2026-11-19)
+
+Miguel propone construir bolsas equicolorimétricas de dos colores mediante asignación contextual y alterar después sus proporciones, antes de estimar. Valoración propia favorable: contexto selecciona colores admisibles y referencia 1:1; presión/proceso de alteración modifica composición, condición describe estado resultante y muestreo produce detección. Lectura directa de iie-teoria.qmd §§5.1–5.2 y 21.2 (fuente en C:/Users/equih/0 Versiones/iie-teoria; huella comprobada en P-ME-183). §5.2 advierte que inferir condición no se reduce mecánicamente a distancia: se matiza la propuesta P-ME-182 y se recomienda modelo generativo explícito con magnitud y dirección de alteración separadas. Pendientes: fijar cantidades, niveles, mecanismo, réplica/cruce contexto-condición y escala didáctica. Sin implementación R, pruebas ni modificaciones a la fuente externa.
+
+## Guía y modelo ejecutable de bolsas — P-ME-185 (2026-11-19)
+
+Implementada la variante autorizada en ejercicios/tres-bolsas/: guía conceptual/práctica, recetas sintéticas, módulo R reutilizable, ejecutor y pruebas. El índice es la condición definida por la mecánica del juego, con dirección separada; no se atribuye al IIE operativo ni se afirma entrenamiento de TAN. Se incorporó literalmente el reporte de Miguel sobre uso exitoso previo del PPTX con fin inductivo, distinguiéndolo del propósito actual. Los 17 originales, incluido PPTX, conservan sus SHA256.
+
+Verificación: R 4.6.0 en Windows, Rscript --vanilla; 12 comprobaciones correctas, corrida completa y repetición, siete CSV idénticos byte por byte (1800 extracciones, 36 comparaciones, 216 marginales, 396 estados conjuntos, 72 resúmenes de sensibilidad). Llamada con source en sesión limpia también concluyó y reprodujo los siete CSV. Rechazo de salida existente comprobado sin sobrescritura. PNG final inspeccionado tras corregir recorte inicial de etiquetas; SHA256 y comandos en VERIFICACION.md. Conservado caso C2_R2 a n=60 cuyo intervalo no contiene Z real; sin selección de semilla para ocultarlo. Encabezados, enlaces, exclusiones Git y política por archivo correctos; git diff --check sin errores. No se renderizó el blog porque no cambió.
+
+Límite observado: avisos de locale C.UTF-8 en arranque; R usó C y completó la ejecución limpia. Un intento adicional cargando el perfil del proyecto no terminó y se interrumpió; causa no determinada, sin modificar renv/Rprofile/RStudio. No se acredita arranque del IDE ni prueba con participantes. Archivos y cambios anteriores preservados en miguel/ejercicio-canicas; sin commit, push, PR ni integración.
+
+## PPTX de mecánica bicolor — P-ME-186 (2026-11-19)
+
+Creado borrador local de 12 diapositivas y notas, formas editables de canicas, tres tablas nativas y gráfico vectorial de incertidumbre basado en C2_R2. Se conserva el resultado desfavorable n=60 y se distinguen capas, presión y composición. PPTX histórico no modificado. Revisadas visualmente las 12 diapositivas; recibo de paquete y geometría sin hallazgos e importación comprobada. SHA256 final 14d9baf9f93abd68850257a9611194c4c4b0f926a00a70311109eb2a46eb6669; 71573 bytes. Generador en presentaciones/crear-bolsas-bicolores.mjs y evidencia/incidencias en presentaciones/bolsas-bicolores.md. Fue necesario resolver variable de runtime y elevar la escritura final por enlace denegado; proceso final reportó código 1 pese a generar archivo y recibo, verificados independientemente. No se acredita prueba en PowerPoint nativo o con participantes. Fuera del blog, sin commit/push/PR.
+
+## Entrega del ejercicio para Octavio — P-ME-187 (2026-11-19)
+
+Autorizados commit y push del ejercicio y PR abierto hasta resolverlo con Octavio. Preparada guía TRABAJO-COMPARTIDO con rama explícita, actualización ff-only, ejecución R y límites de lo incluido en Git. PPTX original y borrador excluidos; se comparte generador. Se conservan sin integrar registros previos ajenos e ilustraciones concurrentes. Correo previsto como borrador local, sin envío. Main remoto coincide con base 46ab84a y no había PR abierto para esta rama al iniciar. La entrega se deja en borrador, sin fusión ni publicación; identificadores de entrega se informarán al finalizar.
+
+## Cierre de entrega y correo — P-ME-187–188 (2026-11-19)
+
+Commit 8e8834e subido a origin/miguel/ejercicio-canicas; PR #25 abierto en borrador hacia main: https://github.com/equihuam/Seminario-IIE-3T/pull/25. Permanece sin fusionar para resolver la dinámica con Octavio. Índice de 338 archivos comprobado sin incidencias, también por el hook. Se excluyeron los registros anteriores ajenos y las ilustraciones locales.
+
+P-ME-188 autoriza adjuntar materiales fuera de Git. Correo enviado a Octavio con instrucciones de rama y ejecución, enlace al PR y ZIP de 6263881 bytes: PPTX nuevo, 17 antecedentes y nueve archivos de la corrida verificada, más manifiesto y LEEME. Contenido y huellas comprobados antes del envío; Gmail devuelve SENT y lectura posterior confirma destinatario, asunto, nombre y tamaño del adjunto. SHA256 del ZIP: ae495cf498b13d37011d54162e2d1a2338d52d73f934fc44d2e51de04dcf708d. Paquete conservado en private/correos, fuera de Git. No se acredita recepción o lectura por Octavio. Sin fusión, auto-merge ni publicación.
+
+## Consulta sobre índice probabilístico — P-ME-189 (2026-11-19)
+
+Revisión propia de iie-teoria.qmd §§21.9–21.10 en la ruta autorizada y del modelo R actual. La propuesta encaja con definir un evento de integridad y reportar su probabilidad posterior, distinguiéndola del grado Z y su media. En el juego discreto, evento inicial candidato K=N/2 equivale a Z=1; prob_equilibrio ya calcula su probabilidad. Una región tolerante requeriría acuerdo previo, sin elegirla según resultados. Se propone protagonismo didáctico de esa consulta conservando toda la posterior y Z; no se modificaron código, guía, PPTX ni PR, al tratarse de una valoración conceptual. Caso consultado C1_R1, n=12, x=6: media Z≈0.8458 y probabilidad de equilibrio≈0.4535, evidencia de que no son intercambiables. La probabilidad depende de referencia, modelo y previa; no es porcentaje de integridad ni intensidad de alteración.
+
+
+## Probabilidad de integridad incorporada — P-ME-190 (2026-11-19)
+
+La petición convierte la consulta de integridad en resultado principal y conserva grado de condición. Actualizados guía, código/pruebas R, instrucciones compartidas y generador/PPTX v0.2 de 14 diapositivas. Evento exacto contextual 5:5 fijado antes de observar; previa y muestras sin cambios. Quince comprobaciones correctas, ocho CSV idénticos entre corridas y 36 comparaciones previas conservadas. Revisión visual de las 14 diapositivas y gráfico principal; paquete/geometría e importación comprobados, con incidencia de código final 1 documentada y ZIP/huella verificados aparte. Revisión conceptual propia, no independiente; pendiente discusión con Octavio y validación pedagógica. Entrega en el mismo PR #25, abierto en borrador sin fusión. Originales, resultados, PPTX y modificaciones ajenas quedan fuera del commit; fuente de presentación versionada. No se envía correo nuevo.
+
+## Envío del PPTX v2 a Octavio — P-ME-191 (2026-11-19)
+
+Por instrucción expresa de Miguel se envió el PPTX actualizado como respuesta al correo anterior. Mensaje breve: probabilidad posterior del evento 5:5 como resultado principal, grado Z y su incertidumbre conservados; rama miguel/ejercicio-canicas, no main; PR #25 abierto en borrador y sin fusión. Gmail confirmó SENT y la lectura posterior de Enviados verificó destinatario Octavio y adjunto Dinamica-bolsas-bicolores-v2.pptx de 81535 bytes. Huella local cotejada antes del envío: bfe150d8eddeca1df962ec8cc04ea529b8fa56a4a037482f7f11928cdc9eb48b. No se acredita recepción o lectura. Registro local de este envío, sin nuevo commit ni modificación del PR.
+
+
+## Versionado del registro de envío — P-ME-192 (2026-11-19)
+
+Miguel autoriza commit y push del registro P-ME-191 y de esta instrucción en miguel/ejercicio-canicas, PR #25. Se seleccionan únicamente las nuevas entradas de BITACORA.md y prompts/miguel.md; se conservan fuera del índice los cambios ajenos de esos archivos, PLAN.md e ilustraciones locales. PR abierto y en borrador hasta revisión con Octavio, sin fusionar. Cambio exclusivo de trazabilidad: no modifica código, materiales ni blog; no se repiten las pruebas R o el render. La comprobación del índice se ejecuta mediante el hook del commit.
+
+## Checklist de revisión con Octavio — P-ME-193 (2026-11-19)
+
+Preparado ejercicios/tres-bolsas/REVISION-OCTAVIO.html autocontenido y enlazado desde README: seis puntos de revisión, casillas, notas de acuerdos, descarga de copia anotada e impresión carta. Prioriza definición del evento íntegra y distinción respecto al grado Z; conserva supuestos, tres capas, comprobación práctica y acuerdo de cierre. Edge/Playwright local: seis casillas, guardado y reapertura con marcas/notas conservadas, sin errores JavaScript ni desbordamiento a 390 px; capturas de escritorio y móvil revisadas. Primera ejecución de QA falló por ruta ESM de Windows; corregida a file URL, la ejecución completa pasó. Original entregado sin casillas marcadas ni notas de prueba. Cambio fuera del blog, sin alterar análisis R ni PPTX; no se repiten render Quarto ni pruebas numéricas. PR #25 permanece abierto en borrador, sin fusión; cambios ajenos excluidos.
+
+## Envío del checklist HTML a Octavio — P-ME-194 (2026-11-19)
+
+Enviado por instrucción expresa de Miguel, como respuesta en el mismo hilo, REVISION-OCTAVIO.html autocontenido. El correo explica descargar y abrir en navegador, marcar puntos, registrar acuerdos y descargar una copia anotada antes de cerrar; invita a compartirla para revisión conjunta. Recuerda rama miguel/ejercicio-canicas, no main, y PR #25 abierto en borrador sin fusión. Gmail confirmó SENT; lectura posterior de Enviados verificó destinatario Octavio y adjunto HTML de 8558 bytes. Archivo cotejado con la versión Git antes de enviarlo; SHA256 16688c2f130c79b3c5a7a1f7452684160e8542d63d87ad1ac767d76dd8bef1eb. No se acredita recepción ni lectura. Registro local, sin nuevo commit, push o modificación del PR.
+
+
+## Versionado del envío del checklist — P-ME-195 (2026-11-19)
+
+Miguel autoriza commit y push del registro P-ME-194 y de esta instrucción en la misma rama miguel/ejercicio-canicas. Se seleccionan únicamente las entradas nuevas de BITACORA.md y prompts/miguel.md, preservando los cambios ajenos y las ilustraciones locales fuera del índice. PR #25 abierto en borrador y sin fusionar hasta revisión con Octavio. Cambio exclusivo de trazabilidad; no modifica código, materiales ni blog, por lo que no se repiten pruebas R o render. La comprobación del índice se ejecuta mediante el hook del commit.
+
+
+## B120 — Introducción a Bayes recibida y contrastada con el ejercicio bicolor
+
+Fecha de registro: 2026-11-27. Prompt: P-OE-003. Propuesta de Octavio elaborada con ChatGPT en O_Seminario_integridad, pendiente de discusión con Miguel. En octavio/introduccion-bayes (base 4b2381b), ZIP inspeccionado por rutas, tipos y CRC; cuatro archivos incorporados sin sobrescritura en ejercicios/tres-bolsas/introduccion-bayes/. README, propuesta y HTML preservados byte a byte; VERIFICACION.md ampliado con procedencia, huellas, resultados y observaciones propias de didacta/revisor, sin revisión independiente. No se ejecutaron instrucciones del adjunto fuera del encargo.
+
+Verificación: R 4.3.0 instalado fuera de PATH, sin modificar renv ni instalar herramientas; 15 pruebas originales correctas y corrida nueva completa. Referencia directa de R/modelo.R comparada con HTML en 1.526 casos bajo ambas previas: masas K/Z, probabilidad de integridad, media, intervalos y masa efectiva, tolerancia 1e-10 y máximo error 1.0103029524088925e-14. Dos secuencias de 200 observaciones idénticas a la corrida R; resultados de las diapositivas físicas 9/10 cotejados con el generador v2, sin abrir el PPTX binario. Edge Windows abrió el archivo real por file:// offline, sin solicitudes externas ni errores JavaScript; interacción y capturas a 1440/390/320 px. Desbordamiento de modalidad 4 a 320 px documentado. Evidencias en .local/qa-introduccion-bayes/, fuera de Git. Advertencias de locale R conservadas.
+
+Pendientes: corregir presentación móvil antes de compartir; explicitar transición binaria/once hipótesis y convención de colores; cotejar referencia de Pearl/Mackenzie, probar tiempos y comprensión con participantes; mejorar explicación de intervalos, validación de entradas, accesibilidad y exportación de sesiones aleatorias. No se cambian definiciones, previas ni recetas. R 4.3.0 difiere del 4.6.0 de Miguel; no se declara reproducción del entorno bloqueado ni validación pedagógica/ecológica. Materiales originales de Miguel y blog intactos; sin commit, push, PR ni fusión. Detalle y límites en ejercicios/tres-bolsas/introduccion-bayes/VERIFICACION.md.
+
+
+## B121 — Introducción a Bayes v0.3: notación común, intervalos y sesiones reconstruibles
+
+Fecha de registro: 2026-11-27. Prompt literal P-OE-004. Propuesta de Octavio discutida con ChatGPT; implementación/revisión propia de Codex, sin revisión independiente. Trabajo en octavio/introduccion-bayes; cambios v0.2 y evidencias anteriores conservados. README, propuesta, simulador y verificación actualizados a v0.3. Se cotejan convenciones de GUIA.md, modelo R y generador PPTX de Miguel en 4b2381b: A integridad, B observar azul, K/x cuentan primer color. Tabla de notación, glosario, transición dos/once, ejemplo hipotético de media .72 y probabilidad contenida diferenciada de cobertura y de P(A). Referencia bibliográfica general cotejada en editorial/coautor; páginas, tabla y ecuación pendientes de consulta del capítulo.
+
+HTML autónomo: adaptación a 320 px, tablas accesibles, cuantiles/probabilidad contenida, validación visible sin recorte silencioso, exportación/importación con reconstrucción de trayectoria y resultados recalculados. La verdad oculta no se exporta; una sesión importada sin ella no puede continuar muestreando ni revelar. Resultados y límites en ejercicios/tres-bolsas/introduccion-bayes/VERIFICACION.md; scripts, capturas y sesiones de prueba en .local/qa-introduccion-bayes-v03/, excluidos.
+
+Verificaciones repetidas: 15 pruebas R correctas y 1.526 casos bajo ambas previas (máximo error 1.0103029524088925e-14, tolerancia 1e-10). Corrida R nueva: secuencias de 200 datos por caso iguales a las archivadas; resultados de diapositivas físicas 9/10 conservados, cotejados con generador, sin abrir el PPTX binario. Pruebas nuevas: 800 actualizaciones secuenciales (máximo error 9.325873406851315e-15), cinco pasos binarios, ejemplo .72, 17 reconstrucciones de sesión y descarga/importación real sin verdad prematura. Rechazos de entradas/archivos inválidos y recálculo de resultados manipulados comprobados. Edge Windows offline por file://: sin errores JavaScript ni solicitudes externas; cuatro modalidades sin desbordamiento a 320/390/1440 px; controles etiquetados y Tab/Enter comprobados. Incidencias iniciales del montaje de prueba corregidas y registradas, sin cambiar modelo ni datos.
+
+Límites: R 4.3.0 no reproduce el entorno 4.6.0 de Miguel; advertencias regionales conservadas. Accesibilidad básica, no certificación; eficacia pedagógica, tiempos, referencia bibliográfica precisa y articulación guía/PPTX/HTML pendientes de revisión humana. Sin cambios a originales de Miguel, modelo R, recetas, previas, blog o renv; sin instalaciones, commit, push, PR ni fusiones. PR #25 intacto. Recomendaciones no equivalen a acuerdos docentes.
+
+
+## B122 — Guion Word y presentación de apertura docente de Bayes
+
+Fecha de registro: 2026-11-27. Prompt P-OE-005. Octavio proporciona primera versión de Introduccion_Bayes.pptx y Guia_docente_Bayes.docx para un bloque candidato de 30 minutos previo a las bolsas bicolores. Sesión no impartida; sin eficacia pedagógica acreditada. Revisión propia de contenido, no independiente. Copias íntegras en ejercicios/tres-bolsas/introduccion-bayes/materiales-docentes/ con SHA256 cotejado; Word como guion único, PPTX de 14 láminas sin notas de exposición. README/propuesta actualizados para distinguir la apertura de 30 minutos, la secuencia amplia de 53 y la continuación con Miguel, sin sumarlas automáticamente.
+
+Política revisada: DOCX de 43536 bytes compatible; PPTX de 36151 bytes excluido por .gitignore y rechazado por check_repo para índice fuera de la excepción de blog/presentaciones. Se conserva solo local y excluido, con advertencia de que no viaja con Git; no se fuerza su inclusión ni se altera la política/blog. Compartir por separado o acordar excepción futura. Procedencia y huellas en VERIFICACION.md.
+
+Verificación: CRC/OOXML correctos, sin relaciones externas. Consistentes los conteos de cafetería, Bayes 5/6, secuencia binaria y sensibilidad de previas .1/.5/.9. Renderizador DOCX empaquetado falló por falta de LibreOffice; alternativa nativa de Word/PowerPoint en solo lectura y sin macros exportó 16 páginas y 14 PNG. Contactos de todas las páginas/láminas inspeccionados, sin recortes evidentes; no auditoría completa al 100% ni ensayo con proyector. Evidencias excluidas en .local/qa-materiales-docentes-bayes/. Cotejo parcial nuevo: figura 3.2, página inglesa 98, en PDF de erratas del sitio de Pearl; tabla/ecuación y traducción española no cotejadas íntegramente. Matiz histórico de Hume 1739/1748 y límites documentados, sin modificar binarios.
+
+Pendientes: decidir continuación inmediata/otra sesión, afinar formulación probabilística del cierre del PPTX, ensayar tiempos y comprensión, y acordar destino versionable del PPTX si se desea compartir mediante Git. Word permanece guion de referencia y no se duplica en notas. Simulador v0.3, originales de Miguel, R y blog intactos; sin instalaciones, commit, push, PR ni fusión.
+
+
+## B123 — Ajustes y entrega de la introducción a Bayes para revisión conjunta
+
+Fecha de registro: 2026-11-27. Prompt P-OE-006. Octavio acepta recomendaciones y autoriza commit, push con seguimiento de octavio/introduccion-bayes y PR en borrador hacia miguel/ejercicio-canicas, sin fusiones ni cambios al PR #25/main. Fetch confirma la base remota de Miguel sin novedades en 4b2381b. Propuesta todavía no impartida ni aprobada como acuerdo académico.
+
+Word: dos transiciones ajustadas a «siguiente etapa del ejercicio» y posibilidad de mismo día/encuentros diferentes. PPTX local: cierre probabilístico solicitado, 24 pt y cuadro de 118 pt; texto nativo de 86.4 pt, PNG inspeccionado sin recortes. Word mantiene 16 páginas, página modificada revisada. Solo se editan las partes OOXML de contenido indicadas en VERIFICACION; originales de Dropbox preservados. Huellas actuales: DOCX d5559259904a815e26cce1802c55d72889351674c5b81bc6dcece6c0120431d2; PPTX f1271c8d94501401048a67a563965c12673433e2864d2f456e131f319bd4d065. El PPTX se compartirá por separado; sigue excluido de Git. Simulador v0.3 intacto y resultados de su verificación conservados.
+
+Se prepara entrega de siete archivos: cuatro de la ampliación, guion DOCX y dos registros. Verificar el índice real antes del commit; no incluir evidencias, PPTX ni temporales. README/propuesta actualizados; verificación, procedencia, limitaciones y discusión pendiente en ejercicios/tres-bolsas/introduccion-bayes/VERIFICACION.md. R 4.3.0 difiere del entorno de Miguel, falta ensayo con participantes y cotejo bibliográfico completo. No se renderiza el blog, que no cambió. La entrega para revisión no autoriza fusión ni declara eficacia docente.
+
+
+## Introducción a Bayes con la aportación de Octavio — P-ME-196 (2026-11-28)
+
+Resguardado el PPTX original de Drive y cotejados tamaño, SHA256 e integridad ZIP de la copia. Leído el texto de las 14 diapositivas. Incorporada a la guía de la dinámica bicolor una actividad candidata: condicionamiento con té y galletas, actualización con una canica y sensibilidad a la previa. Revisión conceptual propia de los supuestos de billar y de las dos composiciones. Verificados en Python 3 con fracciones exactas los conteos, posteriores, porcentajes y enlaces de la guía. Pendientes el acuerdo docente sobre el uso y la prueba con participantes. Trabajo local en la rama del ejercicio, fuera del blog.
+
+
+## Puente entre las diapositivas 8–11 — P-ME-197 (2026-11-28)
+
+Añadido a la guía un texto candidato para la diapositiva 11. Conecta el denominador de té y galletas con la probabilidad total de observar azul y deriva ambas rutas desde la selección y composición de las bolsas. El texto propone rotular los colores en la diapositiva 10. El PPTX original queda como fuente.
+
+
+## Introducción a Bayes v2 — P-ME-220 (2026-11-28)
+
+Preparado output/Introduccion_Bayes-v2.pptx. La diapositiva 10 rotula la composición por color; la 11 explica ambas rutas para observar azul y las vincula con el denominador del ejemplo de galletas. Verificados ZIP, XML, límites de las cajas de texto y que solo cambiaron las diapositivas 10 y 11. Huella de la versión v2: d4ba259eb48eaec7d782f5cd263fd89ca55e0f2211504ff51501c9ab5ae96f59. Fuente íntegra cotejada con su huella. Revisión visual pendiente por falta de renderizador PowerPoint en el entorno. Versión local de trabajo fuera del blog.
+
+
+## Introducción a Bayes v3 — P-ME-221 (2026-11-28)
+
+Preparado output/Introduccion_Bayes-v3.pptx. La diapositiva 12 pasa de la comparación de previas a la generalización del ejemplo: más composiciones posibles, muestra con reposición y probabilidad posterior de la composición de referencia. Enlaza con la dinámica en R. Verificados ZIP, cajas dentro de la diapositiva, huella de v2 y que solo cambió la diapositiva 12 respecto a v2. SHA256 de v3: ad170bda1018575558019b365f333d7cadcb89d48daeb60389edf0dd30c4af66. Revisión visual en PowerPoint pendiente.
+
+
+## Entrega de Introducción a Bayes — P-ME-200 (2026-11-28)
+
+Google Drive confirmó las versiones [v2](https://drive.google.com/file/d/1Gou7wkxCidcCkd0yfscMMAR9wE8fnnCI/view) y [v3](https://drive.google.com/file/d/1KAmz133-F4iLJoarh5hEkEY9ryadWE8A/view) en «Seminario IIE-3T — Materiales de clase», con 35 336 y 35 448 bytes respectivamente. La entrega documental parte de d5309f3 e incorpora el material de Octavio ya integrado mediante PR #29. Se mantiene el PR #25 en borrador. La comprobación editorial intentada con scripts/site.py check se detuvo por ausencia de Quarto. Esta entrega no modifica el blog.
+
+## B130 — Entrega de los ajustes de Bayes al PR #25
+
+Registro del 7 de diciembre de 2026, P-ME-206–207. La entrega documenta el paso de dos bolsas a once composiciones y enlaza la actividad de 15 minutos con el guion docente, el simulador y la presentación v3. Se seleccionan únicamente la documentación de Bayes y su trazabilidad. Los registros ajenos y las ilustraciones locales quedan fuera del commit. En Windows, `Rscript --vanilla ejercicios/tres-bolsas/tests/test-modelo.R` pasó las 15 comprobaciones en R 4.6.0. El PR continúa en borrador para revisión conjunta.
+
+## B131 — Monty Hall como desafío de apertura
+
+Registro del 7 de diciembre de 2026, P-ME-208. La v4 aportada por Miguel y Octavio sitúa el desafío en la diapositiva 2 y lo menciona en la 14, durante la pausa sobre aprendizaje con evidencia. Se comprobó el orden leyendo el PPTX, se verificó la integridad ZIP y se cotejó la huella de la copia con el adjunto.
+
+Propuesta asistida por IA para discusión docente. La diapositiva 2 presenta tres puertas y la regla del presentador, que conoce la ubicación del auto, revela siempre una cabra tras otra puerta y ofrece cambiar. Con la puerta 3 abierta, el grupo elige entre mantener la puerta 1 y cambiar a la 2. Una ilustración de concurso muestra la cabra y las dos puertas cerradas con igual iluminación. La pregunta de la diapositiva 14 puede recuperar qué información aportó la acción del presentador. La propuesta se entrega como texto e idea visual para la diapositiva.
+
+## B132 — Monty Hall y folios corregidos en la v5
+
+Registro del 7 de diciembre de 2026, P-ME-209. Miguel aprueba la dinámica de B131. La v5 incorpora el desafío ilustrado y una pausa de 15 segundos en las notas de la diapositiva 2. La diapositiva 14 retoma qué se aprendió al abrir la puerta. El enlace al video que aportaron los docentes se conserva en las notas de la 14. Se ajustan los folios 01–19 al orden físico y la referencia interna de la diapositiva 16 a las diapositivas 10 y 13.
+
+Preparada `output/Introduccion_Bayes-v5.pptx` a partir de la v4 íntegra. Validaciones de paquete, geometría e importación correctas. Las 19 diapositivas de ambas versiones se renderizaron con Artifact Tool. Se inspeccionaron en detalle las diapositivas 2 y 14 y se cotejaron los 19 folios. La v5 tiene SHA256 `e4a9ca6a5321a33c7e8a680dab0844c916a2922695945d215e84df279de31c58`. La ilustración se generó con ImageGen y queda incrustada en la presentación. Criterios, prompt de imagen y evidencias locales en `.local/bayes-v5/`. La comprobación visual corresponde al render de Artifact Tool.
+
+## B133 — Entrega documental de Monty Hall al PR #25
+
+Registro del 7 de diciembre de 2026, P-ME-210. La entrega comprende la procedencia de la v4 y el registro de la v5 descrito en B132. El PPTX de trabajo está excluido de Git. Se conserva el PR #25 en borrador y se mantienen fuera del commit las ilustraciones y los registros locales de otros encargos. Los cambios son documentales y se aplican fuera del blog.
+
+## B134 — La explicación de Bayes usa la notación de té y galletas
+
+Registro del 7 de diciembre de 2026, P-ME-211. La v5 ajustada por Miguel se identificó por sus 18 diapositivas, el enlace a Monty Hall en la 12 y las dos imágenes de la 13. Se usó `output/Introduccion_Bayes-v5.pptx` (SHA256 `bc04bb1ff55977c0daa879ff556cc4f9ebb2ad9685703ab80b1e2a06bd0eaeed`). El archivo enlazado en el encargo corresponde a otra presentación del seminario.
+
+Se construyó la diapositiva 13 con texto editable y la tipografía, paleta y pie de la presentación. Los términos de Bayes conservan T para pedir té y G para pedir galletas, con sus valores derivados del ejemplo ficticio. El cotejo de fracciones exactas confirmó 4/5. La v6 pasó las comprobaciones de paquete, geometría e importación. Se renderizaron 18 diapositivas y se verificaron 17 imágenes idénticas a la v5 fuera de la diapositiva editada. Solo difieren dos partes internas del paquete, ambas de la 13. Se comprobó la conservación del enlace de la 12. La v6 tiene SHA256 `2d3cb7384bcab1444bfe6e6511f45c9611354a9f5d7f21e8353ee3a987a99d37`. Evidencia local en `.local/bayes-v6/`. La validación visual se realizó con Artifact Tool.
+
+## B135 — Fracción central con indicadores en la diapositiva 13
+
+Registro del 7 de diciembre de 2026, P-ME-212. En la v7 se recupera la composición de la v5 con una fracción central como grupo editable. Cuatro indicadores vinculan cada término con su explicación y se usan T y G, la tipografía y la paleta del material. Se tomó como base la v6 local vigente, SHA256 `62c462134a74b662901ed5bb8ad03460b76935211674483770ba05b907a1addd`, que ya incluía ajustes posteriores a B134.
+
+Verificadas la estructura, geometría, edición de los elementos de la ecuación e importación. Se renderizaron las 18 diapositivas de ambas versiones con Artifact Tool. La comparación confirmó identidad visual de las otras 17 e identidad de todas las partes del paquete salvo la diapositiva 13. Archivo local `output/Introduccion_Bayes-v7.pptx`, SHA256 `d1e51e2b22221596b20f111b394af5df9ea306742059e3825aa6a59d08096fa8`. Evidencia local en `.local/bayes-v7/`.
+
+## B136 — Revisión de la v6 definitiva de Introducción a Bayes
+
+Registro del 7 de diciembre de 2026, P-ME-213. La versión designada por Miguel es `output/Introduccion_Bayes-v6.pptx`, SHA256 `d4b1719dd4ce9c43212ba9ccb1bfd063a5ae3b9e25dec59127feff4c1a92a9d3`. Se revisaron el texto visible, las notas y los folios en OOXML. Se renderizaron las 18 diapositivas con Artifact Tool y se inspeccionaron en detalle las láminas 2, 5, 12, 13 y 16. La comprobación del paquete pasó. Se cotejaron la presencia del enlace en la diapositiva 12, los 18 folios y los resultados de los ejemplos, (4/5) y (5/6).
+
+Hallazgos pendientes. Lámina 2: la acción de abrir la puerta aparece sin el protocolo del presentador. Puede mantenerse como reto abierto y explicitar la regla al retomarlo en la 12, según la discusión matemática de [Gill](https://pub.math.leidenuniv.nl/~gillrd/essential_MHP.html). Lámina 5: usar «Longitud conocida: 12 pies» y «Longitud desconocida», pues a priori y a posteriori se refieren al momento de incorporar evidencia. Láminas 9, 12 y 16: «Coocurrencia: el mismo acontecimiento», «Aprender es actualizar» y «De una canica a una muestra de canicas». Lámina 16: puntuar la instrucción sobre las bolsas. En las notas de las láminas 2, 7, 10 y 12, revisar las remisiones según la secuencia física actual: retorno en la 12, actividad de los doce clientes en la 6 y derivación de Bayes en la 11. Se conserva íntegro el PPTX. La condición para el commit no se cumple y el PR #25 permanece en borrador.
+
+## B137 — Referencias de notas e idioma de la v6
+
+Registro del 7 de diciembre de 2026, P-ME-214. En la v6 vigente de Miguel se corrigieron cinco remisiones internas en las notas de las láminas 2, 7, 10 y 12. Las citas que remiten a versiones anteriores se conservaron. Se verificó el atributo `es-MX` en los 363 fragmentos de texto editables del contenido y de las notas, así como en las propiedades de párrafo y estilos predeterminados. Se cerraron dos frases de cuerpo en las láminas 16 y 17. Los títulos y subtítulos aislados se mantuvieron sin punto final, de acuerdo con el [Libro de estilo de la Justicia](https://www.rae.es/libro-estilo-justicia/signos-de-puntuaci%C3%B3n/el-punto/casos-en-los-que-no-se-escribe-punto).
+
+Se comprobó la integridad ZIP, la preservación de las relaciones del paquete y el render de las 18 láminas antes y después. La comparación mostró los dos puntos añadidos y una diferencia de dos píxeles en la lámina 6 sin cambio textual. Actualización en `output/Introduccion_Bayes-v6.pptx`, SHA256 `0d72a3c7f3e28089291a7e4f5f632efc6ff40de51ea65093edbc7186a53c00a8`. Copia íntegra previa en `.local/bayes-v6-idioma/Introduccion_Bayes-v6-antes.pptx`. Trabajo local pendiente de cierre docente.
+
+## B138 — Nueva revisión de la v6 y condición de entrega
+
+Registro del 7 de diciembre de 2026, P-ME-215. V6 revisada en OOXML con SHA256 `2b8d330b596edfffeedc6d465e21d4fea143796a902a0faa645c24bfc09d7643`. La comparación con B137 detectó un cambio de texto en la lámina 4: «aun desconocida» requiere «aún desconocida», con sentido de «todavía». Siguen pendientes «Coocurrencia: el mismo acontecimiento» en la 9, «sabe dónde está el auto» en la 12 y «De una canica a una muestra de canicas» en la 16. La 12 indica que el presentador conoce la ubicación del auto y evita mostrarlo. Una eventual resolución con probabilidades requiere declarar la regla de apertura y de oferta de cambio.
+
+Se verificaron la integridad ZIP, los 18 folios, las remisiones de las notas corregidas en B137, la presencia del vínculo de Monty Hall en la 12, la marca `es-MX` de los tramos de texto y los cálculos exactos de 4/5 y 5/6. Las etiquetas problemáticas de la 5 y la coma de «Aprender es» ya fueron corregidas. La condición para el commit sigue pendiente. El PR #25 permanece en borrador en `c0753f5`.
+
+## B139 — Revisión final de la v6 y entrega documental
+
+Registro del 7 de diciembre de 2026, P-ME-216. Verificadas las cuatro correcciones de Miguel en las láminas 4, 9, 12 y 16. Monty Hall se conserva como pregunta de reflexión. La v6 conserva la ecuación de Bayes en la lámina 13, los 18 folios, el enlace en la 12 y las remisiones internas corregidas. Se comprobaron la marca `es-MX` en los tramos de texto y los resultados de 4/5 y 5/6. Pasó la comprobación de integridad del paquete. Se renderizaron las 18 láminas y se inspeccionaron las cuatro corregidas.
+
+Versión definitiva local: `output/Introduccion_Bayes-v6.pptx`, SHA256 `4c3629f8d6ed6856d73263427981f57f8fdc77a785999708e3f5d63bbb0da3fb`. Se entrega el registro a GitHub en el PR #25, en borrador. El binario, los cambios ajenos y las ilustraciones locales quedan fuera del índice.
+
+## B140 — PPTX definitivo en Drive y enlace en el PR #25
+
+Registro del 7 de diciembre de 2026, P-ME-217. La [v6 definitiva](https://docs.google.com/presentation/d/100pMUVb60nabr6tP9tfg6Y-_c06AZMGB/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) se subió en formato PPTX a «Seminario IIE-3T — Materiales de clase». La lectura posterior de Drive confirmó la carpeta y el tamaño de 3 268 961 bytes. Su SHA256 coincide con el documentado en B139. Se agregó el enlace a la descripción del PR #25. Los registros de esta entrega quedaron locales.
+
+Actualización P-ME-218. Miguel autorizó versionar el registro de la subida en el PR #25 en borrador. El commit se limita al registro documental.
+
+## B141 — Conciliación de registros tras el PR #31
+
+Registro del 7 de diciembre de 2026, P-ME-219. La integración del PR #31 dejó conflictos entre las ramas en la bitácora, el plan y el registro de prompts. Se integró la base `ee733b5` en la rama de canicas y se conservaron ambas aportaciones. Las colisiones P-ME-198 y P-ME-199 se resolvieron conforme a la concordancia de Miguel. El blog y sus archivos generados coinciden con main. El PR #25 se mantiene en borrador.
+
+## B142 — Viñetas para el contexto histórico de Bayes
+
+Registro del 7 de diciembre de 2026, P-ME-222. Se revisaron los cambios de texto de la v6 frente a la copia local de la revisión de idioma y el render de las cinco láminas con cambios de redacción o contenido. Se preparó una lámina editable separada con retratos de De Moivre, Hume y Price y el encabezado del ensayo póstumo para Bayes. La controversia sobre el retrato atribuido a Bayes se documentó en las notas junto con los créditos de las cuatro imágenes.
+
+Propuesta: `output/Introduccion_Bayes-v6-diapositiva-03-propuesta.pptx`. Se verificaron una sola lámina, cuatro imágenes con texto alternativo, créditos en las notas, idioma `es-MX` y diferencias visuales limitadas a la franja bajo los recuadros. El archivo fuente v6 conserva su huella SHA256. Pendiente de selección por Miguel.
+
+## B143 — Chabelo y Monty Hall en la apertura del desafío
+
+Registro del 8 de diciembre de 2026, P-ME-223. Se preparó una propuesta independiente con retratos ilustrados de Chabelo y Monty Hall orientados uno hacia el otro sobre la viñeta del juego. Los retratos se generaron con ImageGen y las notas identifican el encuentro imaginario y las fuentes biográficas. Se conservaron las instrucciones y la pausa ya planteadas en la v6.
+
+Propuesta: `output/Introduccion_Bayes-v6-diapositiva-02-propuesta.pptx`. Se comprobaron una sola diapositiva, los rótulos editables en español de México, las notas y diferencias visuales limitadas al área sobre la viñeta. Se preservó la huella SHA256 de la v6. Pendiente de selección por Miguel.
+
+## B144 — Actualización de la presentación Introducción a Bayes v6
+
+Registro del 8 de diciembre de 2026, P-ME-224. Miguel actualizó el PPTX de 18 diapositivas e incorporó los retratos de Chabelo y Monty Hall en el desafío, así como las viñetas del contexto histórico. Se verificaron la integridad del paquete, los folios 01–18 y la presencia del enlace al video de Monty Hall en la diapositiva 12.
+
+Se actualizó la [v6 en Drive](https://docs.google.com/presentation/d/100pMUVb60nabr6tP9tfg6Y-_c06AZMGB/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) dentro de «Seminario IIE-3T — Materiales de clase», con el mismo identificador. La lectura posterior confirmó 4 419 533 bytes y SHA256 `6bd0fd16e4a426574b6226bcb17e515e49f12473ec29a5d70e91d30e4b3875bc`, iguales a los de la copia local. El registro acompaña la actualización del PR #25 en borrador.

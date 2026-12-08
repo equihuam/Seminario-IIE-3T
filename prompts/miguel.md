@@ -1825,6 +1825,139 @@ Fecha de registro: 2026-11-19. Hora de emisión no disponible.
 Haz commit y push de los registros de este reinicio y abre un PR hacia main para que yo lo revise. Conserva el respaldo privado fuera de Git.
 ```
 
+## P-ME-181 — Recuperar el ejercicio de tres bolsas
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+Octavio y yo hemos ideado un juego con tres bolsas que contienen distintas combinaciones de canicas de los 6 colores de las damas chinas
+
+Lo que tenemos está en dropbox en [Curso posgrado](https://www.dropbox.com/home/Curso%20posgrado)[2015](https://www.dropbox.com/home/Curso%20posgrado/2015)[Día 3](https://www.dropbox.com/home/Curso%20posgrado/2015/D%C3%ADa%203)  búscalo y recupéralo como base de trabajo. Abre una carpeta ejercicios/ para alojar este y otras dinámicas que vayan surgiendo
+```
+
+## P-ME-182 — Valorar y proponer dinámica de condición con canicas
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+A partir de ese ejercicio queremos nos propongas una dinámica que capture lo esencial del modelo de tres capas, que lo podamos muestrear, estimar y analizar numéricamente con R para derivar la variable del índice de condición. Imaginamos que podemos proponer que por impulso contextual, las tres bolsas "deberían" tener proporciones iguales de colores. Proponemos también que la presión humana cambia esas proporciones en diversas direcciones, pero todas las alteraciones a la equicolorimetría corresponden a "perdida de integridad". Piensas que esta proposición es congruente con las ideas del modelo de trfes capas, la encuentrass razonablemente evocativa. Sugieres una mejor forma de concebirlo y plantearlo?
+```
+
+## P-ME-183 — Ubicación y acceso de lectura a iie-teoria
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+Archivo señalado: C:\Users\equih\0 Versiones\iie-teoria\_manuscript\iie-teoria-preview.html
+
+```text
+Te refieres a este documento? Está ese y todo lo asociado con esa reflexión en C:\Users\equih\0 Versiones\iie-teoria, al que te otorgo acceso de lectura si lo necesitas.
+```
+
+## P-ME-184 — Construcción contextual de bolsas bicolores
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+Otra variante que se me ocurre es iniciar por asginar por turnos dos de los conjuntos de canicas disponibles, así iniciamos con un proceso contextual "constructor de bolsas". Así se armarán bolsas con arreglos de sólo dos colores, equicolorimétricos. Luego, actuaría un "proceso de condición" en el que a las bolsas de cada contexto se les cambia la proporción de colores. Una vez aplicados esos dos proceso seguiría la fase de estimación. Qué piensas de esta idea?
+```
+
+## P-ME-185 — Guía y simulación R de la variante bicolor
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+Sí, desarrollemos esta variante. Prepara en ejercicios/ la guía de la dinámica y un script en R para simular el muestreo, estimar la condición con su incertidumbre y compararla con la composición real de las bolsas.  Nota también que tenemos u pptx que ya usamos exitosamente en clase, aunque no para evocar el modelo de tres capas, sólo sirvió para sugerir la efectividad de las redes bayesianas como máquinas inductivas.
+```
+
+## P-ME-186 — Presentación de la mecánica bicolor
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+Prepara un pptx de explicación de los pasos y la mecánica.
+```
+
+## P-ME-187 — Entrega en rama y PR abierto para trabajo con Octavio
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+Se ve muy bien. Es un buen momento para hacer commit+push. Podemos generar un PR que dejaremos abierto hasta que resolvamos el ejercicio con Octavio, quizás haya que enviarle a él un comunicado por mail ayudándolo a tomar el proceso en su propio equipo, sin perder  de vista que estamos trabajando en una rama distinta de main
+```
+
+## P-ME-188 — Adjuntar materiales excluidos de Git al correo
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+El PPTX y lo que no podamos mantener en git, lo podemos enviar en el correo
+```
+
+## P-ME-189 — Probabilidad de estar íntegro
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+Un ajuste conceptual adicional. Qué piensas de agregar la estrategia de estimación de la condición como "probabilidad de estar íntegro".  Creo que el juego se presta para esto con mucha naturalidad.
+```
+
+## P-ME-190 — Probabilidad de integridad como resultado principal
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+Sí, incorpora la probabilidad de estar íntegro como resultado principal, conservando el grado de condición. Actualiza la guía, el script R y el PPTX, y sube los cambios al mismo PR sin fusionarlo.
+```
+
+## P-ME-191 — Envío del PPTX actualizado a Octavio
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+Envía a Octavio el PPTX actualizado por correo y explícale brevemente el cambio: probabilidad de estar íntegro como resultado principal, conservando el grado de condición. Recuérdale que seguimos trabajando en la rama del PR, no en main.
+```
+
+## P-ME-192 — Versionar el registro del envío a Octavio
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+Haz commit y push del registro de este envío al mismo PR, conservando los cambios ajenos y dejándolo abierto, sin fusionar, hasta que revisemos el ejercicio con Octavio.
+```
+
+## P-ME-193 — Checklist autocontenido de revisión con Octavio
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+Solicitud previa de la lista, registrada retrospectivamente:
+
+```text
+Prepara una lista breve de los puntos que debemos revisar con Octavio antes de cerrar el ejercicio y fusionar el PR, especialmente la definición de integridad y su diferencia con el grado de condición.
+```
+
+Encargo de incorporación y entrega:
+
+```text
+Incorpora esta lista como checklist de revisión con Octavio en la carpeta del ejercicio y súbela al mismo PR, dejándolo abierto y sin fusionar.
+Damelo todo como un html autocontenido
+```
+
+## P-ME-194 — Enviar el checklist HTML a Octavio
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+Envía también a Octavio el HTML autocontenido del checklist por correo, explicándole que puede marcar los puntos y descargar una copia con sus anotaciones para nuestra revisión conjunta.
+```
+
+## P-ME-195 — Versionar el registro del envío del checklist
+
+Fecha de registro: 2026-11-19. Hora de emisión no disponible.
+
+```text
+Haz commit y push del registro de este envío al mismo PR, conservando los cambios ajenos y dejándolo abierto, sin fusionar, hasta que revisemos con Octavio.
+```
+
 ## P-ME-198 — Sincronizar Zotero al actualizar Lecturas
 
 Fecha de registro: 2026-11-27. Hora de emisión no disponible.
@@ -1857,6 +1990,46 @@ Fecha de registro: 2026-11-28. Hora de emisión no disponible.
 En el blog quedan recuadros de comentario sobre el estado pendiente de las semillas que acabamos de cerrar. Revisa y elimínalas.
 ```
 
+## P-ME-196 — Incorporar la aportación de Octavio al proyecto
+
+Fecha de registro: 2026-11-28. Hora de emisión no disponible.
+
+```text
+Actualiza el proyecto de acuerdo con lo que aportó Octavio. Ya puse su pptx en GDrive, carpeta convenía.
+```
+
+## P-ME-197 — Aclarar la diapositiva 11
+
+Fecha de registro: 2026-11-28. Hora de emisión no disponible.
+
+```text
+Podria convenir explicar con detalle en la diapo 11 de donde vienen los números. No veo vínculo al respecto con las diapos previas
+```
+
+## P-ME-220 — Versionar el PPTX con el cálculo explicado
+
+Fecha de registro: 2026-11-28. Hora de emisión no disponible.
+
+```text
+Ajusta el pptx de acuerdo con esta sugerencia y agrega un sufijo de versión.  Creo que en este caso será v2
+```
+
+## P-ME-221 — Generalizar el ejemplo de la canica azul
+
+Fecha de registro: 2026-11-28. Hora de emisión no disponible.
+
+```text
+La diapo 12 ahora necesita aclaración?  Las dos primeras instancias corresponden con las dos bolsas presentada y el cálculo azul,  pero el caso tres a qué corresponde? Quizás en lugar de poner ese caso hablar de como seré generaliza lo observado.
+```
+
+## P-ME-200 — Entrega al PR abierto y a Google Drive
+
+Fecha de registro: 2026-11-28. Hora de emisión no disponible.
+
+```text
+Haz commit y push al pr abierto. Pon la nuevas pptx en GDrive en la carpeta acordada
+```
+
 ## P-ME-204 — Preparar el chequeo diario de semillas
 
 Fecha de registro: 2026-11-30. Hora de emisión no disponible.
@@ -1877,4 +2050,140 @@ Decisión posterior de Miguel sobre el acceso para la tarea diaria:
 
 ```text
 Dejar la tarea preparada sin activar el acceso
+```
+
+## P-ME-206 — Actualizar el ejercicio desde GitHub
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+actualiza con base en lo registrado en github.
+```
+
+## P-ME-207 — Entregar los ajustes de Bayes al PR #25
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Haz commit y push de los ajustes de la actividad de Bayes al PR #25. Deja fuera los cambios ajenos y mantén el PR en borrador, sin fusionarlo.
+```
+
+## P-ME-208 — Proponer la apertura con el desafío de Monty Hall
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Hicimos varios ajustes Octavio y yo.  Toma nota. En las diapo 14 agregamos referencia al juego de Monty Hall. Esta decisión nos sugirió poner el desafío sin mayor preámbulo ni solución en la diapo 2, quizás acompañado de una imagen artística. Propon algo para esa diapo 2.
+```
+
+## P-ME-209 — Implementar Monty Hall y ajustar los folios
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Exactamente imagino la dinámica 2 y 14 como la explicas.  Implementala. La pptx requiefe ajustar los números de diapo en el pie.  Hazlo
+```
+
+## P-ME-210 — Entregar el registro de la v5 en el PR #25
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Haz el commit y actualiza el pr
+```
+
+## P-ME-211 — Rehacer la explicación intuitiva de Bayes
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Quedó muy bien. Hice unos pequeños ajustes y eliminé diapos repetidas. Actualicé los números de las diapos. Agregué el link a un video que nos gustó sobre monty hall en la diapo 12.  Agregué la 13 como explicación intuitiva de la ecuación de Bayes, pero me gustaría la rehicieras para corresponder en estilo y nomenclatura con el resto de la presentación.
+```
+
+## P-ME-212 — Conservar la ecuación como figura central
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Prefiero el formato de la ecuación como objeto central con indicadores explicativo, sólo ajusta las literales y el estilo
+```
+
+## P-ME-213 — Revisar la v6 definitiva antes de entregar
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Eliminé la v7 y atualicé la v6. Será la definitiva ahora. Revisa que no tenga faltas de ortografía o errores. Si todo está en orden, haz el commit y actualiza el pr.
+```
+
+## P-ME-214 — Corregir las notas y el idioma de la v6
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Prefiero no usar punto final en títulos. Solo lo haremos en párrafos y bloques de balas. Corrige tú las referencias en las notas. Asegúrate que todos los textos tengan el atributo de idioma puesto en español mexicano. Sigo trabajando con la v6
+```
+
+```text
+La [**Real Academia Española**](https://www.rae.es/libro-estilo-justicia/signos-de-puntuaci%C3%B3n/el-punto/casos-en-los-que-no-se-escribe-punto) indica que **no se escribe punto final** tras títulos ni subtítulos cuando aparecen aislados y son el único texto del renglón
+```
+
+## P-ME-215 — Revisar los ajustes finales de la v6
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Ya terminé los ajustes de la v6. Revísala de nuevo y, si todo está en orden, haz el commit y actualiza el PR #25. Déjalo en borrador, sin fusionarlo.
+```
+
+## P-ME-216 — Verificar y entregar el cierre de la v6
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Corregí esos cuatro detalles en la v6. Verifica que quede en orden, haz el commit y actualiza el PR #25. Déjalo en borrador, sin fusionarlo.
+```
+
+## P-ME-217 — Subir la v6 definitiva a Drive y enlazarla en el PR
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Sube la v6 definitiva a GDrive, en la carpeta «Seminario IIE-3T — Materiales de clase», y agrega el enlace al PR #25. Déjalo en borrador, sin fusionarlo.
+```
+
+## P-ME-218 — Versionar el registro de la subida a Drive
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Haz commit y push del registro de la subida de la v6 a Drive al PR #25. Deja fuera los cambios ajenos y mantén el PR en borrador, sin fusionarlo.
+```
+
+## P-ME-219 — Verificar y resolver los conflictos tras integrar el Semillero
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+acepté un PR sobre el semillero y ahora tengo conflictos en el repo. Puedes verificar e intentar resolver?
+```
+
+## P-ME-222 — Proponer viñetas para la diapositiva histórica de Bayes
+
+Fecha de registro: 2026-12-07.
+
+Hice uno pequeños cambios en la pptx v6. Revísalo. Pienso que sería bonito poner unas pequeñas viñetas de los autores mencionados en la diapo 3, abajo de los sombreados verdes. Si encuentras fuentes para intentarlo, hazme una propuesta. Sólo haz esa diapo, yo la agrego si me gusta.
+
+## P-ME-223 — Explorar retratos de Chabelo y Monty Hall para la diapositiva 2
+
+Fecha de registro: 2026-12-08.
+
+en la diapo 2 podemos intentar agregar, sobre la viñeta del juego, los retratos de chabelo y de monty hall viendose uno al otro?
+
+## P-ME-224 — Actualizar en Drive y en el PR #25 la revisión de la v6
+
+Fecha de registro: 2026-12-08.
+
+```text
+hice nuevos ajustes a la v6. commit, actualiza GDrive y links, actualiza pr
 ```
