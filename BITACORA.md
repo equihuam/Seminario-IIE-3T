@@ -1066,3 +1066,13 @@ En la rama `miguel/cierre-semillero`, `scripts/site.py check` regeneró y verifi
 ### Retiro de avisos obsoletos — P-ME-203
 
 Registro del 28 de noviembre de 2026. Producción aún mostraba los tres avisos individuales y el aviso colectivo anterior a la integración del PR #30. En la vista previa, las fichas I001–I003 ya carecían de esos avisos. La revisión encontró además una mención provisional a las cuatro fichas en el recuadro de Exploraciones. Se retiró esa mención y se identificaron expresamente los avisos vigentes de I004 y E001. `scripts/site.py check` volvió a verificar las 26 páginas y sus enlaces. La revisión de producción queda pendiente de integrar el PR #30.
+
+## Chequeo diario y prompt previsto del Semillero — P-ME-204 y P-ME-205
+
+Registro del 30 de noviembre de 2026. Se preparó la automatización local «Semillero IIE-3T · Chequeo diario» a las 9:00 h de Xalapa (8:00 h en la PC con zona de Mazatlán). Quedó creada en pausa a petición de Miguel y el acceso dedicado de Supabase no se habilitó. PP-SEM-001 define el lanzamiento manual por Miguel u Octavio con su acceso de coordinación. Se acordó correo a ambos solamente con recuento positivo. El corte UTC del último correo sirve de referencia compartida.
+
+PGlite comprobó el conteo de primeras versiones, las ventanas y el rechazo de credenciales incorrectas sin acceso directo a los registros. PowerShell comprobó con respuestas simuladas el caso sin novedades, el fallo, el caso positivo, la repetición y la confirmación del aviso. El conector Gmail respondió a la consulta de perfil de Miguel. Quedan sin probar la consulta remota del cron, el envío real, la ejecución programada y el acceso desde la sesión de Octavio. No se cambió el blog ni se enviaron correos.
+
+### Ajuste proporcional del chequeo diario (2026-12-06)
+
+Por indicación de Miguel se unifica la primera ventana manual y automática en 24 horas, se admite un corte compartido confirmado al inicializar y se protege el aviso pendiente ante un corte posterior. Se conserva la coordinación humana y el correo como referencia, sin nuevas tablas ni cambios de permisos. Se amplían las aserciones de inicialización y repetición. La ejecución de PGlite y PowerShell del parche queda pendiente de comprobación en un entorno con sus dependencias. No se activa Supabase ni la tarea, no se envían correos y no se fusiona el PR.

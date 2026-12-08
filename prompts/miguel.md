@@ -1856,3 +1856,25 @@ Fecha de registro: 2026-11-28. Hora de emisión no disponible.
 ```text
 En el blog quedan recuadros de comentario sobre el estado pendiente de las semillas que acabamos de cerrar. Revisa y elimínalas.
 ```
+
+## P-ME-204 — Preparar el chequeo diario de semillas
+
+Fecha de registro: 2026-11-30. Hora de emisión no disponible.
+
+```text
+Sí, configura el chequeo diario a las 9:00 h de Xalapa. Que consulte Supabase en modo de solo lectura y me avise solo si hay semillas nuevas. Las fichas se publican por PR después de confirmar el contenido y la autoría.
+```
+
+## P-ME-205 — Avisar a ambos coordinadores y guardar un prompt previsto
+
+Fecha de registro: 2026-11-30. Hora de emisión no disponible.
+
+```text
+Agrega enviar correo de alerta a Octavio y a mi. Cualquiera de los dos puede lanzar el proceso de seguimiento. Quizás convenga dejarlo anotado somo prompt "previsto" con un id y solo requerir referirlo para ejecutarlo.
+```
+
+Decisión posterior de Miguel sobre el acceso para la tarea diaria:
+
+```text
+Dejar la tarea preparada sin activar el acceso
+```
