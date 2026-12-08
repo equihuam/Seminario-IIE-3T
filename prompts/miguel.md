@@ -2167,3 +2167,23 @@ Fecha de registro: 2026-12-07. Hora de emisión no disponible.
 ```text
 acepté un PR sobre el semillero y ahora tengo conflictos en el repo. Puedes verificar e intentar resolver?
 ```
+
+## P-ME-222 — Proponer viñetas para la diapositiva histórica de Bayes
+
+Fecha de registro: 2026-12-07.
+
+Hice uno pequeños cambios en la pptx v6. Revísalo. Pienso que sería bonito poner unas pequeñas viñetas de los autores mencionados en la diapo 3, abajo de los sombreados verdes. Si encuentras fuentes para intentarlo, hazme una propuesta. Sólo haz esa diapo, yo la agrego si me gusta.
+
+## P-ME-223 — Explorar retratos de Chabelo y Monty Hall para la diapositiva 2
+
+Fecha de registro: 2026-12-08.
+
+en la diapo 2 podemos intentar agregar, sobre la viñeta del juego, los retratos de chabelo y de monty hall viendose uno al otro?
+
+## P-ME-224 — Actualizar en Drive y en el PR #25 la revisión de la v6
+
+Fecha de registro: 2026-12-08.
+
+```text
+hice nuevos ajustes a la v6. commit, actualiza GDrive y links, actualiza pr
+```

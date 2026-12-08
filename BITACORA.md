@@ -1278,3 +1278,21 @@ Actualización P-ME-218. Miguel autorizó versionar el registro de la subida en 
 ## B141 — Conciliación de registros tras el PR #31
 
 Registro del 7 de diciembre de 2026, P-ME-219. La integración del PR #31 dejó conflictos entre las ramas en la bitácora, el plan y el registro de prompts. Se integró la base `ee733b5` en la rama de canicas y se conservaron ambas aportaciones. Las colisiones P-ME-198 y P-ME-199 se resolvieron conforme a la concordancia de Miguel. El blog y sus archivos generados coinciden con main. El PR #25 se mantiene en borrador.
+
+## B142 — Viñetas para el contexto histórico de Bayes
+
+Registro del 7 de diciembre de 2026, P-ME-222. Se revisaron los cambios de texto de la v6 frente a la copia local de la revisión de idioma y el render de las cinco láminas con cambios de redacción o contenido. Se preparó una lámina editable separada con retratos de De Moivre, Hume y Price y el encabezado del ensayo póstumo para Bayes. La controversia sobre el retrato atribuido a Bayes se documentó en las notas junto con los créditos de las cuatro imágenes.
+
+Propuesta: `output/Introduccion_Bayes-v6-diapositiva-03-propuesta.pptx`. Se verificaron una sola lámina, cuatro imágenes con texto alternativo, créditos en las notas, idioma `es-MX` y diferencias visuales limitadas a la franja bajo los recuadros. El archivo fuente v6 conserva su huella SHA256. Pendiente de selección por Miguel.
+
+## B143 — Chabelo y Monty Hall en la apertura del desafío
+
+Registro del 8 de diciembre de 2026, P-ME-223. Se preparó una propuesta independiente con retratos ilustrados de Chabelo y Monty Hall orientados uno hacia el otro sobre la viñeta del juego. Los retratos se generaron con ImageGen y las notas identifican el encuentro imaginario y las fuentes biográficas. Se conservaron las instrucciones y la pausa ya planteadas en la v6.
+
+Propuesta: `output/Introduccion_Bayes-v6-diapositiva-02-propuesta.pptx`. Se comprobaron una sola diapositiva, los rótulos editables en español de México, las notas y diferencias visuales limitadas al área sobre la viñeta. Se preservó la huella SHA256 de la v6. Pendiente de selección por Miguel.
+
+## B144 — Actualización de la presentación Introducción a Bayes v6
+
+Registro del 8 de diciembre de 2026, P-ME-224. Miguel actualizó el PPTX de 18 diapositivas e incorporó los retratos de Chabelo y Monty Hall en el desafío, así como las viñetas del contexto histórico. Se verificaron la integridad del paquete, los folios 01–18 y la presencia del enlace al video de Monty Hall en la diapositiva 12.
+
+Se actualizó la [v6 en Drive](https://docs.google.com/presentation/d/100pMUVb60nabr6tP9tfg6Y-_c06AZMGB/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) dentro de «Seminario IIE-3T — Materiales de clase», con el mismo identificador. La lectura posterior confirmó 4 419 533 bytes y SHA256 `6bd0fd16e4a426574b6226bcb17e515e49f12473ec29a5d70e91d30e4b3875bc`, iguales a los de la copia local. El registro acompaña la actualización del PR #25 en borrador.
