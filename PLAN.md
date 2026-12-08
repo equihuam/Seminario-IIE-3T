@@ -466,3 +466,7 @@ Actualización P-ME-224 (2026-12-08). La [v6 revisada](https://docs.google.com/p
 Viernes, 14:00–15:00, hora de la Ciudad de México. Sesión confirmada: 45 minutos para «Entender Bayes despacito» y 15 para dar seguimiento a la semilla sobre IA. [Guion de coordinación](docs/SESION-BAYES-2026-12-11.md). La ficha alimenta la Agenda y la suscripción del seminario. Publicación pendiente de integrar la entrega y comprobar ambos destinos.
 
 Actualización P-ME-226 (2026-12-08). La ficha de la sesión enlaza a Introducción a Bayes v6 desde el catálogo público. La directiva de agenda ya está documentada en `AGENTS.md`. Al integrar el PR #32, comprobar primero la descarga del blog y luego el enlace en el Tablero y la cita iCalendar.
+
+## Vista breve de la Agenda — P-ME-229
+
+El Tablero muestra la sesión en curso o la más próxima con fecha confirmada. El historial se consulta en la suscripción iCalendar y las tareas siguen visibles en la Agenda. Publicación pendiente de verificar tras integrar el PR.

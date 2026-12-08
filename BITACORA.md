@@ -1314,3 +1314,9 @@ Pasaron `scripts/site.py check` y las dos pruebas de calendario. La salida de Qu
 Actualización P-ME-227. El [preview del blog](https://deploy-preview-32--seminario-iie.netlify.app/) sirvió la presentación v6 con HTTP 200. El empaquetador anterior falló al buscar el mismo archivo en el blog de producción, que devolvió HTTP 404. En el contexto `deploy-preview`, el Tablero ahora incluye las presentaciones enlazadas en la salida del PR y apunta a ellas desde su propia vista previa. El enlace canónico del despliegue de producción conserva su cotejo de huella.
 
 La prueba de empaquetado local con el contexto de Deploy Preview generó el enlace y un PPTX con la misma huella que la salida de Quarto. Pasaron la suite Python, incluida la regresión de vistas previas, y las dos pruebas del calendario.
+
+## B147 — Una sola sesión visible en la Agenda
+
+Registro del 8 de diciembre de 2026, P-ME-229. El Tablero elige la sesión en curso o la siguiente confirmada o reprogramada y actualiza la selección al terminar el encuentro. Las tareas conservan su vista y el calendario su historial. La regla también usa la duración habitual de una hora para avisos de sesión de Supabase que solo registran inicio. Pendiente de publicar y comprobar en producción.
+
+Pasaron cuatro pruebas de calendario, veinte pruebas Python y la verificación de Quarto de 26 páginas. El paquete de la PWA mostró únicamente «Entender Bayes despacito» con la fecha de referencia del 8 de diciembre; la suscripción conservó las citas del 18 de noviembre y 11 de diciembre. El archivo de agenda iCalendar quedó idéntico.

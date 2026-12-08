@@ -2217,3 +2217,11 @@ Ya vi el PR. Dice&#x20;
 
 Imagino falto el render en preview del tablero.
 ```
+
+## P-ME-229 — Mostrar solo la sesión vigente en el Tablero
+
+Fecha de registro: 2026-12-08.
+
+```text
+sí, ya logré ver el evento. no creo que será de interés mantener todos los eventos en display. sería mejor sólo poner la vigente. Con la serie semestral de sesiones vamos a acabar con una fila muy larga difícil de gestionar. En caso de tener interés en ver eventos pasados se tiene acceso al calendario. La app es sólo un visor simolificado de gestión de actividades.
+```

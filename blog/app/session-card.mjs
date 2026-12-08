@@ -13,3 +13,22 @@ export function sessionCard(session) {
     minutes:(time-Date.parse(session.starts_at))/60000,
     body:'Temas a tratar: '+session.topics+'\nDinámica o actividad prevista:\n'+blocks.join('\n')};
 }
+
+export function visibleAgenda(rows, now=Date.now()) {
+  const startTime = row => {
+    const start = Date.parse(row.starts_at);
+    return Number.isFinite(start) ? start : Infinity;
+  };
+  const ordered = [...rows].sort((a,b) => startTime(a) - startTime(b));
+  let expiresAt = null;
+  const session = ordered.find(row => {
+    if (row.kind !== 'session' || !['confirmada','reprogramada'].includes(row.status)) return false;
+    const start = Date.parse(row.starts_at);
+    // Supabase bulletins have no end time. Use the regular one-hour slot.
+    const end = row.ends_at ? Date.parse(row.ends_at) : start + 60 * 60_000;
+    if (end <= now || !(end > start)) return false;
+    expiresAt = end;
+    return true;
+  });
+  return {rows: ordered.filter(row => row.kind !== 'session' || row === session), expiresAt};
+}
