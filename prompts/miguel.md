@@ -1917,7 +1917,6 @@ Fecha de registro: 2026-11-19. Hora de emisión no disponible.
 Envía a Octavio el PPTX actualizado por correo y explícale brevemente el cambio: probabilidad de estar íntegro como resultado principal, conservando el grado de condición. Recuérdale que seguimos trabajando en la rama del PR, no en main.
 ```
 
-
 ## P-ME-192 — Versionar el registro del envío a Octavio
 
 Fecha de registro: 2026-11-19. Hora de emisión no disponible.
@@ -1951,7 +1950,6 @@ Fecha de registro: 2026-11-19. Hora de emisión no disponible.
 Envía también a Octavio el HTML autocontenido del checklist por correo, explicándole que puede marcar los puntos y descargar una copia con sus anotaciones para nuestra revisión conjunta.
 ```
 
-
 ## P-ME-195 — Versionar el registro del envío del checklist
 
 Fecha de registro: 2026-11-19. Hora de emisión no disponible.
@@ -1960,6 +1958,37 @@ Fecha de registro: 2026-11-19. Hora de emisión no disponible.
 Haz commit y push del registro de este envío al mismo PR, conservando los cambios ajenos y dejándolo abierto, sin fusionar, hasta que revisemos con Octavio.
 ```
 
+## P-ME-198 — Sincronizar Zotero al actualizar Lecturas
+
+Fecha de registro: 2026-11-27. Hora de emisión no disponible.
+
+```text
+Haz que el botón «Actualizar lecturas» de la PWA también sincronice el catálogo con Zotero, para que las referencias nuevas aparezcan sin tener que actualizarlo a mano.
+```
+
+## P-ME-199 — Activar Supabase y entregar la sincronización mediante PR
+
+Fecha de registro: 2026-11-27. Hora de emisión no disponible.
+
+```text
+Activa la función en Supabase con una clave de solo lectura de Zotero, haz commit y push de la rama y abre el PR hacia main sin fusionarlo. Verifica que el botón funcione en la vista previa.
+```
+
+## P-ME-202 — Actualizar el historial público de I001–I003
+
+Fecha de registro: 2026-11-28. Hora de emisión no disponible.
+
+```text
+Actualiza también el Semillero público: marca I001–I003 como cerradas y atendidas e indica que ya se incorporaron al curso y las presentaciones. Conserva las fichas accesibles como parte del historial.
+```
+
+## P-ME-203 — Retirar los avisos de pendiente de I001–I003
+
+Fecha de registro: 2026-11-28. Hora de emisión no disponible.
+
+```text
+En el blog quedan recuadros de comentario sobre el estado pendiente de las semillas que acabamos de cerrar. Revisa y elimínalas.
+```
 
 ## P-ME-196 — Incorporar la aportación de Octavio al proyecto
 
@@ -1969,7 +1998,6 @@ Fecha de registro: 2026-11-28. Hora de emisión no disponible.
 Actualiza el proyecto de acuerdo con lo que aportó Octavio. Ya puse su pptx en GDrive, carpeta convenía.
 ```
 
-
 ## P-ME-197 — Aclarar la diapositiva 11
 
 Fecha de registro: 2026-11-28. Hora de emisión no disponible.
@@ -1978,8 +2006,7 @@ Fecha de registro: 2026-11-28. Hora de emisión no disponible.
 Podria convenir explicar con detalle en la diapo 11 de donde vienen los números. No veo vínculo al respecto con las diapos previas
 ```
 
-
-## P-ME-198 — Versionar el PPTX con el cálculo explicado
+## P-ME-220 — Versionar el PPTX con el cálculo explicado
 
 Fecha de registro: 2026-11-28. Hora de emisión no disponible.
 
@@ -1987,8 +2014,7 @@ Fecha de registro: 2026-11-28. Hora de emisión no disponible.
 Ajusta el pptx de acuerdo con esta sugerencia y agrega un sufijo de versión.  Creo que en este caso será v2
 ```
 
-
-## P-ME-199 — Generalizar el ejemplo de la canica azul
+## P-ME-221 — Generalizar el ejemplo de la canica azul
 
 Fecha de registro: 2026-11-28. Hora de emisión no disponible.
 
@@ -1996,13 +2022,34 @@ Fecha de registro: 2026-11-28. Hora de emisión no disponible.
 La diapo 12 ahora necesita aclaración?  Las dos primeras instancias corresponden con las dos bolsas presentada y el cálculo azul,  pero el caso tres a qué corresponde? Quizás en lugar de poner ese caso hablar de como seré generaliza lo observado.
 ```
 
-
 ## P-ME-200 — Entrega al PR abierto y a Google Drive
 
 Fecha de registro: 2026-11-28. Hora de emisión no disponible.
 
 ```text
 Haz commit y push al pr abierto. Pon la nuevas pptx en GDrive en la carpeta acordada
+```
+
+## P-ME-204 — Preparar el chequeo diario de semillas
+
+Fecha de registro: 2026-11-30. Hora de emisión no disponible.
+
+```text
+Sí, configura el chequeo diario a las 9:00 h de Xalapa. Que consulte Supabase en modo de solo lectura y me avise solo si hay semillas nuevas. Las fichas se publican por PR después de confirmar el contenido y la autoría.
+```
+
+## P-ME-205 — Avisar a ambos coordinadores y guardar un prompt previsto
+
+Fecha de registro: 2026-11-30. Hora de emisión no disponible.
+
+```text
+Agrega enviar correo de alerta a Octavio y a mi. Cualquiera de los dos puede lanzar el proceso de seguimiento. Quizás convenga dejarlo anotado somo prompt "previsto" con un id y solo requerir referirlo para ejecutarlo.
+```
+
+Decisión posterior de Miguel sobre el acceso para la tarea diaria:
+
+```text
+Dejar la tarea preparada sin activar el acceso
 ```
 
 ## P-ME-206 — Actualizar el ejercicio desde GitHub
@@ -2111,4 +2158,12 @@ Fecha de registro: 2026-12-07. Hora de emisión no disponible.
 
 ```text
 Haz commit y push del registro de la subida de la v6 a Drive al PR #25. Deja fuera los cambios ajenos y mantén el PR en borrador, sin fusionarlo.
+```
+
+## P-ME-219 — Verificar y resolver los conflictos tras integrar el Semillero
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+acepté un PR sobre el semillero y ahora tengo conflictos en el repo. Puedes verificar e intentar resolver?
 ```

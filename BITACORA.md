@@ -1051,6 +1051,32 @@ Corrección del respaldo P-ME-178: el primer intento se detuvo antes de borrar p
 
 Preparación de commit, push y PR hacia main autorizados. Alcance: registros P-ME-177–180 en BITACORA, PLAN y prompts/miguel.md. Se conservan sin incorporar las anotaciones locales anteriores y las ilustraciones sin seguimiento. El respaldo y los SQL administrativos permanecen bajo private/, excluidos de Git. Sin cambios al blog o software; no procede repetir Quarto para esta entrega documental. La fusión queda a revisión de Miguel.
 
+## Sincronización de Zotero desde Lecturas — P-ME-198 (2026-11-27)
+
+El clic explícito sincroniza la biblioteca del grupo por la API web de Zotero y recarga Lecturas. La función de Supabase comprueba membresía y usa su secreto de Zotero solo en el servidor. La migración aplica cada catálogo completo de forma atómica y rechaza versiones obsoletas. Con fallo de sincronización, el botón informa el problema y vuelve a consultar el último catálogo disponible. La consulta real de Zotero devolvió 24 referencias y confirmó NZKM8GX7. Las 21 pruebas Node/PGlite y la prueba con Edge/Playwright y servidor simulado comprobaron acceso, aplicación atómica y selección con éxito y con fallo. Quedan pendientes el despliegue y la comprobación con sesión real.
+
+Quarto regeneró y verificó 26 páginas con sus enlaces. Se conservaron los cambios generados del Tablero en la entrega y se retiraron diferencias incidentales de fecha, zona horaria e identificadores de ejecución en otras páginas. Deno comprobó el punto de entrada de la función con la dependencia HTML fijada.
+
+## Cierre público de I001–I003 en el Semillero — P-ME-202
+
+Registro del 28 de noviembre de 2026. Por decisión comunicada por Miguel, I001–I003 pasan al historial público como cerradas y atendidas tras su incorporación al curso y las presentaciones. Se conserva cada dirección, autoría y propuesta inicial. Las tres fichas pasan a versión editorial 0.2 con fecha y motivo de cierre. I004–I006 siguen en las secciones de propuestas para discusión. El cierre en el registro de Supabase se comprobó antes de la actualización editorial.
+
+En la rama `miguel/cierre-semillero`, `scripts/site.py check` regeneró y verificó 26 páginas y sus enlaces. Las 19 pruebas Python pasaron con el sitio ya construido. Edge en 320, 390 y 1366 px comprobó el historial, los enlaces y el foco de las tablas, con desplazamiento por teclado en móvil. Las tres fichas exportadas se revisaron visualmente y cada una ocupó una página carta de 612 × 792 pt. Se conservaron únicamente las diferencias del Semillero en la salida generada. Pendientes la integración mediante PR y la comprobación de la publicación en Netlify.
+
+### Retiro de avisos obsoletos — P-ME-203
+
+Registro del 28 de noviembre de 2026. Producción aún mostraba los tres avisos individuales y el aviso colectivo anterior a la integración del PR #30. En la vista previa, las fichas I001–I003 ya carecían de esos avisos. La revisión encontró además una mención provisional a las cuatro fichas en el recuadro de Exploraciones. Se retiró esa mención y se identificaron expresamente los avisos vigentes de I004 y E001. `scripts/site.py check` volvió a verificar las 26 páginas y sus enlaces. La revisión de producción queda pendiente de integrar el PR #30.
+
+## Chequeo diario y prompt previsto del Semillero — P-ME-204 y P-ME-205
+
+Registro del 30 de noviembre de 2026. Se preparó la automatización local «Semillero IIE-3T · Chequeo diario» a las 9:00 h de Xalapa (8:00 h en la PC con zona de Mazatlán). Quedó creada en pausa a petición de Miguel y el acceso dedicado de Supabase no se habilitó. PP-SEM-001 define el lanzamiento manual por Miguel u Octavio con su acceso de coordinación. Se acordó correo a ambos solamente con recuento positivo. El corte UTC del último correo sirve de referencia compartida.
+
+PGlite comprobó el conteo de primeras versiones, las ventanas y el rechazo de credenciales incorrectas sin acceso directo a los registros. PowerShell comprobó con respuestas simuladas el caso sin novedades, el fallo, el caso positivo, la repetición y la confirmación del aviso. El conector Gmail respondió a la consulta de perfil de Miguel. Quedan sin probar la consulta remota del cron, el envío real, la ejecución programada y el acceso desde la sesión de Octavio. No se cambió el blog ni se enviaron correos.
+
+### Ajuste proporcional del chequeo diario (2026-12-06)
+
+Por indicación de Miguel se unifica la primera ventana manual y automática en 24 horas, se admite un corte compartido confirmado al inicializar y se protege el aviso pendiente ante un corte posterior. Se conserva la coordinación humana y el correo como referencia, sin nuevas tablas ni cambios de permisos. Se amplían las aserciones de inicialización y repetición. La ejecución de PGlite y PowerShell del parche queda pendiente de comprobación en un entorno con sus dependencias. No se activa Supabase ni la tarea, no se envían correos y no se fusiona el PR.
+
 ## Recuperación de antecedentes de canicas — P-ME-181 (2026-11-19)
 
 Por encargo de Miguel, localizado Ejercicio canicas en Dropbox y recuperados íntegramente sus 17 archivos en ejercicios/tres-bolsas/originales. Creado catálogo ejercicios/ y guía de procedencia, inventario y límites de lectura. Verificación mediante Python del entorno .venv: 17 tamaños y 17 huellas Dropbox coincidentes; SHA256 individuales en manifiesto. Detectado ecosistemas2.xlsx como CSV conservado sin cambios. Lectura del texto de cinco diapositivas, CSV y cabecera de una red; sin revisión visual, ejecución Netica o recálculo. Originales excluidos de Git; sin cambios al blog, render ni publicación. Rama miguel/ejercicio-canicas desde origin/main actualizado 46ab84a; cambios documentales e ilustraciones anteriores preservados. Pendiente adaptación docente; no se inventaron composiciones ni se eligió red canónica.
@@ -1173,12 +1199,12 @@ Resguardado el PPTX original de Drive y cotejados tamaño, SHA256 e integridad Z
 Añadido a la guía un texto candidato para la diapositiva 11. Conecta el denominador de té y galletas con la probabilidad total de observar azul y deriva ambas rutas desde la selección y composición de las bolsas. El texto propone rotular los colores en la diapositiva 10. El PPTX original queda como fuente.
 
 
-## Introducción a Bayes v2 — P-ME-198 (2026-11-28)
+## Introducción a Bayes v2 — P-ME-220 (2026-11-28)
 
 Preparado output/Introduccion_Bayes-v2.pptx. La diapositiva 10 rotula la composición por color; la 11 explica ambas rutas para observar azul y las vincula con el denominador del ejemplo de galletas. Verificados ZIP, XML, límites de las cajas de texto y que solo cambiaron las diapositivas 10 y 11. Huella de la versión v2: d4ba259eb48eaec7d782f5cd263fd89ca55e0f2211504ff51501c9ab5ae96f59. Fuente íntegra cotejada con su huella. Revisión visual pendiente por falta de renderizador PowerPoint en el entorno. Versión local de trabajo fuera del blog.
 
 
-## Introducción a Bayes v3 — P-ME-199 (2026-11-28)
+## Introducción a Bayes v3 — P-ME-221 (2026-11-28)
 
 Preparado output/Introduccion_Bayes-v3.pptx. La diapositiva 12 pasa de la comparación de previas a la generalización del ejemplo: más composiciones posibles, muestra con reposición y probabilidad posterior de la composición de referencia. Enlaza con la dinámica en R. Verificados ZIP, cajas dentro de la diapositiva, huella de v2 y que solo cambió la diapositiva 12 respecto a v2. SHA256 de v3: ad170bda1018575558019b365f333d7cadcb89d48daeb60389edf0dd30c4af66. Revisión visual en PowerPoint pendiente.
 
@@ -1248,3 +1274,7 @@ Versión definitiva local: `output/Introduccion_Bayes-v6.pptx`, SHA256 `4c3629f8
 Registro del 7 de diciembre de 2026, P-ME-217. La [v6 definitiva](https://docs.google.com/presentation/d/100pMUVb60nabr6tP9tfg6Y-_c06AZMGB/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) se subió en formato PPTX a «Seminario IIE-3T — Materiales de clase». La lectura posterior de Drive confirmó la carpeta y el tamaño de 3 268 961 bytes. Su SHA256 coincide con el documentado en B139. Se agregó el enlace a la descripción del PR #25. Los registros de esta entrega quedaron locales.
 
 Actualización P-ME-218. Miguel autorizó versionar el registro de la subida en el PR #25 en borrador. El commit se limita al registro documental.
+
+## B141 — Conciliación de registros tras el PR #31
+
+Registro del 7 de diciembre de 2026, P-ME-219. La integración del PR #31 dejó conflictos entre las ramas en la bitácora, el plan y el registro de prompts. Se integró la base `ee733b5` en la rama de canicas y se conservaron ambas aportaciones. Las colisiones P-ME-198 y P-ME-199 se resolvieron conforme a la concordancia de Miguel. El blog y sus archivos generados coinciden con main. El PR #25 se mantiene en borrador.

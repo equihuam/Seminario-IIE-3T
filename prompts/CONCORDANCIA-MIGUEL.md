@@ -27,3 +27,13 @@ Los primeros P-ME-086–095 (agenda, instalación y encabezados) conservan sus i
 - Las menciones de la colisión en P-ME-118 y en la revisión P-ME-137 describen el estado histórico, no nuevos identificadores.
 
 Los P-ME-061–064 de `miguel-mapa-iie-pixeles.md` continúan siendo antecedentes identificados por archivo, como ya advierte ese registro. Esta corrección no renumera esa serie ni los IDs de bitácora B100 y siguientes.
+
+
+## Colisiones entre Lecturas y la introducción a Bayes
+
+Registro del 7 de diciembre de 2026 por P-ME-219. Se conservan P-ME-198 y P-ME-199 de la sincronización de Zotero incorporada a main. En la rama de Bayes se regularizan dos identificadores y sus referencias de bitácora. Las formulaciones originales se conservan en los bloques de texto y pueden consultarse en el commit `a6ad5d8`.
+
+| Identificador anterior en Bayes | Identificador único | Asunto |
+| --- | --- | --- |
+| P-ME-198 | P-ME-220 | Versionar el PPTX con el cálculo explicado |
+| P-ME-199 | P-ME-221 | Generalizar el ejemplo de la canica azul |

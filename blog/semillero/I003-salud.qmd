@@ -2,7 +2,9 @@
 title: "I003 · Salud como analogía"
 ---
 
-**Autoría:** coordinador del seminario · **Registro:** 2026-10-09 · **Versión:** 0.1 · **Estado:** valorada.
+**Autoría:** coordinador del seminario · **Registro:** 2026-10-09 · **Versión:** 0.2 · **Estado:** cerrada y atendida.
+
+**Cierre, 28 de noviembre de 2026.** La coordinación dio por atendida esta semilla porque ya se incorporó al curso y las presentaciones.
 
 **Idea o pregunta.** Explorar la analogía de salud para explicar signos, observaciones y diagnóstico probabilístico de la condición ecosistémica.
 
@@ -12,12 +14,8 @@ title: "I003 · Salud como analogía"
 
 **Dos miradas.** **Revisor:** la correspondencia es funcional, no literal. No presupone una normalidad universal, ni ausencia de deterioro cuando no hay daño visible. Diagnóstico, causa y pronóstico son preguntas distintas. **Didacta:** apertura de diez minutos, sin requisitos de programación. Clasificar contexto, observaciones y condición; pedir un ejemplo donde una señal admita distintas explicaciones.
 
-**Siguiente paso propuesto.** Probar la analogía al abrir el seminario y volver al vocabulario ecológico. Comprobación: el grupo explica por qué cobertura semejante no demuestra igual condición. **Desarrollo:** sin abrir; relacionado con [I002](I002-gestion.qmd).
+**Siguiente paso de la propuesta inicial.** Probar la analogía al abrir el seminario y volver al vocabulario ecológico. Comprobación: el grupo explica por qué cobertura semejante no demuestra igual condición. **Desarrollo:** sin abrir; relacionado con [I002](I002-gestion.qmd).
 
 **Procedencia.** Tercera idea del coordinador, reformulada con asistencia de IA. Roles revisor y didacta aplicados en esta conversación, sin revisión independiente. Base: manuscrito del equipo, §3.4; versión en la [guía de exploraciones](../exploraciones/index.qmd#fuentes). Valoración registrada el 2026-10-09.
-
-::: {#temporal-i003 .callout-warning .marca-temporal title="Por acordar" icon="true"}
-Valoración provisional; pendiente de prueba con participantes y de decisión docente sobre el siguiente paso.
-:::
 
 [Volver al semillero](index.qmd)

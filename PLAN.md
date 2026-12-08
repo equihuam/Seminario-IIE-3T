@@ -398,6 +398,10 @@ Cierre P-ME-179 (2026-11-19): reinicio ejecutado y verificado. Supabase devuelve
 
 Entrega P-ME-180 (2026-11-19): se preparan commit, push y PR documental del reinicio (P-ME-177–180) hacia main, para revisión de Miguel, sin autorización de fusión. Respaldo y scripts de recuperación privados fuera de Git; registros locales anteriores e ilustraciones concurrentes conservados sin incluirlos en esta entrega.
 
+## Sincronización desde la PWA — P-ME-198 (2026-11-27)
+
+Implementada en la rama miguel/sincronizar-zotero-lecturas. El botón Actualizar lecturas solicita una sincronización de Zotero a Supabase y después recarga el selector. Pendiente activar la función y su secreto de lectura, aplicar la migración e integrar la PWA por PR. Cierre en producción: un miembro habilitado pulsa el botón y encuentra una referencia nueva sin ejecutar el sincronizador manual.
+
 ## Recuperación del juego de canicas — P-ME-181 (2026-11-19)
 
 Creado ejercicios/ como catálogo de dinámicas y ejercicios/tres-bolsas/ como base de trabajo. Recuperados los 17 originales de Dropbox Curso posgrado/2015/Día 3/Ejercicio canicas; tamaños y content_hash cotejados y SHA256 registrados en manifiesto. Originales locales excluidos de Git; sin publicación. Inspección textual inicial de Bolsas.pptx, canicas.csv y cabecera Netica; ecosistemas2.xlsx contiene CSV pese a su extensión. Pendiente reconstruir composición de bolsas y reglas con el equipo antes de adaptar o implementar. No se ejecutaron redes ni se recalcularon libros.
@@ -452,3 +456,5 @@ Actualización P-ME-215 (2026-12-07). La nueva revisión de la v6 confirmó los 
 Actualización P-ME-216 (2026-12-07). Verificadas las cuatro correcciones de Miguel y cerrada la revisión de la v6. El registro documental se entrega al PR #25 en borrador. La presentación definitiva se conserva localmente en `output/Introduccion_Bayes-v6.pptx`. Evidencia en B139.
 
 Actualización P-ME-217 (2026-12-07). La [v6 definitiva](https://docs.google.com/presentation/d/100pMUVb60nabr6tP9tfg6Y-_c06AZMGB/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) está disponible como PPTX en «Seminario IIE-3T — Materiales de clase». El enlace figura en el PR #25, que permanece en borrador. Se cotejó la huella de Drive con la copia local.
+
+Actualización P-ME-219 (2026-12-07). Se conciliaron los registros de la rama del ejercicio con la base de main que incorpora el PR #31. El PR #25 sigue en borrador.
