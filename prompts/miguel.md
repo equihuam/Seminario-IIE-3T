@@ -2020,3 +2020,27 @@ Fecha de registro: 2026-12-07. Hora de emisión no disponible.
 ```text
 Haz commit y push de los ajustes de la actividad de Bayes al PR #25. Deja fuera los cambios ajenos y mantén el PR en borrador, sin fusionarlo.
 ```
+
+## P-ME-208 — Proponer la apertura con el desafío de Monty Hall
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Hicimos varios ajustes Octavio y yo.  Toma nota. En las diapo 14 agregamos referencia al juego de Monty Hall. Esta decisión nos sugirió poner el desafío sin mayor preámbulo ni solución en la diapo 2, quizás acompañado de una imagen artística. Propon algo para esa diapo 2.
+```
+
+## P-ME-209 — Implementar Monty Hall y ajustar los folios
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Exactamente imagino la dinámica 2 y 14 como la explicas.  Implementala. La pptx requiefe ajustar los números de diapo en el pie.  Hazlo
+```
+
+## P-ME-210 — Entregar el registro de la v5 en el PR #25
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Haz el commit y actualiza el pr
+```

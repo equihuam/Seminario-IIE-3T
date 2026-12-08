@@ -1190,3 +1190,19 @@ Google Drive confirmó las versiones [v2](https://drive.google.com/file/d/1Gou7w
 ## B130 — Entrega de los ajustes de Bayes al PR #25
 
 Registro del 7 de diciembre de 2026, P-ME-206–207. La entrega documenta el paso de dos bolsas a once composiciones y enlaza la actividad de 15 minutos con el guion docente, el simulador y la presentación v3. Se seleccionan únicamente la documentación de Bayes y su trazabilidad. Los registros ajenos y las ilustraciones locales quedan fuera del commit. En Windows, `Rscript --vanilla ejercicios/tres-bolsas/tests/test-modelo.R` pasó las 15 comprobaciones en R 4.6.0. El PR continúa en borrador para revisión conjunta.
+
+## B131 — Monty Hall como desafío de apertura
+
+Registro del 7 de diciembre de 2026, P-ME-208. La v4 aportada por Miguel y Octavio sitúa el desafío en la diapositiva 2 y lo menciona en la 14, durante la pausa sobre aprendizaje con evidencia. Se comprobó el orden leyendo el PPTX, se verificó la integridad ZIP y se cotejó la huella de la copia con el adjunto.
+
+Propuesta asistida por IA para discusión docente. La diapositiva 2 presenta tres puertas y la regla del presentador, que conoce la ubicación del auto, revela siempre una cabra tras otra puerta y ofrece cambiar. Con la puerta 3 abierta, el grupo elige entre mantener la puerta 1 y cambiar a la 2. Una ilustración de concurso muestra la cabra y las dos puertas cerradas con igual iluminación. La pregunta de la diapositiva 14 puede recuperar qué información aportó la acción del presentador. La propuesta se entrega como texto e idea visual para la diapositiva.
+
+## B132 — Monty Hall y folios corregidos en la v5
+
+Registro del 7 de diciembre de 2026, P-ME-209. Miguel aprueba la dinámica de B131. La v5 incorpora el desafío ilustrado y una pausa de 15 segundos en las notas de la diapositiva 2. La diapositiva 14 retoma qué se aprendió al abrir la puerta. El enlace al video que aportaron los docentes se conserva en las notas de la 14. Se ajustan los folios 01–19 al orden físico y la referencia interna de la diapositiva 16 a las diapositivas 10 y 13.
+
+Preparada `output/Introduccion_Bayes-v5.pptx` a partir de la v4 íntegra. Validaciones de paquete, geometría e importación correctas. Las 19 diapositivas de ambas versiones se renderizaron con Artifact Tool. Se inspeccionaron en detalle las diapositivas 2 y 14 y se cotejaron los 19 folios. La v5 tiene SHA256 `e4a9ca6a5321a33c7e8a680dab0844c916a2922695945d215e84df279de31c58`. La ilustración se generó con ImageGen y queda incrustada en la presentación. Criterios, prompt de imagen y evidencias locales en `.local/bayes-v5/`. La comprobación visual corresponde al render de Artifact Tool.
+
+## B133 — Entrega documental de Monty Hall al PR #25
+
+Registro del 7 de diciembre de 2026, P-ME-210. La entrega comprende la procedencia de la v4 y el registro de la v5 descrito en B132. El PPTX de trabajo está excluido de Git. Se conserva el PR #25 en borrador y se mantienen fuera del commit las ilustraciones y los registros locales de otros encargos. Los cambios son documentales y se aplican fuera del blog.

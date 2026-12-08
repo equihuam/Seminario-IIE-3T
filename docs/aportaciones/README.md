@@ -27,3 +27,9 @@ Registro del 28 de noviembre de 2026 (P-ME-196). Miguel identifica la presentaci
 - Adaptación de trabajo: [De la probabilidad condicional al diagnóstico de una bolsa](../../ejercicios/tres-bolsas/INTRODUCCION-BAYES.md).
 
 La copia de Drive también está disponible en la carpeta local de materiales docentes. Su huella difiere de la registrada en B123 para la copia local de Octavio.
+
+### Introducción a Bayes v4
+
+Copia local íntegra de `Introduccion_Bayes-v4.pptx`, aportada por Miguel en P-ME-208 como versión trabajada con Octavio. El original adjunto y el resguardo en esta carpeta tienen 117 491 bytes y SHA256 `12418f5f64bbe192dd2c5631fbe62557f9d8ec73f751830cf9387c82d726cfec`. El PPTX está excluido de Git.
+
+En el orden del archivo, la diapositiva 2 contiene la indicación de plantear el juego y la 14 menciona Monty Hall en la pausa sobre cómo cambia una probabilidad con evidencia. La propuesta de redacción y composición para la diapositiva 2 está registrada en B131.

@@ -434,3 +434,7 @@ Actualizada la guía, el script R y el PPTX v0.2 (14 diapositivas): P(K=N/2 | mu
 Resguardado `Introduccion_Bayes.pptx` fuera del blog. Incorporada a la guía de la dinámica bicolor una [actividad candidata de 15 minutos](ejercicios/tres-bolsas/INTRODUCCION-BAYES.md) que pasa de los conteos de té y galletas al diagnóstico con dos bolsas. El ejercicio breve fija dos composiciones y explicita la previa; el modelo de la dinámica completa conserva su propia previa y el grado de condición Z. Pendiente que Miguel y Octavio acuerden cuándo usar la actividad y comprueben con el grupo si se distingue la verosimilitud de la posterior.
 
 Actualización P-ME-206 (2026-12-07). La rama local avanzó hasta `26e0ca8`, cabecera del PR #25 en GitHub. La actividad de 15 minutos enlaza la presentación v3. El bloque de 30 minutos del PR #29 sigue disponible como opción docente. El PR #25 continúa en borrador.
+
+Actualización P-ME-208 (2026-12-07). Recibida la v4 de Miguel y Octavio, con una mención a Monty Hall en la diapositiva 14 y un espacio para el desafío en la diapositiva 2. La propuesta de apertura queda registrada en B131 para discusión docente. La v4 se conserva junto al [registro de aportaciones](docs/aportaciones/README.md#introducción-a-bayes-v4).
+
+Actualización P-ME-209 (2026-12-07). Preparada la v5 local en `output/Introduccion_Bayes-v5.pptx` con el desafío de Monty Hall en la diapositiva 2, su recuperación en la 14 y los folios del 01 al 19. Evidencia de revisión en B132.
