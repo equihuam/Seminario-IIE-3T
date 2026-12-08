@@ -17,9 +17,17 @@ El destino debe estar vacío y no debe conservarse como caché de compilación.
 
 Antes de enviar cambios de la aplicación, ejecutar `scripts/site.py check`
 e incorporar las fuentes y la salida del blog. Netlify no ejecuta Quarto ni R;
-Python solo prepara los archivos públicos. Las presentaciones enlazadas deben
-existir ya en el blog canónico con la misma huella; si cambian, esperar su
-publicación antes de reintentar la PWA.
+Python solo prepara los archivos públicos. En producción, las presentaciones
+enlazadas deben existir en el blog canónico con la misma huella. Cuando cambien,
+esperar su publicación antes de reintentar la PWA.
+
+En un Deploy Preview (`CONTEXT=deploy-preview`), el paquete incluye las copias
+de `blog/_site/presentaciones/` enlazadas desde la agenda del PR. Los botones de
+descarga apuntan a la propia vista previa. Para reproducir el empaquetado en
+PowerShell, ejecutar `$env:CONTEXT = 'deploy-preview'` y
+`python scripts/prepare_netlify_pilot.py .netlify/pwa-preview` desde la raíz,
+con un directorio de destino vacío. Al terminar, restablecer la variable.
+
 
 Tras integrar el PR, verificar que `/` abre `/app/`, los enlaces al blog usan
 su dominio, y revisar agenda, manifiesto, service worker y actualización de

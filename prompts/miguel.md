@@ -2205,3 +2205,15 @@ Hay que agregar el link a la presentación, de modo semejante a la que ya había
 
 Por cierto. Creo que hay que agregar esta rutina de registro en la agenda del seminario a la directiva del proyecto, de modo que sea más sencillo y reproducible cumplir con peticiones como la que hice esta vez.
 ```
+
+## P-ME-227 — Revisar el fallo de la vista previa del Tablero
+
+Fecha de registro: 2026-12-08.
+
+```text
+Ya vi el PR. Dice&#x20;
+
+###  Deploy Preview for *dash-seminario-iie* failed.
+
+Imagino falto el render en preview del tablero.
+```

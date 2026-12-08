@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import os
 import shutil
 from pathlib import Path
 from urllib.parse import quote
@@ -16,7 +17,9 @@ FILES = (
 ).split()
 
 
-def prepare(target):
+def prepare(target, *, preview=False):
+    if target.exists() and any(target.iterdir()):
+        raise ValueError("El destino debe estar vacío para evitar publicar archivos ajenos")
     app = SOURCE / "app"
     config = json.loads((app / "config.json").read_text(encoding="utf-8-sig"))
     if set(config) != {"supabaseUrl", "publishableKey", "emailAccessReady"}:
@@ -24,22 +27,32 @@ def prepare(target):
     if not config["publishableKey"].startswith("sb_publishable_"):
         raise ValueError("Se requiere una clave publicable de Supabase")
     sessions = json.loads((app / "encuentros.json").read_text(encoding="utf-8-sig"))
+    preview_presentations = set()
     for session in sessions:
-        if "presentation" in session:
-            path = (app / session["presentation"]).resolve()
-            if path.parent != SOURCE / "presentaciones" or path.suffix != ".pptx" or not path.is_file():
-                raise ValueError("Presentación fuera de la colección publicada")
-            url = f"{BLOG}/presentaciones/{quote(path.name)}"
-            with urlopen(url, timeout=45) as remote, path.open("rb") as local:
-                if hashlib.file_digest(remote, "sha256").digest() != hashlib.file_digest(local, "sha256").digest():
-                    raise ValueError(f"La presentación publicada difiere de {path.name}")
-            session["presentation"] = url
-    if target.exists() and any(target.iterdir()):
-        raise ValueError("El destino debe estar vacío para evitar publicar archivos ajenos")
+        if "presentation" not in session:
+            continue
+        path = (app / session["presentation"]).resolve()
+        if path.parent != SOURCE / "presentaciones" or path.suffix != ".pptx" or not path.is_file():
+            raise ValueError("Presentación fuera de la colección publicada")
+        relative_url = f"../presentaciones/{quote(path.name)}"
+        if preview:
+            preview_presentations.add(path)
+            session["presentation"] = relative_url
+            continue
+        url = f"{BLOG}/presentaciones/{quote(path.name)}"
+        with urlopen(url, timeout=45) as remote, path.open("rb") as local:
+            if hashlib.file_digest(remote, "sha256").digest() != hashlib.file_digest(local, "sha256").digest():
+                raise ValueError(f"La presentación publicada difiere de {path.name}")
+        session["presentation"] = url
     dest = target / "app"
     dest.mkdir(parents=True, exist_ok=True)
     for name in FILES:
         shutil.copyfile(app / name, dest / name)
+    if preview_presentations:
+        public_presentations = target / "presentaciones"
+        public_presentations.mkdir()
+        for path in preview_presentations:
+            shutil.copyfile(path, public_presentations / path.name)
     page = dest / "index.html"
     html = page.read_text(encoding="utf-8")
     html = html.replace('href="../index.html"', f'href="{BLOG}/"')
@@ -61,4 +74,4 @@ def prepare(target):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("destino", nargs="?", type=Path, default=Path("apps/_pwa-control-clase"))
-    prepare(parser.parse_args().destino)
+    prepare(parser.parse_args().destino, preview=os.environ.get("CONTEXT") == "deploy-preview")

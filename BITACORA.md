@@ -1308,3 +1308,9 @@ Se ejecutó `scripts/site.py check` (26 páginas verificadas) y pasaron las dos 
 Actualización P-ME-226, registrada el 8 de diciembre de 2026. La ficha del 11 de diciembre enlaza la copia pública de Introducción a Bayes v6 en `blog/presentaciones/`, con el mismo mecanismo que el encuentro anterior. El PPTX tiene 4 419 533 bytes y SHA256 `6bd0fd16e4a426574b6226bcb17e515e49f12473ec29a5d70e91d30e4b3875bc`. Se añadió a `AGENTS.md` el procedimiento para registrar, verificar y publicar citas del seminario. La comprobación de producción queda pendiente del PR #32.
 
 Pasaron `scripts/site.py check` y las dos pruebas de calendario. La salida de Quarto conserva la huella del PPTX; el paquete de la PWA emitió el enlace canónico y la misma cita iCalendar en un ensayo con la copia generada de la v6.
+
+### Corrección del Deploy Preview del Tablero
+
+Actualización P-ME-227. El [preview del blog](https://deploy-preview-32--seminario-iie.netlify.app/) sirvió la presentación v6 con HTTP 200. El empaquetador anterior falló al buscar el mismo archivo en el blog de producción, que devolvió HTTP 404. En el contexto `deploy-preview`, el Tablero ahora incluye las presentaciones enlazadas en la salida del PR y apunta a ellas desde su propia vista previa. El enlace canónico del despliegue de producción conserva su cotejo de huella.
+
+La prueba de empaquetado local con el contexto de Deploy Preview generó el enlace y un PPTX con la misma huella que la salida de Quarto. Pasaron la suite Python, incluida la regresión de vistas previas, y las dos pruebas del calendario.
