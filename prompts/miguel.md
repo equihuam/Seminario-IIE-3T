@@ -2225,3 +2225,14 @@ Fecha de registro: 2026-12-08.
 ```text
 sí, ya logré ver el evento. no creo que será de interés mantener todos los eventos en display. sería mejor sólo poner la vigente. Con la serie semestral de sesiones vamos a acabar con una fila muy larga difícil de gestionar. En caso de tener interés en ver eventos pasados se tiene acceso al calendario. La app es sólo un visor simolificado de gestión de actividades.
 ```
+
+## P-ME-242 — Actualizar el anuncio del 11 de diciembre
+
+Fecha de registro: 2026-12-08. Hora de emisión no disponible.
+
+```text
+La sesión del viernes hay que abunciarla con este contenido
+14:00-14:05 · Compartir dudas rápidas.&#x20;
+14:00–14:45 · Entender Bayes: ¡¡¡deeespaaaacito!!!. Del desafío de la catafixia, tomar un momemnto para disfrutar de té y galletas y de ahí pasar al juego de diagnosticar la integridad ecosistémica usando bolsa de canicas como metáfora de ecosistemas.\
+14:45–15:00 · Seguimiento a la evolución de la semilla sobre IA. Revisar avances, dudas y el siguiente paso.
+```
