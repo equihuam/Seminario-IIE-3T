@@ -2322,3 +2322,38 @@ Fecha de registro: 2026-12-08. Hora de emisión no disponible.
 ```text
 sincroniza con github
 ```
+
+## P-ME-242 — Actualizar el anuncio del 11 de diciembre
+
+Fecha de registro: 2026-12-08. Hora de emisión no disponible.
+
+```text
+La sesión del viernes hay que abunciarla con este contenido
+14:00-14:05 · Compartir dudas rápidas.&#x20;
+14:00–14:45 · Entender Bayes: ¡¡¡deeespaaaacito!!!. Del desafío de la catafixia, tomar un momemnto para disfrutar de té y galletas y de ahí pasar al juego de diagnosticar la integridad ecosistémica usando bolsa de canicas como metáfora de ecosistemas.\
+14:45–15:00 · Seguimiento a la evolución de la semilla sobre IA. Revisar avances, dudas y el siguiente paso.
+```
+
+## P-ME-243 — Integrar y verificar el anuncio del viernes
+
+Fecha de registro: 2026-12-08. Hora de emisión no disponible.
+
+```text
+Está bien el ajuste a las 14:05. Integra el PR #35 y comprueba que el anuncio ya aparezca en el Tablero y en el calendario.
+```
+
+## P-ME-244 — Revisar conflictos del PR #34
+
+Fecha de registro: 2026-12-08. Hora de emisión no disponible.
+
+```text
+# Conservar propuestas gráficas de Bayes y conciliar registros de diciembre- #34 muestra conflictos. La revisas?
+```
+
+## P-ME-245 — Resolver los conflictos del PR #34
+
+Fecha de registro: 2026-12-08. Hora de emisión no disponible.
+
+```text
+Sí, resuelve los conflictos del PR #34 como propones, verifica que se conserven todos los registros y actualiza el PR. Déjalo listo para revisión.
+```

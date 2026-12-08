@@ -16,17 +16,21 @@
   },
   {
     "id": "2026-12-11-entender-bayes-despacito",
-    "title": "Entender Bayes despacito",
+    "title": "Entender Bayes: ¡¡¡deeespaaaacito!!!",
     "starts_at": "2026-12-11T14:00:00-06:00",
-    "sequence": 0,
-    "updated_at": "2026-12-08T06:42:27Z",
+    "sequence": 1,
+    "updated_at": "2026-12-08T17:14:33Z",
     "presentation": "../presentaciones/Introduccion_Bayes-v6.pptx",
     "status": "confirmada",
-    "topics": "Actualizar probabilidades con evidencia y dar seguimiento a una semilla sobre IA en preparación.",
+    "topics": "Actualizar probabilidades con evidencia y usar una bolsa de canicas para practicar el diagnóstico de la integridad ecosistémica.",
     "activities": [
       {
-        "minutes": 45,
-        "text": "Entender Bayes despacito. Del desafío de las tres puertas al ejemplo de té y galletas y al diagnóstico de una bolsa de canicas."
+        "minutes": 5,
+        "text": "Compartir dudas rápidas."
+      },
+      {
+        "minutes": 40,
+        "text": "Ir del desafío de la catafixia a una pausa para disfrutar de té y galletas. Después, jugar a diagnosticar la integridad ecosistémica usando una bolsa de canicas como metáfora de un ecosistema."
       },
       {
         "minutes": 15,
