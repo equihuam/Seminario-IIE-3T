@@ -2225,3 +2225,100 @@ Fecha de registro: 2026-12-08.
 ```text
 sí, ya logré ver el evento. no creo que será de interés mantener todos los eventos en display. sería mejor sólo poner la vigente. Con la serie semestral de sesiones vamos a acabar con una fila muy larga difícil de gestionar. En caso de tener interés en ver eventos pasados se tiene acceso al calendario. La app es sólo un visor simolificado de gestión de actividades.
 ```
+
+## P-ME-230 — Verificar sincronización publicada y materiales de Drive
+
+Fecha de registro: 2026-12-03. Hora de emisión no disponible.
+
+```text
+Verifica que la sincronización de Zotero al pulsar Actualizar lecturas esté funcionando en la PWA publicada. y que tengamos acceso local a los documentos que no respaldamos con git, por ejemplo los pptx que tenemos en GDrive
+```
+
+## P-ME-231 — Incorporar a Pita como participante
+
+Fecha de registro: 2026-12-04. Hora de emisión no disponible.
+
+```text
+Hay que incluir a Pita como participante en el curso. 
+```
+
+## P-ME-232 — Correo de acceso de Pita
+
+Fecha de registro: 2026-12-04. Hora de emisión no disponible.
+
+```text
+[REDACTADO: correo personal de Pita facilitado para su alta; conservado solo en preparación local privada]
+```
+
+## P-ME-233 — Autorizar invitación de Pita
+
+Fecha de registro: 2026-12-04. Hora de emisión no disponible.
+
+```text
+Sí. Autorizo invitación
+```
+
+## P-ME-234 — Actualizar GitHub y comprobar diapositiva de v3
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+actualiza con github y reporta el estado actual. Hubo una diapo adicional que me propusiste. Ya está incorporada en la v3?
+```
+
+## P-ME-235 — Propuesta gráfica de té y galletas
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+La diapo 5 La queremos resuelta en modo gráfico/artístico. Presenta los mismos recuadros pero con figuras de taza de te y galletas. Prepara una propuesta pptx, una sola diapo, nosotras la agregamos.
+```
+
+## P-ME-236 — Viñeta de clientes en diapositiva 6
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+En la diapo 6, serviría tener la viñeta completa de los 12 clientes en pequeño del lado derecho. Prepara una propuesta y dame esa diapo modificada, nosotros la remplazamos.
+```
+
+## P-ME-237 — Puente de coocurrencia a condicional y guía docente
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+prepara una diapo puente con esta explicación, seguiría a la 8 y antes de la 9.
+También dame el link de la guía docente que preparó Octavio para esta sesión.
+```
+
+## P-ME-238 — Explicitar el cociente de probabilidades
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Sí, conviene mostrarlo. Prepara la diapo ajustada. Nosotros la substituimos.
+```
+
+## P-ME-239 — Reflexión sobre Bayes como aprendizaje
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Después de la diapo 9 vendría bien una diapo reflexiva. ¿Porqué la regla de bayes es una ecuación que expresa "el aprendizaje"? o algo semejante. Propon esa diapo.
+```
+
+## P-ME-240 — Registrar la entrega y actualizar el PR
+
+Fecha de registro: 2026-12-08. Fecha de emisión no especificada. Registro retrospectivo del encargo previo a la interrupción de red.
+
+```text
+haz un commit y actualiza el PR
+```
+
+## P-ME-241 — Sincronizar con GitHub
+
+Fecha de registro: 2026-12-08. Hora de emisión no disponible.
+
+```text
+sincroniza con github
+```
