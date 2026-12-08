@@ -450,3 +450,5 @@ Actualización P-ME-214 (2026-12-07). Ajustados en el mismo PPTX v6 los números
 Actualización P-ME-215 (2026-12-07). La nueva revisión de la v6 confirmó los folios, las remisiones corregidas de las notas, el enlace de la 12 y los resultados de los ejemplos. Quedan correcciones ortográficas en el texto visible, registradas en B138. Se mantiene el PR #25 en borrador, pendiente de la entrega condicionada por Miguel.
 
 Actualización P-ME-216 (2026-12-07). Verificadas las cuatro correcciones de Miguel y cerrada la revisión de la v6. El registro documental se entrega al PR #25 en borrador. La presentación definitiva se conserva localmente en `output/Introduccion_Bayes-v6.pptx`. Evidencia en B139.
+
+Actualización P-ME-217 (2026-12-07). La [v6 definitiva](https://docs.google.com/presentation/d/100pMUVb60nabr6tP9tfg6Y-_c06AZMGB/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) está disponible como PPTX en «Seminario IIE-3T — Materiales de clase». El enlace figura en el PR #25, que permanece en borrador. Se cotejó la huella de Drive con la copia local.

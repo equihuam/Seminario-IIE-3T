@@ -1242,3 +1242,9 @@ Se verificaron la integridad ZIP, los 18 folios, las remisiones de las notas cor
 Registro del 7 de diciembre de 2026, P-ME-216. Verificadas las cuatro correcciones de Miguel en las láminas 4, 9, 12 y 16. Monty Hall se conserva como pregunta de reflexión. La v6 conserva la ecuación de Bayes en la lámina 13, los 18 folios, el enlace en la 12 y las remisiones internas corregidas. Se comprobaron la marca `es-MX` en los tramos de texto y los resultados de 4/5 y 5/6. Pasó la comprobación de integridad del paquete. Se renderizaron las 18 láminas y se inspeccionaron las cuatro corregidas.
 
 Versión definitiva local: `output/Introduccion_Bayes-v6.pptx`, SHA256 `4c3629f8d6ed6856d73263427981f57f8fdc77a785999708e3f5d63bbb0da3fb`. Se entrega el registro a GitHub en el PR #25, en borrador. El binario, los cambios ajenos y las ilustraciones locales quedan fuera del índice.
+
+## B140 — PPTX definitivo en Drive y enlace en el PR #25
+
+Registro del 7 de diciembre de 2026, P-ME-217. La [v6 definitiva](https://docs.google.com/presentation/d/100pMUVb60nabr6tP9tfg6Y-_c06AZMGB/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) se subió en formato PPTX a «Seminario IIE-3T — Materiales de clase». La lectura posterior de Drive confirmó la carpeta y el tamaño de 3 268 961 bytes. Su SHA256 coincide con el documentado en B139. Se agregó el enlace a la descripción del PR #25. Los registros de esta entrega quedaron locales.
+
+Actualización P-ME-218. Miguel autorizó versionar el registro de la subida en el PR #25 en borrador. El commit se limita al registro documental.

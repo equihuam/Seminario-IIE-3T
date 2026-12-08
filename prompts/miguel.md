@@ -2096,3 +2096,19 @@ Fecha de registro: 2026-12-07. Hora de emisión no disponible.
 ```text
 Corregí esos cuatro detalles en la v6. Verifica que quede en orden, haz el commit y actualiza el PR #25. Déjalo en borrador, sin fusionarlo.
 ```
+
+## P-ME-217 — Subir la v6 definitiva a Drive y enlazarla en el PR
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Sube la v6 definitiva a GDrive, en la carpeta «Seminario IIE-3T — Materiales de clase», y agrega el enlace al PR #25. Déjalo en borrador, sin fusionarlo.
+```
+
+## P-ME-218 — Versionar el registro de la subida a Drive
+
+Fecha de registro: 2026-12-07. Hora de emisión no disponible.
+
+```text
+Haz commit y push del registro de la subida de la v6 a Drive al PR #25. Deja fuera los cambios ajenos y mantén el PR en borrador, sin fusionarlo.
+```
