@@ -29,6 +29,16 @@ test('reprogramar y cancelar conserva la identidad y comunica las revisiones',()
   assert.equal(cancelled.match(/UID:[^\r\n]+/)[0],updated.match(/UID:[^\r\n]+/)[0]);
 });
 
+test('la revisión posterior a clase incorpora la descarga pública a la misma cita',()=>{
+  const {presentation, ...announcement}=row;
+  const before=calendarText([sessionCard(announcement)]);
+  const after=calendarText([sessionCard({...announcement,presentation,sequence:row.sequence+1})])
+    .replace(/\r\n /g,'');
+  assert.doesNotMatch(before,/\.pptx/);
+  assert.match(after,/Presentación: https:\/\/seminario-iie\.netlify\.app\/presentaciones\/[^\r\n]+\.pptx/);
+  assert.equal(after.match(/UID:[^\r\n]+/)[0],before.match(/UID:[^\r\n]+/)[0]);
+});
+
 test('la pantalla conserva la sesión en curso o la próxima y deja el historial en iCalendar',()=>{
   const times = ['2026-12-04','2026-12-11','2026-12-18'];
   const [past,current,next] = times.map(day=>sessionCard({...row,id:day,starts_at:`${day}T14:00:00-06:00`}));

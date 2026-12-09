@@ -2357,3 +2357,12 @@ Fecha de registro: 2026-12-08. Hora de emisión no disponible.
 ```text
 Sí, resuelve los conflictos del PR #34 como propones, verifica que se conserven todos los registros y actualiza el PR. Déjalo listo para revisión.
 ```
+
+
+## P-ME-246 — Compartir la presentación después de clase
+
+Fecha de registro: 2026-12-09. Hora de emisión no disponible.
+
+```text
+Actualiza el anuncio de la clase y evita en este caso dar la opción de descarga de la presentación. En lo sucesivo convendrá actualizar el calendario con la opción de descarga después del evento. 
+```

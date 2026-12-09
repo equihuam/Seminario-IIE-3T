@@ -3,8 +3,8 @@
     "id": "2026-11-18-integridad",
     "title": "Primera discusión del concepto de integridad ecosistémica",
     "starts_at": "2026-11-18T14:00:00-06:00",
-    "sequence": 0,
-    "updated_at": "2026-11-13T04:46:20Z",
+    "sequence": 1,
+    "updated_at": "2026-12-09T19:50:42Z",
     "status": "confirmada",
     "topics": "¿Qué entendemos por integridad ecosistémica?",
     "activities": [
@@ -18,9 +18,8 @@
     "id": "2026-12-11-entender-bayes-despacito",
     "title": "Entender Bayes: ¡¡¡deeespaaaacito!!!",
     "starts_at": "2026-12-11T14:00:00-06:00",
-    "sequence": 1,
-    "updated_at": "2026-12-08T17:14:33Z",
-    "presentation": "../presentaciones/Introduccion_Bayes-v6.pptx",
+    "sequence": 2,
+    "updated_at": "2026-12-09T19:49:53Z",
     "status": "confirmada",
     "topics": "Actualizar probabilidades con evidencia y usar una bolsa de canicas para practicar el diagnóstico de la integridad ecosistémica.",
     "activities": [

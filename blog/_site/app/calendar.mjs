@@ -1,4 +1,5 @@
 const calendarName = 'Agenda del Seminario IIE-3T';
+const publicAgenda = 'https://seminario-iie.netlify.app/app/';
 const encoder = new TextEncoder();
 
 function stamp(value) {
@@ -38,8 +39,11 @@ export function calendarText(events) {
       if (!Number.isSafeInteger(event.sequence) || event.sequence < 0) throw Error('Revisión inválida');
       lines.push('SEQUENCE:'+event.sequence);
     }
+    const body = event.presentation && event.status !== 'cancelada'
+      ? event.body+'\nPresentación: '+new URL(event.presentation,publicAgenda).href
+      : event.body;
     lines.push('STATUS:'+(event.status==='cancelada'?'CANCELLED':'CONFIRMED'),
-      'SUMMARY:'+escapeText(event.title),'DESCRIPTION:'+escapeText(event.body),'END:VEVENT');
+      'SUMMARY:'+escapeText(event.title),'DESCRIPTION:'+escapeText(body),'END:VEVENT');
   }
   lines.push('END:VCALENDAR');
   return lines.map(fold).join('\r\n')+'\r\n';
