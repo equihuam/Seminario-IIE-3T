@@ -480,3 +480,8 @@ Prueba real en la PWA: Actualizar lecturas falla y conserva catálogo anterior. 
 ## Conciliación y entrega documental — P-ME-240–241 (2026-12-08)
 
 Los registros locales del 3–7 de diciembre se conservan como antecedentes P-ME-230–239 tras actualizar desde main f4ecd9c. La v6 y la agenda vigente incorporadas en main son posteriores a esas propuestas para v3: esta entrega no las sustituye. Las cuatro fuentes de diapositivas y su guía de uso se conservan en presentaciones/PROPUESTAS-BAYES-DICIEMBRE.md; los PPTX de propuesta y las copias privadas siguen locales. Se prepara commit/push y PR sin fusión a main.
+
+
+## Descargas después de clase — P-ME-246 (2026-12-09)
+
+La revisión 2 de la cita de Bayes del 11 de diciembre retira la descarga del anuncio en el Tablero. La suscripción refleja la revisión y desde este cambio incorpora enlaces a presentaciones autorizadas que se añadan a citas celebradas. Tras celebrar esta y las siguientes sesiones, actualizar la misma cita con el enlace autorizado e incrementar su revisión. Pendiente integrar y comprobar en producción.
