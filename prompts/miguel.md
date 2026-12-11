@@ -2366,3 +2366,29 @@ Fecha de registro: 2026-12-09. Hora de emisión no disponible.
 ```text
 Actualiza el anuncio de la clase y evita en este caso dar la opción de descarga de la presentación. En lo sucesivo convendrá actualizar el calendario con la opción de descarga después del evento. 
 ```
+
+
+## P-ME-247 — Integrar y verificar la retirada de la descarga
+
+Fecha de registro: 2026-12-09. Hora de emisión no disponible.
+
+```text
+Integra el PR #36 y comprueba que el anuncio del 11 de diciembre aparezca sin la opción de descarga en el Tablero y en el calendario.
+```
+
+
+## P-ME-248 — Programar la incorporación de la descarga
+
+Registro retrospectivo el 2026-12-11. Hora de emisión no disponible.
+
+```text
+Podemos programar que el viernes 11 de diciembre a las 15:00 h, hora de Ciudad de México, añadamos la descarga de la presentación de Bayes a la misma cita una vez celebrada la sesión?
+```
+
+## P-ME-249 — Confirmar la sesión y preparar el parche
+
+Fecha de registro: 2026-12-11. Hora de emisión no disponible.
+
+```text
+Hecho. Podemos hacer el parche
+```

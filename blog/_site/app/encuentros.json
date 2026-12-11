@@ -18,8 +18,9 @@
     "id": "2026-12-11-entender-bayes-despacito",
     "title": "Entender Bayes: ¡¡¡deeespaaaacito!!!",
     "starts_at": "2026-12-11T14:00:00-06:00",
-    "sequence": 2,
-    "updated_at": "2026-12-09T19:49:53Z",
+    "sequence": 3,
+    "updated_at": "2026-12-11T21:40:13Z",
+    "presentation": "../presentaciones/Introduccion_Bayes-v6.pptx",
     "status": "confirmada",
     "topics": "Actualizar probabilidades con evidencia y usar una bolsa de canicas para practicar el diagnóstico de la integridad ecosistémica.",
     "activities": [

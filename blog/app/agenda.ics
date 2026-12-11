@@ -23,11 +23,11 @@ DESCRIPTION:Temas a tratar: ¿Qué entendemos por integridad ecosistémica?
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-entender-bayes-despacito@seminario-iie
-DTSTAMP:20261209T194953Z
-LAST-MODIFIED:20261209T194953Z
+DTSTAMP:20261211T214013Z
+LAST-MODIFIED:20261211T214013Z
 DTSTART:20261211T200000Z
 DTEND:20261211T210000Z
-SEQUENCE:2
+SEQUENCE:3
 STATUS:CONFIRMED
 SUMMARY:Entender Bayes: ¡¡¡deeespaaaacito!!!
 DESCRIPTION:Temas a tratar: Actualizar probabilidades con evidencia y usar 
@@ -37,6 +37,7 @@ DESCRIPTION:Temas a tratar: Actualizar probabilidades con evidencia y usar
   para disfrutar de té y galletas. Después\, jugar a diagnosticar la inte
  gridad ecosistémica usando una bolsa de canicas como metáfora de un ecos
  istema.\n14:45–15:00 · Dar seguimiento a la evolución de la semilla so
- bre IA. Revisar avances\, dudas y el siguiente paso.
+ bre IA. Revisar avances\, dudas y el siguiente paso.\nPresentación: https
+ ://seminario-iie.netlify.app/presentaciones/Introduccion_Bayes-v6.pptx
 END:VEVENT
 END:VCALENDAR

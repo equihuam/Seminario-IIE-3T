@@ -1353,3 +1353,9 @@ Verificación de entrega P-ME-240–241: scripts/site.py check reejecutó R/Pyth
 
 
 2026-12-09 · P-ME-246 · Retirada la descarga de la ficha de Bayes del 11 de diciembre. UID, horario y bloques conservados; revisión 2. Se documentó añadir el enlace autorizado después de celebrar la sesión. El generador iCalendar incluye el enlace absoluto cuando la ficha lo tiene; se actualizó la revisión de la cita histórica del 18 de noviembre para reflejar su descarga. Pasaron cinco pruebas del calendario y la reconstrucción de 26 páginas. Cotejadas fuentes y salida publicada local, con una sola cita de Bayes, bloques de 5, 40 y 15 minutos y sin PPTX en la ficha ni en su iCalendar. Pendiente integrar y verificar en producción.
+
+
+2026-12-09 · P-ME-247 · PR #36 integrado en main (7c3116f). En la Agenda pública de https://dash-seminario-iie.netlify.app/app/ se abrió la ficha confirmada de Bayes del 11 de diciembre y se vieron los tres bloques sin botón de presentación; se ofrece el archivo del evento (.ics). El iCalendar público de ese dominio y el de https://seminario-iie.netlify.app/app/agenda.ics respondieron 200 y sirvieron una sola cita con el UID original, revisión 2, 14:00–15:00 h de Ciudad de México y sin enlace PPTX. Comprobación directa en navegador y por HTTP, sin consultar el panel de Netlify ni el refresco de clientes de calendario. Main local actualizado por avance rápido y rama de entrega integrada eliminada.
+
+
+2026-12-11 · P-ME-248–249 · Miguel confirmó que se celebró la sesión de Bayes. Se añadió la descarga de la v6 a la cita original, revisión 3, con su horario y bloques intactos. El PPTX público coincidió con la copia de publicación por SHA-256. Pasaron las cinco pruebas del calendario y la reconstrucción de 26 páginas. Se cotejó una sola cita en la salida, con enlace y horario correctos. Pendiente integrar y verificar el calendario público.
