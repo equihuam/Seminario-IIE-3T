@@ -485,3 +485,6 @@ Los registros locales del 3–7 de diciembre se conservan como antecedentes P-ME
 ## Descargas después de clase — P-ME-246 (2026-12-09)
 
 La revisión 2 de la cita de Bayes del 11 de diciembre retira la descarga del anuncio en el Tablero. La suscripción refleja la revisión y desde este cambio incorpora enlaces a presentaciones autorizadas que se añadan a citas celebradas. Tras celebrar esta y las siguientes sesiones, actualizar la misma cita con el enlace autorizado e incrementar su revisión. Pendiente integrar y comprobar en producción.
+
+
+Actualización P-ME-249 (2026-12-11). Confirmada la celebración, la revisión 3 de la misma cita incorpora la descarga de Introducción a Bayes v6. Pendiente integrar el PR y comprobar el iCalendar en producción.
