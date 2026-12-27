@@ -2392,3 +2392,24 @@ Fecha de registro: 2026-12-11. Hora de emisión no disponible.
 ```text
 Hecho. Podemos hacer el parche
 ```
+
+
+## P-ME-250 — Estado del ejercicio tras la fusión
+
+Fecha de registro 2026-12-27. Se recoge retrospectivamente la consulta previa. Hora de emisión no disponible.
+
+```text
+Revisa que este hilo este actualizado
+```
+
+```text
+Actualiza el checklist y la documentación del ejercicio para reflejar que el PR #25 ya se fusionó, dejando pendiente la revisión conceptual con Octavio. Trabaja en una rama nueva desde main actualizado y conserva los cambios ajenos.
+```
+
+## P-ME-251 — Entrega de la revisión documental de canicas
+
+Fecha de registro 2026-12-27. Hora de emisión no disponible.
+
+```text
+Haz commit y push de estos cambios y abre un nuevo PR hacia main, conservando los cambios ajenos y dejándolo abierto, sin fusionar, hasta que revisemos con Octavio.
+```

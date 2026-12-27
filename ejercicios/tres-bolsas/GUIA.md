@@ -1,5 +1,7 @@
 # Construir, alterar e inferir una bolsa
 
+> **Estado del ejercicio** · El [PR #25](https://github.com/equihuam/Seminario-IIE-3T/pull/25) se fusionó en `main` el 8 de diciembre de 2026 (`c985806`). Sigue pendiente la [revisión conceptual con Octavio](REVISION-OCTAVIO.html).
+
 Versión de trabajo 0.3 · 27 de noviembre de 2026 · Dinámica bicolor del seminario IIE-3T
 
 Idea de Miguel y Octavio; construcción contextual bicolor propuesta por Miguel en P-ME-184. Guía y código preparados con asistencia de IA por encargo P-ME-185. Las reglas numéricas siguientes son una implementación didáctica explícita, revisable por el equipo; no son una fórmula científica del IIE.

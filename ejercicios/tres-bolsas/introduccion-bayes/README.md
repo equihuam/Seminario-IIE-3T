@@ -1,6 +1,6 @@
 # Introducción a Bayes con canicas
 
-**v0.3 · 2026-11-27 · Propuesta de Octavio para revisión con Miguel.** Elaborada con ChatGPT en O_Seminario_integridad y desarrollada/revisada con Codex. No constituye acuerdo docente ni sustituye la [guía de Miguel](../GUIA.md), base `4b2381b`, PR #25. Rama independiente: `octavio/introduccion-bayes`.
+**v0.3 · 2026-11-27 · Propuesta de Octavio para revisión con Miguel.** Elaborada con ChatGPT en O_Seminario_integridad y desarrollada/revisada con Codex. No constituye acuerdo docente ni sustituye la [guía de Miguel](../GUIA.md), base `4b2381b`, PR #25. Rama de origen del aporte de Octavio `octavio/introduccion-bayes`.
 
 ## Uso autónomo
 
@@ -33,4 +33,4 @@ Inspiración general: Pearl y Mackenzie (2018), *The Book of Why*. Adaptación c
 
 v0.2: paquete y verificación recibidos, P-OE-003/B120. v0.3: notación común, intervalos explícitos, mejoras móviles, validación, accesibilidad básica y exportación/importación por P-OE-004. El historial de verificación se conserva. El software correcto no acredita eficacia pedagógica ni validación ecológica.
 
-El [PR #29](https://github.com/equihuam/Seminario-IIE-3T/pull/29) incorporó esta propuesta a `miguel/ejercicio-canicas` en `d5309f3`. El [PR #25 hacia main](https://github.com/equihuam/Seminario-IIE-3T/pull/25) sigue en borrador para revisión docente. La duración y la articulación con la práctica quedan pendientes de acuerdo.
+El [PR #29](https://github.com/equihuam/Seminario-IIE-3T/pull/29) incorporó esta propuesta a `miguel/ejercicio-canicas` en `d5309f3`. El [PR #25](https://github.com/equihuam/Seminario-IIE-3T/pull/25) se fusionó en `main` el 8 de diciembre de 2026 (`c985806`). **La revisión conceptual con Octavio sigue pendiente.** La duración y la articulación con la práctica quedan pendientes de acuerdo.

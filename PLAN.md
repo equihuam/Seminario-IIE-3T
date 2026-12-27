@@ -488,3 +488,8 @@ La revisión 2 de la cita de Bayes del 11 de diciembre retira la descarga del an
 
 
 Actualización P-ME-249 (2026-12-11). Confirmada la celebración, la revisión 3 de la misma cita incorpora la descarga de Introducción a Bayes v6. Pendiente integrar el PR y comprobar el iCalendar en producción.
+
+
+## Revisión conceptual de las bolsas bicolores · P-ME-250
+
+El PR #25 se fusionó en main el 8 de diciembre de 2026 (c985806). Sigue pendiente que Miguel y Octavio revisen la referencia 5:5, la distinción entre probabilidad y grado Z y la mecánica de clase. Registrar los acuerdos con el [checklist](ejercicios/tres-bolsas/REVISION-OCTAVIO.html).

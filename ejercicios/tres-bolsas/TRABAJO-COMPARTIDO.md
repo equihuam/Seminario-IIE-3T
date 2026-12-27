@@ -1,41 +1,31 @@
 # Revisar el ejercicio en otro equipo
 
-P-ME-187 · 19 de noviembre de 2026
+El [PR #25](https://github.com/equihuam/Seminario-IIE-3T/pull/25) se fusionó en `main` el 8 de diciembre de 2026 (`c985806`). **La revisión conceptual con Octavio sigue pendiente.**
 
-El ejercicio está en **miguel/ejercicio-canicas**, con destino futuro a **main** mediante PR. Mantener el PR abierto y en borrador hasta resolver la dinámica con Octavio. Obtener esta rama no fusiona ni modifica main.
+## Obtener el ejercicio desde main
 
-## Obtener la rama
+Para una primera copia, ejecutar estos comandos en una ubicación propia.
 
-En una copia existente, desde Terminal:
+```sh
+git clone --branch main https://github.com/equihuam/Seminario-IIE-3T.git
+cd Seminario-IIE-3T
+```
+
+En una copia existente, comprobar primero la rama y los cambios locales.
 
 ```sh
 git status --short --branch
 git fetch origin
 ```
 
-Si hay trabajo local pendiente, conservarlo y resolver cómo separarlo antes de cambiar de rama. No hacer reset ni stash automáticamente.
-
-Si todavía no existe la rama local:
+Si hay cambios pendientes, conservarlos antes de cambiar de rama. Con la copia limpia, actualizar por avance rápido.
 
 ```sh
-git switch --track origin/miguel/ejercicio-canicas
+git switch main
+git merge --ff-only origin/main
 ```
 
-Si ya existe, usar en su lugar:
-
-```sh
-git switch miguel/ejercicio-canicas
-git pull --ff-only origin miguel/ejercicio-canicas
-```
-
-Comprobar `git branch --show-current`: debe devolver `miguel/ejercicio-canicas`. Si el avance rápido falla, revisar la divergencia con Miguel; no forzar el push.
-
-Para una primera copia, elegir una ubicación propia y clonar la rama:
-
-```sh
-git clone --branch miguel/ejercicio-canicas https://github.com/equihuam/Seminario-IIE-3T.git
-cd Seminario-IIE-3T
-```
+Si el avance rápido falla, revisar la divergencia antes de continuar. Registrar la versión que se revisa con `git rev-parse --short HEAD`.
 
 ## Revisar y ejecutar
 
@@ -51,14 +41,16 @@ Rscript --vanilla ejercicios/tres-bolsas/simular.R ejercicios/tres-bolsas/result
 La versión comprobada es R 4.6.0. Si Rscript no está en PATH, usar la ruta de la instalación propia. Solo requiere bibliotecas incluidas en R. La salida debe ser una carpeta nueva; conservar las corridas anteriores. No ejecutar instaladores por defecto ni modificar preferencias globales. Si el inicio del perfil se demora, la ruta `--vanilla` es la comprobada; véase [VERIFICACION.md](VERIFICACION.md).
 
 4. Empezar por `resultado_principal.csv` y `probabilidad_integridad.png`: probabilidad de integridad frente al indicador real. Conservar el análisis del grado Z en `comparacion.csv`, `posterior_condicion.csv`, `sensibilidad_previas.csv` y `condicion.png`.
-5. Comentar en el PR si la mecánica conserva las distinciones conceptuales, si la escala y previas sirven al propósito y si las instrucciones son realizables en clase. Registrar desacuerdos antes de integrar.
+5. Abrir el [checklist de revisión](REVISION-OCTAVIO.html) en el navegador. Anotar dudas y acuerdos y usar «Descargar copia con mis anotaciones» antes de cerrar. Las notas se conservan en esa copia.
 
 ## Qué llega con Git y qué no
 
 Git incluye guía, código, recetas sintéticas, pruebas, manifiesto y generador de diapositivas. Los resultados se regeneran localmente. Los originales de Dropbox tampoco viajan con Git: no son necesarios para ejecutar la nueva variante; ubicación y huellas en el [README](README.md).
 
-El PPTX de trabajo permanece excluido de Git según la política del proyecto. Miguel conserva `output/bolsas-bicolores/Dinamica-bolsas-bicolores-v2.pptx` para compartirlo por separado si se acuerda. No aparecerá al clonar. El generador `presentaciones/crear-bolsas-bicolores.mjs` requiere el runtime de presentaciones de Codex; R por sí solo no genera ese PPTX. El [registro de aportaciones](../../docs/aportaciones/README.md#introducción-a-bayes) identifica la copia de Drive del PPTX de introducción y su huella.
+El PPTX de trabajo permanece excluido de Git según la política del proyecto. Miguel conserva `output/bolsas-bicolores/Dinamica-bolsas-bicolores-v2.pptx` y lo compartió con Octavio por correo. No aparecerá al clonar. El generador `presentaciones/crear-bolsas-bicolores.mjs` requiere el runtime de presentaciones de Codex; R por sí solo no genera ese PPTX. El [registro de aportaciones](../../docs/aportaciones/README.md#introducción-a-bayes) identifica la copia de Drive del PPTX de introducción y su huella.
 
-## Continuar sin integrar todavía
+## Revisión conceptual con Octavio
 
-Preferir comentarios en el PR para la revisión conceptual. Antes de editar en la rama compartida, acordar con Miguel quién modifica cada material y actualizar mediante avance rápido. Octavio registra sus instrucciones en `prompts/octavio.md`. Los commits y push adicionales a esta rama actualizan el PR abierto. No fusionar a main, activar auto-merge ni publicar hasta el acuerdo docente.
+Acordar si la referencia 5:5 define el evento de integridad y cómo comunicar su probabilidad posterior junto con el grado Z y su incertidumbre. Registrar la fecha, los acuerdos, las discrepancias y las tareas que queden abiertas. La fusión del código por sí sola no acredita este acuerdo.
+
+Para proponer ajustes, crear una rama nueva desde `main` actualizado y abrir otro PR. Coordinar quién edita cada material y conservar las instrucciones de cada colaborador en su registro de prompts.

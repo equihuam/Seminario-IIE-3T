@@ -1359,3 +1359,11 @@ Verificación de entrega P-ME-240–241: scripts/site.py check reejecutó R/Pyth
 
 
 2026-12-11 · P-ME-248–249 · Miguel confirmó que se celebró la sesión de Bayes. Se añadió la descarga de la v6 a la cita original, revisión 3, con su horario y bloques intactos. El PPTX público coincidió con la copia de publicación por SHA-256. Pasaron las cinco pruebas del calendario y la reconstrucción de 26 páginas. Se cotejó una sola cita en la salida, con enlace y horario correctos. Pendiente integrar y verificar el calendario público.
+
+## B148 — Revisión conceptual tras la fusión del ejercicio de canicas
+
+Registro del 27 de diciembre de 2026, P-ME-250. El PR #25 se fusionó en main el 8 de diciembre (c985806). El checklist y la documentación distinguen esa integración de la revisión conceptual que Miguel y Octavio aún deben realizar. Se conservaron los antecedentes y se actualizaron las instrucciones para partir de main. En una copia separada desde d073a9d se comprobaron los enlaces al checklist y las seis casillas. Edge con Playwright conservó marcas y notas al descargar y reabrir la copia, sin errores JavaScript ni desbordamiento a 390 px. No se modificaron el modelo R ni el blog.
+
+## B149 — Entrega para revisión con Octavio
+
+Registro del 27 de diciembre de 2026, P-ME-251. Se prepara la entrega de B148 desde miguel/revision-conceptual-canicas, con base d073a9d de main verificada tras actualizar las referencias remotas. El trabajo se realizó en una copia separada para conservar los cambios ajenos. El nuevo PR debe permanecer en borrador y sin fusionar hasta la revisión conjunta.
