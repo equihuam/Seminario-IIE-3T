@@ -25,9 +25,17 @@ En el proyecto Supabase del seminario, aplicar la migración
 `202611270001_sync_reading_catalog.sql`. Configurar el secreto de Edge Functions
 `READING_ZOTERO_API_KEY` con una clave de **solo lectura** para el grupo
 `6712171`, utilizando el panel de Supabase o un archivo de entorno privado.
-La función usa las variables integradas `SUPABASE_URL`, `SUPABASE_ANON_KEY`
-y `SUPABASE_SERVICE_ROLE_KEY`. La PWA continúa usando únicamente la
+Comprueba que `READING_ZOTERO_API_KEY` figure en **Custom secrets** del proyecto
+del seminario después de guardar con **Save**. También se admite el nombre
+`zotero-api`, usado en la configuración del proyecto. La función usa `SUPABASE_URL`,
+`SUPABASE_PUBLISHABLE_KEYS` y `SUPABASE_SECRET_KEYS` cuando están disponibles.
+También admite las variables heredadas `SUPABASE_ANON_KEY` y
+`SUPABASE_SERVICE_ROLE_KEY`. La PWA continúa usando únicamente la
 configuración publicable y el token de sesión del miembro.
+
+Si falla el botón, consulta los registros de la función. El evento
+`reading-catalog-sync failure` identifica la etapa y el estado HTTP, sin
+incluir credenciales ni contenido de las referencias.
 
 Desplegar con `supabase functions deploy sync-reading-catalog --project-ref <referencia-del-proyecto>`
 desde la raíz, con la CLI autenticada. La función comprueba la membresía antes

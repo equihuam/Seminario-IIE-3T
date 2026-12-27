@@ -2392,3 +2392,27 @@ Fecha de registro: 2026-12-11. Hora de emisión no disponible.
 ```text
 Hecho. Podemos hacer el parche
 ```
+
+## P-ME-254 — Corregir el fallo de sincronización de Lecturas
+
+Fecha de registro: 2026-12-27. Hora de emisión no disponible.
+
+```text
+Apareció el mensaje «No se pudo sincronizar con Zotero. Se muestra el último catálogo disponible». Revisa y corrige el fallo.
+```
+
+## P-ME-255 — Comprobar sincronización tras guardar el secreto
+
+Fecha de registro: 2026-12-27. Hora de emisión no disponible.
+
+```text
+Ya guardé el secreto en Supabase. Prueba el botón «Actualizar lecturas» y verifica que el catálogo se sincronice correctamente con Zotero.
+```
+
+## P-ME-256 — Entregar la corrección de sincronización
+
+Fecha de registro: 2026-12-27. Hora de emisión no disponible.
+
+```text
+Haz commit y push de la rama con la corrección
+```

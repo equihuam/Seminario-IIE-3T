@@ -1359,3 +1359,15 @@ Verificación de entrega P-ME-240–241: scripts/site.py check reejecutó R/Pyth
 
 
 2026-12-11 · P-ME-248–249 · Miguel confirmó que se celebró la sesión de Bayes. Se añadió la descarga de la v6 a la cita original, revisión 3, con su horario y bloques intactos. El PPTX público coincidió con la copia de publicación por SHA-256. Pasaron las cinco pruebas del calendario y la reconstrucción de 26 páginas. Se cotejó una sola cita en la salida, con enlace y horario correctos. Pendiente integrar y verificar el calendario público.
+
+## Corrección de sincronización de Zotero — P-ME-254 (2026-12-27)
+
+La solicitud real devolvió HTTP 503. El lector de Zotero devolvió 24 referencias (versión 425) y la operación de base se comprobó en transacción revertida. La Edge Function v2, desplegada con autenticación conservada, admite claves modernas y heredadas y registra etapa/estado HTTP sin datos sensibles. Las 25 pruebas Node y PGlite pasaron. La prueba desde el Tablero autenticado volvió a fallar y el registro identificó la etapa catalog-configuration. El panel del proyecto mostró que Custom secrets está vacío. Pendiente guardar READING_ZOTERO_API_KEY y verificar el clic real. Fuente preparada en miguel/corregir-sincronizacion-zotero.
+
+## Sincronización de Lecturas verificada — P-ME-255 (2026-12-27)
+
+El secreto personalizado se guardó con el nombre zotero-api. Su huella coincide con la clave local de solo lectura. Se admitió ese nombre en la función y se agregaron hasta dos reintentos breves ante respuestas HTTP 5xx de Zotero, con el límite de tiempo existente. Ocho pruebas de Lecturas pasaron tras cada ajuste. Supabase desplegó la versión 5 con verificación JWT habilitada tras corregir el fallo HTTP 500 observado también en consultas locales. El clic en el Tablero de producción autenticado produjo HTTP 200 a las 22:15:56 UTC y el mensaje «Catálogo de Zotero actualizado». El selector mostró 24 de 24 referencias. La API de Zotero y Supabase devuelven la misma versión 425 y el mismo conjunto exacto de 24 claves activas. NZKM8GX7 está activa y la referencia WCHES5LJ retirada del grupo quedó inactiva. Código y documentación locales en miguel/corregir-sincronizacion-zotero, pendientes de incorporación mediante PR.
+
+## Entrega de la corrección de sincronización — P-ME-256 (2026-12-27)
+
+Miguel autoriza commit y push de miguel/corregir-sincronizacion-zotero. Al revisar las ramas ajenas se detectó que los identificadores 250 y 251 de los registros locales aún no versionados coincidían con los de la revisión de canicas ya registrada hasta P-ME-253. Se asignaron P-ME-254 y P-ME-255 a esta corrección y su verificación real. Las 25 pruebas Node/PGlite y la comprobación Deno de la fuente final pasaron. Se comprobó la función v5 activa con autenticación JWT. El comando scripts/site.py check se interrumpió en renv por paquetes instalados no registrados en el entorno compartido; se ejecutó independientemente scripts/check_site.py con 26 páginas y enlaces correctos. Se retiró la diferencia incidental del SVG regenerado. La entrega corresponde a la función y documentación interna, sin cambios de fuentes ni salida del blog.

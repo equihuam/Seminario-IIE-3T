@@ -27,10 +27,18 @@ export async function readCatalog(key, decodeHTML, fetcher) {
       format: 'json', include: 'data,bib', style: 'apa', locale: 'es-ES',
       limit: '100', start: String(start), sort: 'title', direction: 'asc'
     });
-    const response = await fetcher(groupItems + '?' + params, {
+    const options = {
       headers: { 'Zotero-API-Version': '3', 'Zotero-API-Key': key },
       redirect: 'error'
-    });
+    };
+    let response = await fetcher(groupItems + '?' + params, options);
+    // A transient Zotero server error can clear on the next attempt.
+    for (const delay of [300, 600]) {
+      if (response.status < 500 || response.status >= 600) break;
+      await response.body?.cancel();
+      await new Promise(resolve => setTimeout(resolve, delay));
+      response = await fetcher(groupItems + '?' + params, options);
+    }
     if (!response.ok) throw Error('Zotero request failed');
     const currentVersion = integer(response.headers.get('Last-Modified-Version'));
     const currentTotal = integer(response.headers.get('Total-Results'));
@@ -68,31 +76,54 @@ export function createCatalogSync(env, decodeHTML, fetcher = fetch) {
     const authorization = request.headers.get('Authorization');
     if (!/^Bearer \S+$/i.test(authorization || '')) return json({ message: 'Entra con tu cuenta.' }, 401);
 
-    const base = env('SUPABASE_URL');
-    const anonKey = env('SUPABASE_ANON_KEY');
-    const serviceKey = env('SUPABASE_SERVICE_ROLE_KEY');
-    const zoteroKey = env('READING_ZOTERO_API_KEY');
+    let stage = 'membership-configuration';
+    let status = null;
     try {
+      const base = env('SUPABASE_URL')?.replace(/\/+$/, '');
+      const publicKey = JSON.parse(env('SUPABASE_PUBLISHABLE_KEYS') || '{}').default
+        || env('SUPABASE_ANON_KEY');
+      if (!base || !publicKey) throw Error('Missing membership configuration');
+
       const signal = AbortSignal.timeout(15000);
-      const send = (url, options) => fetcher(url, { ...options, signal });
+      const send = async (url, options) => {
+        const response = await fetcher(url, { ...options, signal });
+        status = response.status;
+        return response;
+      };
       const rpc = (name, key, auth, body) => send(base + '/rest/v1/rpc/' + name, {
         method: 'POST',
-        headers: { apikey: key, Authorization: auth, 'Content-Type': 'application/json' },
+        headers: {
+          apikey: key, 'Content-Type': 'application/json',
+          ...(auth ? { Authorization: auth } : {})
+        },
         body: JSON.stringify(body)
       });
-      const member = await rpc('can_access_readings', anonKey, authorization, { needs_coordination: false });
+      stage = 'membership';
+      const member = await rpc('can_access_readings', publicKey, authorization, { needs_coordination: false });
       if (member.status === 401) return json({ message: 'Entra con tu cuenta.' }, 401);
       if (member.status === 403) return json({ message: 'Tu cuenta no está habilitada para Lecturas.' }, 403);
       if (!member.ok) throw Error('Membership check failed');
       if (await member.json() !== true) return json({ message: 'Tu cuenta no está habilitada para Lecturas.' }, 403);
 
+      stage = 'catalog-configuration';
+      status = null;
+      const secretKey = JSON.parse(env('SUPABASE_SECRET_KEYS') || '{}').default;
+      const serviceKey = secretKey || env('SUPABASE_SERVICE_ROLE_KEY');
+      const zoteroKey = env('READING_ZOTERO_API_KEY')?.trim() || env('zotero-api')?.trim();
       if (!serviceKey || !zoteroKey) throw Error('Catalog configuration is missing');
+
+      stage = 'zotero';
       const catalog = await readCatalog(zoteroKey, decodeHTML, send);
-      const applied = await rpc('apply_reading_catalog', serviceKey, 'Bearer ' + serviceKey, catalog);
+      stage = 'database';
+      status = null;
+      const applied = await rpc('apply_reading_catalog', serviceKey,
+        secretKey ? null : 'Bearer ' + serviceKey, catalog);
       if (!applied.ok) throw Error('Catalog update failed');
       await applied.json();
       return json({ message: 'Catálogo de Zotero actualizado.' });
     } catch {
+      // Log only the failing stage and HTTP status. Never include credentials, bodies or personal data.
+      console.warn('reading-catalog-sync failure', JSON.stringify({ stage, status }));
       return json({ message: 'No se pudo sincronizar el catálogo con Zotero.' }, 503);
     }
   };

@@ -180,6 +180,41 @@ test('La sincronización comprueba membresía y solo envía a escritura una lect
  }
 });
 
+test('La función admite las claves modernas de Supabase y elimina espacios del secreto de Zotero',async()=>{
+ const env=name=>({
+   SUPABASE_URL:'https://project.example/',
+   SUPABASE_PUBLISHABLE_KEYS:JSON.stringify({default:'public-modern'}),
+   SUPABASE_SECRET_KEYS:JSON.stringify({default:'server-modern'}),
+   'zotero-api':'  key-for-test  '
+ })[name];
+ const calls=[];
+ const handler=createCatalogSync(env,x=>x,async(url,options)=>{
+   calls.push(url);
+   if(url.endsWith('/can_access_readings')){
+     assert.equal(options.headers.apikey,'public-modern');
+     assert.equal(options.headers.Authorization,'Bearer test-member');
+     return Response.json(true);
+   }
+   if(url.startsWith('https://api.zotero.org/')){
+     assert.equal(options.headers['Zotero-API-Key'],'key-for-test');
+     if(calls.filter(path=>path.startsWith('https://api.zotero.org/')).length===1){
+       return new Response(null,{status:500});
+     }
+     return Response.json([], {headers:{'Last-Modified-Version':'6','Total-Results':'0'}});
+   }
+   assert.equal(url,'https://project.example/rest/v1/rpc/apply_reading_catalog');
+   assert.equal(options.headers.apikey,'server-modern');
+   assert.equal('Authorization' in options.headers,false);
+   assert.deepEqual(JSON.parse(options.body),{catalog_version:6,catalog_rows:[]});
+   return Response.json(true);
+ });
+ const response=await handler(new Request('https://project.example/functions/v1/sync-reading-catalog',{
+   method:'POST',headers:{Authorization:'Bearer test-member'}
+ }));
+ assert.equal(response.status,200);
+ assert.equal(calls.length,4);
+});
+
 test('La base aplica el catálogo completo de forma atómica y descarta versiones anteriores',async()=>{
  const db=new PGlite();
  try{

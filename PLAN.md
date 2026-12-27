@@ -488,3 +488,9 @@ La revisión 2 de la cita de Bayes del 11 de diciembre retira la descarga del an
 
 
 Actualización P-ME-249 (2026-12-11). Confirmada la celebración, la revisión 3 de la misma cita incorpora la descarga de Introducción a Bayes v6. Pendiente integrar el PR y comprobar el iCalendar en producción.
+
+## Corrección de Lecturas — P-ME-254 (2026-12-27)
+
+Confirmado fallo de configuración en la Edge Function. Versión 2 desplegada para admitir claves modernas y registrar etapa de fallo. El panel del proyecto seminario-iie carece del secreto personalizado requerido. Pendiente guardar READING_ZOTERO_API_KEY y confirmar la sincronización real. Véase BITACORA.
+
+Actualización P-ME-255 (2026-12-27). Sincronización del catálogo verificada en el Tablero publicado y en Supabase. La función v5 admite el nombre de secreto zotero-api y reintenta errores transitorios 5xx. HTTP 200, versión 425 y coincidencia de las 24 referencias activas con Zotero. Pendiente entregar la fuente de la corrección mediante PR.
