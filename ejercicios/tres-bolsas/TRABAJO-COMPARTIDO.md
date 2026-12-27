@@ -47,7 +47,7 @@ La versión comprobada es R 4.6.0. Si Rscript no está en PATH, usar la ruta de 
 
 Git incluye guía, código, recetas sintéticas, pruebas, manifiesto y generador de diapositivas. Los resultados se regeneran localmente. Los originales de Dropbox tampoco viajan con Git: no son necesarios para ejecutar la nueva variante; ubicación y huellas en el [README](README.md).
 
-El PPTX de trabajo permanece excluido de Git según la política del proyecto. Miguel conserva `output/bolsas-bicolores/Dinamica-bolsas-bicolores-v2.pptx` y lo compartió con Octavio por correo. No aparecerá al clonar. El generador `presentaciones/crear-bolsas-bicolores.mjs` requiere el runtime de presentaciones de Codex; R por sí solo no genera ese PPTX. El [registro de aportaciones](../../docs/aportaciones/README.md#introducción-a-bayes) identifica la copia de Drive del PPTX de introducción y su huella.
+La [presentación Bolsas v3 en Drive](https://docs.google.com/presentation/d/1oQRbD3Aec8-SowcZXC-At4PIaTWdkBRA/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) enlaza Bayes v6 con la dinámica mediante tres diapositivas iniciales. El [guion docente actualizado](introduccion-bayes/materiales-docentes/Guia-docente-Bayes-y-bolsas-v3.docx) está en Git. El PPTX se descarga por separado. El generador `presentaciones/crear-bolsas-bicolores.mjs` requiere el runtime de presentaciones de Codex; R por sí solo no genera ese PPTX. El [registro de aportaciones](../../docs/aportaciones/README.md#introducción-a-bayes) identifica la copia de Drive del PPTX de introducción y su huella.
 
 ## Revisión conceptual con Octavio
 

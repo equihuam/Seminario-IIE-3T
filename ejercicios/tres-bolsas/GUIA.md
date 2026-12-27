@@ -2,7 +2,7 @@
 
 > **Estado del ejercicio** · El [PR #25](https://github.com/equihuam/Seminario-IIE-3T/pull/25) se fusionó en `main` el 8 de diciembre de 2026 (`c985806`). Sigue pendiente la [revisión conceptual con Octavio](REVISION-OCTAVIO.html).
 
-Versión de trabajo 0.3 · 27 de noviembre de 2026 · Dinámica bicolor del seminario IIE-3T
+Versión de trabajo 0.4 · 27 de diciembre de 2026 · Dinámica bicolor del seminario IIE-3T
 
 Idea de Miguel y Octavio; construcción contextual bicolor propuesta por Miguel en P-ME-184. Guía y código preparados con asistencia de IA por encargo P-ME-185. Las reglas numéricas siguientes son una implementación didáctica explícita, revisable por el equipo; no son una fórmula científica del IIE.
 
@@ -41,7 +41,33 @@ Como puente para introducir la regla de Bayes, usar la [actividad candidata de t
 
 La [propuesta de Octavio](introduccion-bayes/README.md) ofrece una apertura de 30 minutos para revisión docente, con guion, presentación y [simulador autónomo](introduccion-bayes/simulador.html). Ambas duraciones corresponden a opciones de planificación para el grupo.
 
-**Transición al modelo en R.** La presentación pregunta por la probabilidad de integridad tras observar una canica azul. Entre dos bolsas equiprobables, una 5:5 y otra 9:1 (rojas:azules), la probabilidad sube de $1/2$ a $5/6$. En la práctica en R se consideran las once composiciones de diez canicas. La previa principal da igual peso a cada composición alterada y a su inversa (por ejemplo, 9:1 y 1:9). Por esa simetría, observar azul en la primera extracción tiene probabilidad $1/2$ tanto en la hipótesis de integridad como en su complemento, y la probabilidad de integridad sigue siendo $1/6$. Pedir al grupo que explique el contraste indicando qué bolsas se consideran y cómo se ponderan antes de observar.
+### De la primera azul al juego · 5 minutos
+
+Si se usa Introducción a Bayes v6, llegar a las láminas 14–15 y usar la 16 para preguntar qué otras composiciones podrían producir una azul. Reservar la 17 para el cierre. Si el grupo ya vio Bayes, empezar directamente con las tres primeras láminas de Bolsas v3. Estos cinco minutos forman parte de los diez de construcción. Las actividades previas de 15 o 30 minutos son alternativas para otro bloque.
+
+**1 · Recuperar la azul (1 minuto).** Preguntar «¿De dónde sale el seis de 5/6?». Con dos bolsas equiprobables que contienen 5 y 1 azules entre diez, cinco de las seis azules posibles proceden de la referencia. La probabilidad de integridad pasa de 1/2 a 5/6.
+
+**2 · Cambiar las hipótesis (2 minutos).** Antes de proyectar la segunda lámina, añadir una tarjeta de 9 azules y 1 roja. Preguntar si todavía vale 5/6. Considerar las tres recetas equiprobables. Cinco de las quince azules proceden de la referencia. La probabilidad de integridad se mantiene en 1/3. Entre las alternativas alteradas, la azul favorece la de 9 azules. Son tres hipótesis de un solo contexto. Todavía no hemos hecho otra extracción.
+
+**3 · Anticipar la siguiente extracción (2 minutos).** Pasar al modelo completo. Emparejar los conteos de azules con igual desequilibrio (0 y 10, 1 y 9, 2 y 8, 3 y 7, 4 y 6). El 5 queda solo. La previa asigna 1/6 a cada grado y reparte la masa de cada par por igual. Por simetría, la primera azul deja la probabilidad de integridad en 1/6. Preguntar «Si devolvemos la azul y mezclamos, ¿qué segundo color favorecería el equilibrio?». Esperar antes de proyectar la lámina 3.
+
+| Evidencia en el modelo completo | Rojas en C1 | Probabilidad de integridad |
+| --- | ---: | ---: |
+| Primera azul | 0 de 1 | 1/6 ≈ 16.67 % |
+| Azul y después azul | 0 de 2 | 5/41 ≈ 12.20 % |
+| Azul y después roja | 1 de 2 | 5/19 ≈ 26.32 % |
+
+Las dos últimas filas son continuaciones alternativas de la primera. Los valores 5/6, 1/3 y 1/6 responden a modelos distintos para la misma evidencia. Evitar usarlos como actualizaciones sucesivas. Para reproducir el contraste desde la raíz del proyecto, con x igual al número de rojas en C1, usar el siguiente código.
+
+```r
+source("ejercicios/tres-bolsas/R/modelo.R")
+mapply(function(x, n) resumir_posterior(estimar_condicion(x, n, 10))$prob_integro,
+       x = c(0, 0, 1), n = c(1, 2, 2))
+```
+
+**Paso a las mesas.** En la lámina 4 preguntar qué se conserva al cambiar los colores. Pasar a tres sistemas, cada uno con un par contextual y su propia bolsa. Construirlos en los cinco minutos restantes e iniciar series nuevas de 12 extracciones tras la alteración. Las extracciones ilustrativas quedan fuera del registro. Las láminas 12 y 13 muestran los ejemplos numéricos que ocupaban la 9 y la 10 en v2.
+
+**Cierre.** Con Bolsas 16 y Bayes 17, preguntar «¿Qué tuvimos que definir antes de aplicar Bayes?». Esperar que distingan la referencia contextual, los colores detectados y la condición inferida. Una bolsa real 6:4 tiene Z = 0.8 y queda fuera del evento exacto 5:5. Pedir una propuesta para justificar la referencia y el proceso de detección en un ecosistema. Reservar Bolsas 17 para coordinación.
 
 ## Recorrido de la dinámica
 

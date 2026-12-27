@@ -8,6 +8,8 @@ Para la reunión, usar la [lista de revisión con Octavio en HTML autocontenido]
 
 ## Variante bicolor de tres capas
 
+La [guía del juego](GUIA.md#introducción-a-bayes-antes-del-muestreo) y el [guion docente en Word](introduccion-bayes/materiales-docentes/Guia-docente-Bayes-y-bolsas-v3.docx) acompañan las 17 diapositivas de [Bolsas v3 en Drive](https://docs.google.com/presentation/d/1oQRbD3Aec8-SowcZXC-At4PIaTWdkBRA/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true). La copia original del guion de Octavio se conserva por separado.
+
 **Introducción a Bayes.** La [actividad candidata de 15 minutos](INTRODUCCION-BAYES.md) lleva del ejemplo de té y galletas al diagnóstico con una canica azul. La [propuesta de Octavio](introduccion-bayes/README.md) reúne el guion docente y el simulador autónomo. La [guía de la dinámica](GUIA.md#introducción-a-bayes-antes-del-muestreo) explica el paso de dos bolsas a las once composiciones del modelo en R.
 
 Para [reproducir el ejercicio en otro equipo](TRABAJO-COMPARTIDO.md), partir de la versión de `main`. El PPTX de la dinámica bicolor se comparte por separado.

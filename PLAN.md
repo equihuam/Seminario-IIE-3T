@@ -493,3 +493,7 @@ Actualización P-ME-249 (2026-12-11). Confirmada la celebración, la revisión 3
 ## Revisión conceptual de las bolsas bicolores · P-ME-250
 
 El PR #25 se fusionó en main el 8 de diciembre de 2026 (c985806). Sigue pendiente que Miguel y Octavio revisen la referencia 5:5, la distinción entre probabilidad y grado Z y la mecánica de clase. Registrar los acuerdos con el [checklist](ejercicios/tres-bolsas/REVISION-OCTAVIO.html).
+
+## Transición desde Bayes al juego · P-ME-255
+
+27 de diciembre de 2026. Bolsas v3 y guía docente preparadas para revisar con Octavio. Ensayar la transición de cinco minutos y comprobar si el grupo distingue cambiar las hipótesis de añadir evidencia.
