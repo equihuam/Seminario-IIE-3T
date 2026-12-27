@@ -2392,3 +2392,64 @@ Fecha de registro: 2026-12-11. Hora de emisión no disponible.
 ```text
 Hecho. Podemos hacer el parche
 ```
+
+
+## P-ME-250 — Estado del ejercicio tras la fusión
+
+Fecha de registro 2026-12-27. Se recoge retrospectivamente la consulta previa. Hora de emisión no disponible.
+
+```text
+Revisa que este hilo este actualizado
+```
+
+```text
+Actualiza el checklist y la documentación del ejercicio para reflejar que el PR #25 ya se fusionó, dejando pendiente la revisión conceptual con Octavio. Trabaja en una rama nueva desde main actualizado y conserva los cambios ajenos.
+```
+
+## P-ME-251 — Entrega de la revisión documental de canicas
+
+Fecha de registro 2026-12-27. Hora de emisión no disponible.
+
+```text
+Haz commit y push de estos cambios y abre un nuevo PR hacia main, conservando los cambios ajenos y dejándolo abierto, sin fusionar, hasta que revisemos con Octavio.
+```
+
+## P-ME-252 — Enviar el checklist actualizado y el PR #38 a Octavio
+
+Fecha de registro 2026-12-27. Hora de emisión no disponible.
+
+```text
+Envía a Octavio por correo el checklist HTML actualizado y el enlace al PR #38. Explícale que el PR #25 ya se fusionó y que sigue pendiente nuestra revisión conceptual del ejercicio.
+```
+
+## P-ME-253 — Registrar el envío en el PR #38
+
+Fecha de registro 2026-12-27. Hora de emisión no disponible.
+
+```text
+Haz commit y push del registro de este envío al PR #38, conservando los cambios ajenos y dejándolo abierto, sin fusionar, hasta que revisemos el ejercicio con Octavio.
+```
+
+## P-ME-254 — Transición entre Bayes y las bolsas
+
+Fecha de registro 2026-12-27. Hora de emisión no disponible.
+
+```text
+revisar la secuencia entre la presentación de bayes y el juego de bolsas, busca que sea más fluida la correspondencia entre ellas.
+```
+
+## P-ME-255 — Continuidad entre Bayes y el juego de bolsas
+
+Fecha de registro 2026-12-27. Hora de emisión no disponible.
+
+```text
+Sí, incorporemos esta propuesta. Prepara una nueva versión del PPTX del juego de bolsas con las tres diapositivas de transición, conservando la continuidad visual con la presentación de Bayes. Actualiza también la guía docente.
+```
+
+## P-ME-256 — Entregar Bolsas v3 en el PR y en Drive
+
+Fecha de registro 2026-12-27. Hora de emisión no disponible.
+
+```text
+Haz commit y push de estos cambios al PR #38, conservando los cambios ajenos y dejándolo abierto, sin fusionar, hasta que revisemos con Octavio. Pon la nueva versión del pptx en el GDrive del seminario.
+```

@@ -1,5 +1,7 @@
 # Verificación de la variante bicolor
 
+> **Estado del ejercicio** · El [PR #25](https://github.com/equihuam/Seminario-IIE-3T/pull/25) se fusionó en `main` el 8 de diciembre de 2026 (`c985806`). Sigue pendiente la [revisión conceptual con Octavio](REVISION-OCTAVIO.html). Las referencias al PR abierto corresponden al momento de la propuesta y de las pruebas.
+
 Registro: 19 de noviembre de 2026 · P-ME-185 · Revisión propia, sin agente independiente
 
 ## Entorno y comandos ejecutados

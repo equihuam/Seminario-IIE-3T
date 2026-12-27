@@ -1,5 +1,7 @@
 # Verificación de la introducción a Bayes · versión actual v0.3
 
+> **Estado del ejercicio** · El [PR #25](https://github.com/equihuam/Seminario-IIE-3T/pull/25) se fusionó en `main` el 8 de diciembre de 2026 (`c985806`). Sigue pendiente la [revisión conceptual con Octavio](../REVISION-OCTAVIO.html). Las referencias al PR abierto corresponden al momento de la propuesta y de las pruebas.
+
 Los registros v0.2 siguientes se conservan como antecedentes con su alcance original. La actualización v0.3 y sus verificaciones se añaden al final; las afirmaciones de conservación byte a byte del primer ingreso describen aquella etapa, anterior a las modificaciones ahora autorizadas.
 
 ## Registro histórico del prototipo v0.2

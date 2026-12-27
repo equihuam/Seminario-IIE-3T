@@ -54,8 +54,8 @@ Al observar azul, la probabilidad de la bolsa de referencia es su parte de las r
 
 **Comprobación de aprendizaje.** Si se observa el otro color con las dos bolsas equiprobables, ¿cuál es la probabilidad de la bolsa de referencia y qué significa? La respuesta esperada es (1/2 × 5/10) / (1/2 × 5/10 + 1/2 × 9/10) = 5/14. El otro color es más probable en la bolsa alterada, así que el diagnóstico se desplaza hacia ella.
 
-Para pasar a la [dinámica completa](GUIA.md), preguntar qué habría que especificar si se desconociera la composición alterada. La guía completa considera más composiciones y extracciones con reposición, y conserva tanto la probabilidad del evento 5:5 como la distribución del grado Z. El ejemplo de dos bolsas usa una previa que corresponde a su propio mecanismo de selección. La proporción 5:5 es una referencia didáctica fijada para este juego.
+Para pasar al [juego de bolsas v3](GUIA.md#introducción-a-bayes-antes-del-muestreo), mantener la primera azul. Añadir una tercera tarjeta de 9 azules y 1 roja y asignar la misma previa a las tres tarjetas. La probabilidad de integridad tras azul queda en 1/3. Pasar después a las once composiciones del juego, donde se mantiene en 1/6. Antes de la lámina 3 del juego, pedir una predicción sobre la segunda extracción con reposición.
 
 ## Material docente relacionado
 
-El [guion y simulador de Octavio](introduccion-bayes/README.md) acompañan la preparación de esta actividad. La [presentación v3](https://drive.google.com/file/d/1KAmz133-F4iLJoarh5hEkEY9ryadWE8A/view) incorpora el cálculo de la canica azul y enlaza con el ejercicio en R.
+El [guion y simulador de Octavio](introduccion-bayes/README.md) acompañan la preparación de esta actividad. En [Bayes v6](../../blog/presentaciones/Introduccion_Bayes-v6.pptx) usar las láminas 14–16 para la transición y recuperar la 17 al cerrar. La numeración anterior de esta ficha corresponde al material previo. Como antecedente, la [presentación v3](https://drive.google.com/file/d/1KAmz133-F4iLJoarh5hEkEY9ryadWE8A/view) incorpora el cálculo de la canica azul y enlaza con el ejercicio en R.

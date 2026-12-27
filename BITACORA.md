@@ -1359,3 +1359,31 @@ Verificación de entrega P-ME-240–241: scripts/site.py check reejecutó R/Pyth
 
 
 2026-12-11 · P-ME-248–249 · Miguel confirmó que se celebró la sesión de Bayes. Se añadió la descarga de la v6 a la cita original, revisión 3, con su horario y bloques intactos. El PPTX público coincidió con la copia de publicación por SHA-256. Pasaron las cinco pruebas del calendario y la reconstrucción de 26 páginas. Se cotejó una sola cita en la salida, con enlace y horario correctos. Pendiente integrar y verificar el calendario público.
+
+## B148 — Revisión conceptual tras la fusión del ejercicio de canicas
+
+Registro del 27 de diciembre de 2026, P-ME-250. El PR #25 se fusionó en main el 8 de diciembre (c985806). El checklist y la documentación distinguen esa integración de la revisión conceptual que Miguel y Octavio aún deben realizar. Se conservaron los antecedentes y se actualizaron las instrucciones para partir de main. En una copia separada desde d073a9d se comprobaron los enlaces al checklist y las seis casillas. Edge con Playwright conservó marcas y notas al descargar y reabrir la copia, sin errores JavaScript ni desbordamiento a 390 px. No se modificaron el modelo R ni el blog.
+
+## B149 — Entrega para revisión con Octavio
+
+Registro del 27 de diciembre de 2026, P-ME-251. Se prepara la entrega de B148 desde miguel/revision-conceptual-canicas, con base d073a9d de main verificada tras actualizar las referencias remotas. El trabajo se realizó en una copia separada para conservar los cambios ajenos. El nuevo PR debe permanecer en borrador y sin fusionar hasta la revisión conjunta.
+
+## B150 — Envío del checklist actualizado a Octavio
+
+Registro del 27 de diciembre de 2026, P-ME-252. Se envió en el hilo del ejercicio el HTML cotejado con c10c84b y el enlace al PR #38. El mensaje distingue la fusión del PR #25 de la revisión conceptual pendiente sobre la referencia 5:5 y el grado de condición. Gmail confirmó el envío y se comprobó en Enviados el destinatario y el archivo REVISION-OCTAVIO.html de 8734 bytes. Queda pendiente la revisión conjunta.
+
+## B151 — Registro del envío en el PR #38
+
+Registro del 27 de diciembre de 2026, P-ME-253. Miguel autorizó incorporar B150 y las instrucciones correspondientes a la rama miguel/revision-conceptual-canicas. El PR #38 queda abierto en borrador hasta la revisión del ejercicio con Octavio. La entrega se limita a la bitácora y al registro de prompts de la copia de trabajo separada.
+
+## B152 — Transición didáctica de Bayes al juego de bolsas
+
+Registro del 27 de diciembre de 2026, P-ME-254. Revisión propia del texto de Introduccion_Bayes-v6.pptx (14–17), Dinamica-bolsas-bicolores-v2.pptx (1–9), GUIA.md v0.3, INTRODUCCION-BAYES.md, guion del 11 de diciembre y D33. Se propone retomar el azul, añadir la composición inversa con una tarjeta y anticipar la segunda extracción antes de repartir contextos. R 4.6.0 con Rscript --vanilla, R/modelo.R, estimar_condicion(x,n,10) y resumir_posterior, previa principal, C1 con x rojas. Probabilidad de integridad tras azul 0.166667, azul–azul 0.121951 y azul–rojo 0.263158. Avisos de configuración regional sin interrupción. Propuesta pendiente de discusión con Octavio. Sin editar presentaciones ni materiales docentes.
+
+## B153 — De Bayes v6 a Bolsas v3
+
+27 de diciembre de 2026. P-ME-255. En la rama de revisión se prepararon el PPTX v3 y la copia Word del guion docente, ambos de 17 láminas o páginas, y se revisaron GUIA.md e INTRODUCCION-BAYES.md. El original de Octavio y Bayes v6 permanecen intactos. El generador se adaptó al validador actual y se corrigieron tamaños de letra. Pasaron integridad, geometría e importación. Revisadas vistas de las diapositivas y páginas renderizadas en Word en carta. Rscript --vanilla reprodujo 1/6, 5/41 y 5/19 con avisos regionales. Pendiente revisión pedagógica conjunta.
+
+## B154 — Entrega de Bolsas v3 para revisión con Octavio
+
+27 de diciembre de 2026, P-ME-256. Se subió [Bolsas v3](https://docs.google.com/presentation/d/1oQRbD3Aec8-SowcZXC-At4PIaTWdkBRA/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true) como archivo nuevo a Seminario IIE-3T — Materiales de clase. Drive confirmó el formato PPTX, la carpeta y los 103 446 bytes. La huella SHA-256 coincide con la copia local (8928756377235dfeab14986c2254ad9d0b1922922857fa618f077dd5c275ced3). Se incluye en la rama del PR #38 el generador, las guías y la copia Word v3 junto al guion original. La revisión conjunta sigue pendiente y el PR debe permanecer abierto en borrador.

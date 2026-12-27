@@ -2,13 +2,17 @@
 
 Base de trabajo recuperada el 19 de noviembre de 2026 por encargo de Miguel (P-ME-181). Miguel atribuye la idea del juego a Octavio y a él: tres bolsas con distintas combinaciones de canicas de los seis colores de las damas chinas.
 
-Checklist de cierre: [revisión con Octavio en HTML autocontenido](REVISION-OCTAVIO.html), con seis puntos, casillas y espacio para acuerdos. Descargar una copia desde el propio HTML para conservar anotaciones.
+El [PR #25](https://github.com/equihuam/Seminario-IIE-3T/pull/25) se fusionó en `main` el 8 de diciembre de 2026 (`c985806`). **La revisión conceptual con Octavio sigue pendiente.**
+
+Para la reunión, usar la [lista de revisión con Octavio en HTML autocontenido](REVISION-OCTAVIO.html), con seis puntos, casillas y espacio para acuerdos. Descargar una copia desde el propio HTML para conservar anotaciones.
 
 ## Variante bicolor de tres capas
 
+La [guía del juego](GUIA.md#introducción-a-bayes-antes-del-muestreo) y el [guion docente en Word](introduccion-bayes/materiales-docentes/Guia-docente-Bayes-y-bolsas-v3.docx) acompañan las 17 diapositivas de [Bolsas v3 en Drive](https://docs.google.com/presentation/d/1oQRbD3Aec8-SowcZXC-At4PIaTWdkBRA/edit?usp=drivesdk&ouid=117903674529989673913&rtpof=true&sd=true). La copia original del guion de Octavio se conserva por separado.
+
 **Introducción a Bayes.** La [actividad candidata de 15 minutos](INTRODUCCION-BAYES.md) lleva del ejemplo de té y galletas al diagnóstico con una canica azul. La [propuesta de Octavio](introduccion-bayes/README.md) reúne el guion docente y el simulador autónomo. La [guía de la dinámica](GUIA.md#introducción-a-bayes-antes-del-muestreo) explica el paso de dos bolsas a las once composiciones del modelo en R.
 
-Para continuar en otro equipo: [trabajo compartido en la rama del ejercicio](TRABAJO-COMPARTIDO.md). El PR permanecerá abierto hasta resolver la dinámica con Octavio; el PPTX de trabajo se comparte por separado.
+Para [reproducir el ejercicio en otro equipo](TRABAJO-COMPARTIDO.md), partir de la versión de `main`. El PPTX de la dinámica bicolor se comparte por separado.
 
 Preparada por encargo P-ME-185: [guía de la dinámica](GUIA.md), [script de ejecución en R](simular.R), [funciones del modelo](R/modelo.R), [datos sintéticos](datos/contextos.csv) y [verificación](VERIFICACION.md). Cruza tres contextos y tres condiciones, simula extracción individual con reposición y estima una posterior discreta de condición. Desde v0.2 (P-ME-190), el resultado principal es P(íntegra | muestra, contexto y modelo), con evento íntegra definido como K=N/2; el grado Z conserva su posterior e intervalo como complemento. La guía incluye el uso con datos físicos y los límites de la analogía.
 

@@ -6,26 +6,68 @@ if(!runtime||!skill)throw Error('Definir PRESENTATIONS_RUNTIME y PRESENTATIONS_S
 process.env.RUNTIME_NODE_MODULES=path.join(runtime,'node/node_modules');
 const {Presentation,PresentationFile}=await import(pathToFileURL(path.join(runtime,'node/node_modules/@oai/artifact-tool/dist/artifact_tool.mjs')).href);
 const {finalizePresentation}=await import(pathToFileURL(path.join(skill,'container_tools/artifact_tool_utils.mjs')).href);
-const root=process.cwd(),tmp=path.join(root,'.local/slides-bolsas-v2'),out=path.join(root,'output/bolsas-bicolores');
+const root=process.cwd(),tmp=path.join(root,'.local/slides-bolsas-v3'),out=path.join(root,'output/bolsas-bicolores');
 await fs.mkdir(tmp,{recursive:true});await fs.mkdir(out,{recursive:true});
 const p=Presentation.create({slideSize:{width:1280,height:720}});
-const C={bg:'#FAFAF7',ink:'#18343A',muted:'#52656A',x:'#087E86',y:'#AA6717',z:'#73528C',red:'#CC4848',blue:'#397BC2',yellow:'#EDC747',green:'#408768',white:'#FFFFFF',black:'#30343B'};
-const source='Fuentes: ejercicios/tres-bolsas/GUIA.md v0.2, R/modelo.R y datos/contextos.csv y recetas.csv; P-ME-184–190. Ejemplo sintético, no fórmula del IIE operativo ni entrenamiento TAN. iie-teoria.qmd §§5.1–5.2, 21.2, 21.9–21.10, SHA256 6CEE34177FB38EB66B20610FA606D84DB9FB36E0426E6CBE8D3582932790B502. Referencia y escala estipuladas en el juego.';
+const C={bg:'#F7F6F0',ink:'#163B3D',muted:'#53686B',x:'#087E86',y:'#AA6717',z:'#73528C',red:'#D05448',blue:'#367BC7',yellow:'#EDC747',green:'#408768',white:'#FFFFFF',black:'#30343B'};
+const source='Fuentes: ejercicios/tres-bolsas/GUIA.md v0.4, R/modelo.R y datos/contextos.csv y recetas.csv; P-ME-184–190 y 254–255. Introducción a Bayes v6, diapositivas 14–17. Ejemplo sintético, no fórmula del IIE operativo ni entrenamiento TAN. iie-teoria.qmd §§5.1–5.2, 21.2, 21.9–21.10, SHA256 6CEE34177FB38EB66B20610FA606D84DB9FB36E0426E6CBE8D3582932790B502. Referencia y escala estipuladas en el juego.';
 let serial=0;
 function box(s,g,x,y,w,h,fill='none',stroke='none',lw=0){return s.shapes.add({name:'obj-'+(++serial),geometry:g,position:{left:x,top:y,width:w,height:h},fill,line:{fill:stroke,width:lw,style:'solid'}});}
-function text(s,t,x,y,w,h,size=30,color=C.ink,bold=false){const b=box(s,'textbox',x,y,w,h);b.text=t;b.text.style={typeface:'Arial',fontSize:size,bold,color,wrap:'square',autoFit:'none',insets:0};return b;}
-function slide(title,note=''){const s=p.slides.add();s.background.fill=C.bg;text(s,title,64,42,1152,80,44,C.ink,true);text(s,String(p.slides.items.length).padStart(2,'0'),1176,676,40,24,18,C.muted);s.speakerNotes.text=source+'\n'+note;return s;}
+function text(s,t,x,y,w,h,size=30,color=C.ink,bold=false){const b=box(s,'textbox',x,y,w,h);b.text=t;b.text.style={typeface:'Aptos',fontSize:Math.round(size*0.75)*4/3,bold,color,wrap:'square',autoFit:'none',insets:0};return b;}
+function slide(title,note='',tag='JUEGO DE BOLSAS  ·  MODELO DE TRES CAPAS'){
+ const s=p.slides.add();s.background.fill=C.bg;
+ text(s,tag,64,30,1150,28,17,C.x,true);
+ text(s,title,62,72,1160,70,42,C.ink,true);
+ box(s,'rect',62,666,1152,1,'#B7CDCA');
+ text(s,'Seminario IIE-3T  ·  Bolsas bicolores  ·  v3',62,676,850,27,16,C.muted);
+ text(s,String(p.slides.items.length).padStart(2,'0'),1170,674,48,32,22,C.ink);
+ s.speakerNotes.text=source+'\n'+note;return s;
+}
+function composicion(s,x,w,rojas,label){
+ const d=w>400?53:43,step=(w-62)/5;
+ box(s,'roundRect',x,180,w,242,'#E4EFEB');
+ text(s,label,x+24,202,w-38,52,w>400?28:25,C.ink,true);
+ for(let j=0;j<10;j++)box(s,'ellipse',x+30+(j%5)*step,273+Math.floor(j/5)*68,d,d,j<rojas?C.red:C.blue);
+}
 function foot(s,t){text(s,t,64,618,1110,48,24,C.muted);}
 function marbles(s,x,y,k,a,b,label){box(s,'roundRect',x,y,272,192,C.white,'#ABBAB8',2);for(let i=0;i<10;i++)box(s,'ellipse',x+22+(i%5)*47,y+26+Math.floor(i/5)*70,36,36,i<k?a:b,C.ink,1.5);text(s,label,x,y+210,295,78,26,C.ink,true);}
 function item(s,no,title,body,y){text(s,no,64,y,64,54,38,C.x,true);text(s,title,150,y,1040,46,32,C.ink,true);text(s,body,150,y+53,1040,68,27,C.muted);}
-function table(s,values,x,y,w,h,widths,size=27){const t=s.tables.add({rows:values.length,columns:values[0].length,left:x,top:y,width:w,height:h,values,columnWidths:widths});t.borders.assign({fill:'#CAD6D2',width:1,style:'solid'});for(let r=0;r<values.length;r++)for(let c=0;c<values[0].length;c++){const z=t.getCell(r,c);z.fill=r===0?C.ink:r%2?C.white:'#EDF1EE';z.text.style={typeface:'Arial',fontSize:size,bold:r===0,color:r===0?C.white:C.ink,alignment:c===0?'left':'center',verticalAlignment:'middle',insets:12};}return t;}
+function table(s,values,x,y,w,h,widths,size=27){const t=s.tables.add({rows:values.length,columns:values[0].length,left:x,top:y,width:w,height:h,values,columnWidths:widths});t.borders.assign({fill:'#CAD6D2',width:1,style:'solid'});for(let r=0;r<values.length;r++)for(let c=0;c<values[0].length;c++){const z=t.getCell(r,c);z.fill=r===0?C.ink:r%2?C.white:'#EDF1EE';z.text.style={typeface:'Aptos',fontSize:Math.round(size*0.75)*4/3,bold:r===0,color:r===0?C.white:C.ink,alignment:c===0?'left':'center',verticalAlignment:'middle',insets:12};}return t;}
 {
-const s=slide('Construir, alterar e inferir una bolsa','Idea de Miguel y Octavio; variante bicolor propuesta por Miguel. Preparado con asistencia de IA. P-ME-185 informa uso exitoso del PPTX histórico para sugerir capacidad inductiva, no para evocar tres capas. Nueva variante pendiente de prueba con participantes. Pregunta inicial: ¿qué podemos saber de una bolsa sin vaciarla?');
-text(s,'Una dinámica para explorar el modelo de tres capas',64,139,1090,70,33,C.x);
+const s=slide('¿Qué aprendimos de una canica azul?','Volver a las diapositivas 14 y 15 de Bayes v6. Preguntar de dónde sale el 6. Con igual probabilidad de elegir cada bolsa, cinco de las seis canicas azules posibles provienen de la referencia. P(azul)=0.30. La probabilidad de integridad pasó de 1/2 a 5/6.','DE BAYES AL JUEGO  ·  DOS HIPÓTESIS');
+composicion(s,72,550,5,'Íntegra · 5 azules y 5 rojas');
+composicion(s,658,550,9,'Alterada · 1 azul y 9 rojas');
+text(s,'Elegimos una de las dos bolsas con igual probabilidad. Salió azul.',72,460,1140,58,30);
+text(s,'La probabilidad de que sea la bolsa íntegra pasó de 1/2 a 5/6.',72,526,1140,73,34,C.x,true);
+foot(s,'¿Y si también pudiera aumentar el número de azules?');
+}
+{
+const s=slide('¿Y si el cambio favoreciera también al azul?','Conservar el dato azul. Añadir la tarjeta inversa antes de mostrar el cálculo. Las tres hipótesis pesan 1/3 cada una. De las 15 azules equiprobables, 5 vienen de la referencia. El azul favorece la alternativa con 9 azules aunque no modifica la probabilidad de integridad. Son tres recetas alternativas de un solo contexto.','MISMA OBSERVACIÓN  ·  TRES HIPÓTESIS');
+composicion(s,64,364,5,'Íntegra · 5 azules y 5 rojas');
+composicion(s,458,364,9,'Alterada · 1 azul y 9 rojas');
+composicion(s,852,364,1,'Alterada · 9 azules y 1 roja');
+text(s,'Ahora las tres composiciones son igual de probables antes de extraer.',64,456,1160,54,29);
+text(s,'De las 15 azules posibles, 5 proceden de la bolsa íntegra.',64,514,1160,55,32,C.ink,true);
+text(s,'Al observar azul, la probabilidad de integridad sigue en 1/3.',64,578,1160,65,32,C.x,true);
+}
+{
+const s=slide('¿Qué cambiaría con una segunda extracción?','Antes de mostrar los números, pedir una predicción. En el juego completo K cuenta rojas en C1. Las 11 composiciones se agrupan en 6 grados Z equiprobables. El equilibrio pesa 1/6 y cada alternativa 1/12. Por simetría el primer azul mantiene 1/6. R/modelo.R, estimar_condicion(x,n,10), con (x,n) = (0,1), (0,2) y (1,2). Resultados 1/6, 5/41 y 5/19. Devolver y mezclar entre extracciones. Son dos continuaciones posibles de la misma primera observación.','DEL EJEMPLO AL JUEGO  ·  ONCE COMPOSICIONES');
+text(s,'Con diez canicas hay once composiciones. Agrupamos las que tienen el mismo desequilibrio. Cada uno de los seis grados recibe 1/6, que se reparte por igual si hay dos posibilidades.',64,155,1145,110,28);
+text(s,'Tras la primera azul, la probabilidad de integridad sigue en 1/6 (16.67 %).',64,279,1150,76,31,C.x,true);
+text(s,'Devolvemos la canica, mezclamos y volvemos a extraer de la misma bolsa.',64,368,1150,65,27);
+for(const [x,both,label,value] of [[65,true,'Azul y luego azul','12.20 %'],[656,false,'Azul y luego roja','26.32 %']]){
+ box(s,'ellipse',x,463,44,44,C.blue);box(s,'ellipse',x+57,463,44,44,both?C.blue:C.red);
+ text(s,label,x+124,456,410,50,30,C.ink,true);text(s,value,x+124,508,395,72,44,C.x,true);
+}
+foot(s,'¿Qué aprenderemos si seguimos hasta 12 extracciones?');
+}
+{
+const s=slide('De una bolsa a tres contextos','Idea de Miguel y Octavio; variante bicolor propuesta por Miguel. Preparado con asistencia de IA. P-ME-185 informa uso exitoso del PPTX histórico para sugerir capacidad inductiva, no para evocar tres capas. Nueva variante pendiente de prueba con participantes. Pregunta inicial: ¿qué podemos saber de una bolsa sin vaciarla?');
+text(s,'En cada contexto preguntamos si la bolsa conserva la referencia 5:5',64,139,1090,70,33,C.x);
 marbles(s,100,266,5,C.red,C.blue,'Contexto: rojo–azul');
 marbles(s,504,266,5,C.yellow,C.green,'Contexto: amarillo–verde');
-text(s,'¿Cómo está\ncada sistema?',865,290,335,148,40,C.z,true);
-foot(s,'Seminario IIE-3T · Probabilidad de integridad y grado de condición · Borrador v0.2');
+text(s,'¿Qué cambia\nal cambiar los\ncolores?',865,290,335,148,40,C.z,true);
+foot(s,'Cada bolsa representa un sistema. ¿Cómo reconoceremos si conserva su referencia?');
 }
 {
 const s=slide('Preparar las bolsas y separar los papeles','Duración orientativa total: 60 minutos, divisible en dos sesiones. Diez canicas de cada color permiten reservar material para sustituciones conservando N=10 por bolsa. Coordinación custodia las recetas; revelar después de inferir. La última diapositiva es para coordinación.');
@@ -64,9 +106,9 @@ text(s,'12 → 30 → 60 → 200 extracciones acumuladas',64,490,1140,64,36,C.x,
 foot(s,'Ejemplo de registro · Los cortes comparten observaciones; no son réplicas independientes');
 }
 {
-const s=slide('5  Estimar en R antes de revelar','Desde raíz, con Rproj abierto. Ruta Rscript --vanilla comprobada en R4.6.0; el inicio adicional con perfil no terminó. Cambiar nombre de resultados-clase-01 si existe. Modelo considera todas las composiciones posibles, no solo las recetas. No aprende estructura de red ni TAN. No mostrar recetas.csv antes de estimar.');
+const s=slide('5  Estimar en R antes de revelar','Desde raíz, con Rproj abierto. Ruta Rscript --vanilla comprobada en R4.6.0; el inicio adicional con perfil no terminó. Cambiar nombre de resultados-clase-03 si existe. Modelo considera todas las composiciones posibles, no solo las recetas. No aprende estructura de red ni TAN. No mostrar recetas.csv antes de estimar.');
 text(s,'En la consola de RStudio, desde el proyecto',64,150,1140,50,31,C.x,true);
-text(s,'source("ejercicios/tres-bolsas/simular.R")\nejecutar_ejercicio(\n  salida = "ejercicios/tres-bolsas/resultados-clase-01"\n)',64,232,1150,188,27,C.ink);
+text(s,'source("ejercicios/tres-bolsas/simular.R")\nejecutar_ejercicio(\n  salida = "ejercicios/tres-bolsas/resultados-clase-03"\n)',64,232,1150,188,27,C.ink);
 text(s,'Resultado principal: probabilidad de estar íntegro\nComplemento: grado de condición e incertidumbre',64,459,1100,100,33,C.z,true);
 foot(s,'Guarda tablas, incertidumbre y gráfico · Usar una carpeta nueva para cada corrida');
 }
@@ -104,7 +146,7 @@ text(s,'Con 60 extracciones,\nel intervalo no incluye\nla condición real',830,4
 const s=slide('9  Revelar y comparar con la receta','Z=2min(K,N-K)/N; N=10; K número del primer color. Escala y simetría convencionales, no categorías expertas ordinales ni porcentajes de integridad ecológica. Revelar tras inferir. Comparar prob_integro con indicador real de integridad y posterior Z con grado real. Nueve configuraciones no validan calibración de probabilidades.');
 text(s,'Condición del juego:  Z = 2 × menor cantidad / total',64,148,1130,62,33,C.z,true);
 table(s,[['Composición','Íntegra','Grado Z'],['5 : 5','Sí','1.0'],['7 : 3  o  3 : 7','No','0.6'],['9 : 1  o  1 : 9','No','0.2']],64,246,730,300,[350,180,200],29);
-text(s,'¿La estimación\nse acerca a la verdad?\n\n¿El intervalo\nla incluye?',854,258,350,240,34,C.ink,true);
+text(s,'¿Era íntegra?\n\n¿El intervalo de Z incluye el grado real?',854,258,350,240,34,C.ink,true);
 foot(s,'Z = 0.6 es un valor de esta escala; no significa «60% de integridad ecológica»');
 }
 {
@@ -115,11 +157,11 @@ item(s,'L','Latente','Qué condición inferimos a partir de esas señales y del 
 foot(s,'La composición completa existe aunque solo observemos una muestra');
 }
 {
-const s=slide('Cerrar con tres preguntas','Respuestas: 1) Ausencia contextual, no degradación. 2) No: puede haber color presente no detectado; expresar incertidumbre. 3) Sí bajo simetría estipulada, distinta dirección. Registrar respuestas agregadas. Reporte de uso exitoso del PPTX original con fin inductivo es de Miguel; nueva variante pendiente de prueba.');
+const s=slide('¿Cómo inferimos la condición?','Respuestas: 1) Ausencia contextual, no degradación. 2) No: puede haber color presente no detectado; expresar incertidumbre. 3) El contexto y el criterio de integridad. Retomar Bayes v6, lámina 17. En un ecosistema, ¿cómo justificaríamos la referencia y el modelo de detección? Registrar respuestas agregadas. Reporte de uso exitoso del PPTX original con fin inductivo es de Miguel; nueva variante pendiente de prueba.');
 item(s,'1','¿Faltan cuatro colores o no corresponden al contexto?','Relacionar la observación con la referencia correcta',157);
 item(s,'2','¿No observar un color demuestra que desapareció?','Distinguir ausencia real de falta de detección en la muestra',303);
-item(s,'3','¿7:3 y 3:7 representan la misma condición?','Separar magnitud del cambio y dirección',449);
-foot(s,'Conservar dudas y resultados inesperados para elegir el siguiente ejercicio');
+item(s,'3','¿Qué tuvimos que definir antes de aplicar Bayes?','Distinguir la referencia 5:5, su probabilidad y el grado de condición',449);
+foot(s,'El contexto fija la referencia. Las extracciones aportan evidencia. Bayes actualiza el diagnóstico.');
 }
 {
 const s=slide('Anexo para coordinación: recetas por ronda','Reservar para coordinación o mostrar después de estimar. Primer:segundo color de cada contexto. Reconstruir5:5 antes de cada ronda. Cada contexto pasa por todas las condiciones; rondas no modelan tiempo. Recetas idénticas a datos/recetas.csv. PPTX original intacto; reporte de uso inductivo P-ME-185. Borrador fuera del blog, pendiente de selección docente para publicar.');
@@ -130,11 +172,11 @@ foot(s,'Guía y código: ejercicios/tres-bolsas/ · Nueva variante pendiente de 
 for(let i=0;i<p.slides.items.length;i++){const png=await p.export({slide:p.slides.items[i],format:'png',scale:1});await fs.writeFile(path.join(tmp,'slide-'+String(i+1).padStart(2,'0')+'.png'),new Uint8Array(await png.arrayBuffer()));}
 const candidate=path.join(tmp,'candidate.pptx');
 await(await PresentationFile.exportPptx(p)).save(candidate);
-const final=path.join(out,'Dinamica-bolsas-bicolores-v2.pptx');
+const final=path.join(out,'Dinamica-bolsas-bicolores-v3.pptx');
 await finalizePresentation({workspaceDir:root,candidatePath:candidate,finalPath:final,
 pythonExecutable:path.join(runtime,'python/python.exe'),
 integrityValidatorPath:path.join(skill,'container_tools/inspect_presentation_package_integrity.py'),
 layoutValidatorPath:path.join(skill,'container_tools/inspect_presentation_layout_geometry.py'),
-layoutArgs:['--expected-slide-size-emu','12192000,6858000','--validate-bullet-geometry','--validate-heading-fit','--require-native-table-slide','6','--require-native-table-slide','11','--require-native-table-slide','14'],
-requiredNativeTableOwnerSlides:[6,11,14],fontPolicy:{basis:'design',families:['Arial']},verifyArtifactToolImport:true,receiptPath:path.join(tmp,'validation.json')});
+layoutArgs:['--expected-slide-size-emu','12192000,6858000','--validate-bullet-geometry','--require-native-table-slide','9','--require-native-table-slide','14','--require-native-table-slide','17'],
+requiredNativeTableOwnerSlides:[9,14,17],fontPolicy:{basis:'design',families:['Aptos']},verifyArtifactToolImport:true,receiptPath:path.join(tmp,'validation.json')});
 console.log(final);

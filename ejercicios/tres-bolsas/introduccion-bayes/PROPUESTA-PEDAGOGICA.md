@@ -1,5 +1,7 @@
 # Propuesta pedagógica: de la probabilidad inversa a la condición latente
 
+> **Estado del ejercicio** · El [PR #25](https://github.com/equihuam/Seminario-IIE-3T/pull/25) se fusionó en `main` el 8 de diciembre de 2026 (`c985806`). Sigue pendiente la [revisión conceptual con Octavio](../REVISION-OCTAVIO.html). Las referencias al PR abierto corresponden al momento de la propuesta y de las pruebas.
+
 **v0.3 · 2026-11-27 · Propuesta, no acuerdo docente.** Discusión de Octavio con ChatGPT, desarrollada y revisada por Codex en esta conversación; no revisión independiente. Complementa GUIA.md v0.2 y el generador del PPTX v2 de Miguel, base `4b2381b`. La guía ya calcula Bayes: aquí se desarrolla su comprensión mediante descubrimiento, conteos y visualización.
 
 ## Objetivo y público
