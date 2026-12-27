@@ -2413,3 +2413,19 @@ Fecha de registro 2026-12-27. Hora de emisión no disponible.
 ```text
 Haz commit y push de estos cambios y abre un nuevo PR hacia main, conservando los cambios ajenos y dejándolo abierto, sin fusionar, hasta que revisemos con Octavio.
 ```
+
+## P-ME-252 — Enviar el checklist actualizado y el PR #38 a Octavio
+
+Fecha de registro 2026-12-27. Hora de emisión no disponible.
+
+```text
+Envía a Octavio por correo el checklist HTML actualizado y el enlace al PR #38. Explícale que el PR #25 ya se fusionó y que sigue pendiente nuestra revisión conceptual del ejercicio.
+```
+
+## P-ME-253 — Registrar el envío en el PR #38
+
+Fecha de registro 2026-12-27. Hora de emisión no disponible.
+
+```text
+Haz commit y push del registro de este envío al PR #38, conservando los cambios ajenos y dejándolo abierto, sin fusionar, hasta que revisemos el ejercicio con Octavio.
+```

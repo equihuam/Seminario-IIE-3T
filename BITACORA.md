@@ -1367,3 +1367,11 @@ Registro del 27 de diciembre de 2026, P-ME-250. El PR #25 se fusionó en main el
 ## B149 — Entrega para revisión con Octavio
 
 Registro del 27 de diciembre de 2026, P-ME-251. Se prepara la entrega de B148 desde miguel/revision-conceptual-canicas, con base d073a9d de main verificada tras actualizar las referencias remotas. El trabajo se realizó en una copia separada para conservar los cambios ajenos. El nuevo PR debe permanecer en borrador y sin fusionar hasta la revisión conjunta.
+
+## B150 — Envío del checklist actualizado a Octavio
+
+Registro del 27 de diciembre de 2026, P-ME-252. Se envió en el hilo del ejercicio el HTML cotejado con c10c84b y el enlace al PR #38. El mensaje distingue la fusión del PR #25 de la revisión conceptual pendiente sobre la referencia 5:5 y el grado de condición. Gmail confirmó el envío y se comprobó en Enviados el destinatario y el archivo REVISION-OCTAVIO.html de 8734 bytes. Queda pendiente la revisión conjunta.
+
+## B151 — Registro del envío en el PR #38
+
+Registro del 27 de diciembre de 2026, P-ME-253. Miguel autorizó incorporar B150 y las instrucciones correspondientes a la rama miguel/revision-conceptual-canicas. El PR #38 queda abierto en borrador hasta la revisión del ejercicio con Octavio. La entrega se limita a la bitácora y al registro de prompts de la copia de trabajo separada.
